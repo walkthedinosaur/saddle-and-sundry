@@ -59,8 +59,16 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   login linked in Dylan's Chrome). **Tailwind account id 1662702** (same Tailwind org as the others). Boards (ids):
   Horse Riding Gifts UK 236579855364882533 · Pony Mad Kids Gifts …534 · Horse Rugs Guide UK …535 · Riding Clothes &
   Boots …536 · Beginner & Returning Riders …537 · Riding Hats & Safety …538. Domain claim via the p:domain_verify meta
-  tag in build.py (PIN_VERIFY). Tailwind credits: 0 and no plan as of 30 Nov – scheduling pins costs 1 credit each, so
-  until Dylan approves credits/a plan, keep pins ready in tools/pins.json and do NOT schedule.
+  tag in build.py (PIN_VERIFY). Tailwind: NO paid plan (Dylan, 30 Nov: keep Pinterest free – no sale yet on The Rented
+  Nest). The 10 free-trial schedules were used on 30 Nov (tools/tailwind_queue.json, 1–10 Dec); nothing else can be
+  scheduled on Tailwind without spend, so never buy credits or a plan. **Free posting route (S-26):** Pinterest RSS
+  auto-publish – build.py writes one feed per board (docs/feeds/pins-<board>.xml) from pins in tools/pins.json with
+  "channel": "rss" and a "release" date; Pinterest publishes new feed items within 24h (oldest first, up to 200/day),
+  so the content producer adds new pins with one release date per day. Needs the website claimed and each feed
+  connected once in Pinterest (Settings → Create Pins in bulk → Auto-publish). **Fallback (S-27):** Pinterest's own
+  scheduler in Dylan's Mac Chrome – up to 10 scheduled pins at a time, up to 30 days ahead, one at a time (checked
+  30 Nov on help.pinterest.com). Pinterest API (S-28): Trial access pins are visible only to the creator, so it
+  only helps after Standard access is approved.
   **Never schedule Saddle & Sundry pins on The Rented Nest's Tailwind account (1658314) or Ledgerly's (1662153).**
 - Instagram: professional account, no personal name (Dylan creates – A6). IG_ID: _not yet_.
 - Facebook Page: "Saddle & Sundry", created 30 Nov 2026 (category Website, bio + saddleandsundry.co.uk, no phone/email),

@@ -33,6 +33,18 @@ INSTAGRAM = ""   # e.g. "https://www.instagram.com/saddleandsundry/" – set whe
 PINTEREST = "https://uk.pinterest.com/saddleandsundry/"  # business account created 30 Nov 2026 (Tailwind account 1662702)
 GOATCOUNTER = "saddleandsundry"  # site added 30 Nov 2026 on the shared GoatCounter account
 PIN_VERIFY = "cad4af5b324f71e5f331f75b562ae401"  # Pinterest domain claim, 30 Nov 2026
+# Pinterest RSS auto-publish (free route instead of a paid Tailwind plan, 30 Nov 2026, register S-26).
+# One feed per board: docs/feeds/pins-<name>.xml. A pin in tools/pins.json goes into its board's feed when it has
+# "channel": "rss" and its "release" date (YYYY-MM-DD, UTC) is today or earlier. Pinterest publishes the oldest
+# feed item first and picks up changes within 24 hours, so release one pin a day to pace them.
+PIN_FEEDS = {
+    "236579855364882533": "gifts",       # Horse Riding Gifts UK
+    "236579855364882534": "kids-gifts",  # Pony Mad Kids Gifts
+    "236579855364882535": "rugs",        # Horse Rugs Guide UK
+    "236579855364882536": "clothes",     # Riding Clothes & Boots
+    "236579855364882537": "beginners",   # Beginner & Returning Riders
+    "236579855364882538": "hats",        # Riding Hats & Safety
+}
 # ---------------------------------------
 LOGO = (ROOT / "static" / "logo.svg").read_text()
 
@@ -338,6 +350,45 @@ document.querySelectorAll('.chip').forEach(function(b){{b.addEventListener('clic
 </script>"""
 
 
+def pin_feeds():
+    """Write one RSS 2.0 feed per Pinterest board from released rss-channel pins (see PIN_FEEDS)."""
+    import datetime
+    from email.utils import format_datetime
+    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    pins = json.loads((ROOT / "tools" / "pins.json").read_text())
+    feeds = {name: [] for name in PIN_FEEDS.values()}
+    for p in pins:
+        if p.get("channel") != "rss" or not p.get("release") or p["release"] > today:
+            continue
+        name = PIN_FEEDS.get(p.get("board"))
+        if name:
+            feeds[name].append(p)
+    (OUT / "feeds").mkdir(exist_ok=True)
+    esc = lambda t: html.escape(t, quote=True)
+    for name, items in feeds.items():
+        items.sort(key=lambda p: (p["release"], p["slug"]))
+        rows = []
+        for p in items:
+            d = datetime.datetime.fromisoformat(p["release"] + "T09:00:00+00:00")
+            img = f"{SITE}/pins/{p['slug']}.png"
+            rows.append(
+                "<item>"
+                f"<title>{esc(p['title'])}</title>"
+                f"<link>{esc(p['guide'])}</link>"
+                f"<description>{esc(p['description'])}</description>"
+                f'<guid isPermaLink="false">{esc(p["slug"])}</guid>'
+                f"<pubDate>{format_datetime(d)}</pubDate>"
+                f'<enclosure url="{img}" type="image/png" length="0"/>'
+                f'<media:content url="{img}" medium="image" type="image/png"/>'
+                "</item>")
+        (OUT / "feeds" / f"pins-{name}.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>'
+            f"<title>{BRAND} – {name} pins</title><link>{SITE}/</link>"
+            f"<description>{esc(TAGLINE)}</description><language>en-gb</language>"
+            + "".join(rows) + "</channel></rss>\n")
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -377,6 +428,7 @@ def main():
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f"{urls}\n</urlset>\n"
     )
+    pin_feeds()
     print(f"Built {len(items)} pages ({len(guides)} guides) into {OUT}")
 
 
