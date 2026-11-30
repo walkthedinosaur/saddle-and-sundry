@@ -1,0 +1,5 @@
+# Ops daily log – Saddle & Sundry
+
+- 2026-11-29 (set-up, chat with Dylan): site built from The Rented Nest template with 12 launch guides; ops brain written; approval list A1–A9 sent; scheduled team created. Photos not yet downloaded (S-04); site not live until domain + repo (S-02, S-03).
+- 2026-11-30 (daily operator): saddle-and-sundry repo clone refused → worked in staging (S-02/S-20 still on Dylan). S-04 DONE: 57 draft photo IDs checked; 18 confirmed free under the Unsplash License, 17 downloaded (one unsuitable), 39 unconfirmable (no search hit, direct unsplash.com fetch blocked) and replaced with licensed photos. Fixed hero front-matter (build expects <id>.jpg). Built 18 pages; local render of home + 12 guides: all 200, 0 broken images. Not live yet – no domain (A1/S-03, Dylan). No growth action (site not live). New row S-21 (more photos for variety).
+- 2026-11-30 (live, Dylan asked): created empty private repo walkthedinosaur/saddle-and-sundry (A2 done). This session can't reach it (scheduled-run session). Recommended Cloudflare Registrar for the domain (A1). Dylan still to: buy domain, make repo public, A11 repo access.

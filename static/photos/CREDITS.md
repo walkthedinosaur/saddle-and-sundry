@@ -1,0 +1,22 @@
+Photos in this folder are from Unsplash (https://unsplash.com), used under the Unsplash License (free for commercial use, no attribution required).
+Only free-licence photos – never Unsplash+ or sponsored. Log each download: id, photographer, date, licence checked.
+
+## Downloads 30 Nov 2026 (licence checked on each photo page: "Free to use under the Unsplash License"; downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- 5XCIhfb_Dpc.jpg – Fernando Puente – unsplash.com/photos/5XCIhfb_Dpc – photo-1532876075969-8c016daf9242 – free licence confirmed 30 Nov 2026
+- 9h_bJdGqzCk.jpg – Mikayla Storms – unsplash.com/photos/9h_bJdGqzCk – photo-1594768816441-1dd241ffaa67 – free licence confirmed 30 Nov 2026
+- KL9RcnnZ1ug.jpg – Taylor Heery – unsplash.com/photos/KL9RcnnZ1ug – photo-1713979970277-d7ecdd060a61 – free licence confirmed 30 Nov 2026
+- qeq7RMYY5dQ.jpg – Dominik Mecko – unsplash.com/photos/qeq7RMYY5dQ – photo-1753724223326-d609ef49486c – free licence confirmed 30 Nov 2026
+- taQvWxbZ6q8.jpg – Elijah Pilchard – unsplash.com/photos/taQvWxbZ6q8 – photo-1703547980960-eb7c89f46a27 – free licence confirmed 30 Nov 2026
+- uFlCgt8orVE.jpg – Janosch Jost – unsplash.com/photos/uFlCgt8orVE – photo-1636738176866-ae2c0a80d614 – free licence confirmed 30 Nov 2026
+- y_63gTv2_fg.jpg – Bob Brewer – unsplash.com/photos/y_63gTv2_fg – photo-1764778607908-3f115dc671ba – free licence confirmed 30 Nov 2026
+- yyRO4K2nGl0.jpg – Patti Black – unsplash.com/photos/yyRO4K2nGl0 – photo-1716222113943-b20dafd2569b – free licence confirmed 30 Nov 2026
+- Uz6Oh6lefUU.jpg – Christine Benton – unsplash.com/photos/Uz6Oh6lefUU – photo-1517958824795-99a6159470c0 – free licence confirmed 30 Nov 2026
+- VNmXlnewbPo.jpg – Sergej (@skstrannik) – unsplash.com/photos/VNmXlnewbPo – photo-1769329529429-cde0ac4dbf9e – free licence confirmed 30 Nov 2026
+- YwjY-8Ivag4.jpg – Gene Devine – unsplash.com/photos/YwjY-8Ivag4 – photo-1512934772407-b292436089ee – free licence confirmed 30 Nov 2026
+- az4_bCuhiA8.jpg – Mateusz Zatorski – unsplash.com/photos/az4_bCuhiA8 – photo-1698653223457-05e00ad9cec2 – free licence confirmed 30 Nov 2026
+- b4_r-8M-I6g.jpg – Levi Arnold – unsplash.com/photos/b4_r-8M-I6g – photo-1682636109994-4f2bbee2fd72 – free licence confirmed 30 Nov 2026
+- bFqzRkdVsxE.jpg – Patrick Pahlke – unsplash.com/photos/bFqzRkdVsxE – photo-1640116682712-94bf1c17abe2 – free licence confirmed 30 Nov 2026
+- d3p7NVgzGP4.jpg – Kirsten LaChance – unsplash.com/photos/d3p7NVgzGP4 – photo-1513966366894-cfe5196c11c0 – free licence confirmed 30 Nov 2026
+- kCpCd6oQTCw.jpg – Holly Mandarich – unsplash.com/photos/kCpCd6oQTCw – photo-1494984858525-798dd0b282f5 – free licence confirmed 30 Nov 2026
+- liRcAa1oOsg.jpg – Veronica Dudarev – unsplash.com/photos/liRcAa1oOsg – photo-1686201719148-b442020a1cd8 – free licence confirmed 30 Nov 2026
+- Not used: 3HmP1kOdACU (free, but a hatless western rider – wrong for a riding-hat guide). 39 other draft IDs could not be confirmed (no search hit; direct page fetch blocked) – replaced in the drafts with the licensed photos above.

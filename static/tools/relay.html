@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Relay</title></head>
+<body style="font:16px sans-serif;padding:20px">Sending files…
+<script>
+// Agent helper: sends same-site media files to the window that opened this page
+// (e.g. Meta Business Suite), so agents can attach full-size images/videos.
+(async () => {
+  const q = new URLSearchParams(location.search);
+  const srcs = q.getAll('src').filter(s => s.startsWith('/social/'));
+  const files = [];
+  for (const s of srcs) {
+    const r = await fetch(s, {cache: 'no-store'});
+    const b = await r.blob();
+    files.push({name: s.split('/').pop().split('?')[0], blob: b});
+  }
+  if (window.opener) {
+    window.opener.postMessage({kind: 'rn-files', files}, '*');
+    document.body.textContent = 'Sent ' + files.length + ' file(s). You can close this window.';
+    setTimeout(() => window.close(), 1500);
+  } else {
+    document.body.textContent = 'No opener window.';
+  }
+})();
+</script></body></html>

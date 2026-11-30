@@ -1,0 +1,30 @@
+# Growth plan – Dec 2026 to Mar 2027 (Saddle & Sundry)
+
+Written 29 Nov 2026 at set-up. Reviewed by the Sunday growth marketer; changed by the board meeting or Dylan.
+Lesson from The Rented Nest: early on, traffic is the bottleneck – seasonal timing, Pinterest volume and Instagram
+Reels move the needle faster than SEO (6–18 months).
+
+## Phase 1 – Launch + Christmas (1–24 Dec)
+- Go live as soon as the domain and repo exist (target Thu 3 Dec), with 12 guides.
+- Lead with the three gift guides (practical gifts for riders, gifts for pony-mad kids, stocking fillers) on the home
+  page, /links and the first pins. Add a "last order dates" note only from retailers' own pages, dated.
+- Pinterest (once live and approved): week 1 = 3 pins/day across 6 boards (new account – ramp gently), week 2 = 5/day,
+  then the growth marketer sets the ramp. 1 pin/day per URL, 7-day same-URL rule, unique image per pin.
+- Pin bank first (added 29 Nov review): the week-1 pins are made in tools/pins.json before the account is connected
+  (register S-19), so pinning starts the same day. Week-1 order: days 1–3 the three gift guides only (1/day each),
+  days 4–7 add winter riding, first lesson, jodhpurs vs breeches, returning riders and the new safety-kit guides.
+- Content: 2 new guides per content run until 20 (register S-12); gift/stocking-filler and winter-riding first.
+
+## Phase 2 – New Year riders (27 Dec – end Feb)
+- Switch the seasonal focus on 27 Dec: returning riders, first lessons, January sales on kit, winter riding kit,
+  rugs in cold snaps.
+- Instagram live (if approved): Mon/Fri carousel, Wed Reel, Story with link sticker.
+- SEO: cluster pages around sizing and safety questions (hats, body protectors, jodhpurs vs breeches, boots).
+
+## Phase 3 – Spring (Mar)
+- Spring kit: lighter rugs, fly rugs and masks, hi-vis for lighter evenings, show-season basics for leisure riders.
+- 8-week review (register S-17): decide by end of March whether the site earns its place.
+
+## Metrics the CEO report tracks weekly
+Visits (GoatCounter), affiliate click events (amazon-*/awin-*), Pinterest impressions/saves/outbound clicks,
+Instagram reach, Search Console impressions/clicks, guides published, spend vs the £100 ceiling.
