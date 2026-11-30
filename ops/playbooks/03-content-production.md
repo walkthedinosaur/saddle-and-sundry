@@ -58,7 +58,8 @@ pin "channel": "rss" and a "release" date (YYYY-MM-DD) – one pin per day, star
 date already in tools/pins.json (and not before 11 Dec 2026, when the Tailwind trial queue ends). The board's RSS feed
 (build.py PIN_FEEDS) publishes it within 24h of that date once the site is rebuilt and pushed. A run fills up to 7 days
 ahead. Check the previous week's RSS pins appear on uk.pinterest.com/saddleandsundry; if they don't, note it in the
-register (S-26) and message Dylan. Never schedule on Tailwind again without a plan – trial schedules are used up.
+register (S-26) and message Dylan. The Tue 8 Dec run must release at least one rss pin per board for 11–17 Dec,
+because Pinterest will not connect an empty feed and the feeds get connected on 11 Dec. Never schedule on Tailwind again without a plan – trial schedules are used up.
 11. Pin volume (reset 30 Oct – read growth-plan Engine 1): fill only the OPEN slots in the next 4 days (1 slot a day
     at present, so Tue run ≤4 pins, Fri run ≤3). Make every pin FRESH in a v3 style (step 13) –
     do NOT schedule the old Tailwind drafts: they are all the same photo2 template, and Dylan asked on 3 Nov 2026 for
