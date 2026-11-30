@@ -1,6 +1,7 @@
 # Growth plan – Dec 2026 to Mar 2027 (Saddle & Sundry)
 
 Written 29 Nov 2026 at set-up. Reviewed by the Sunday growth marketer; changed by the board meeting or Dylan.
+Free channels beyond Pinterest/SEO: see ops/plan/free-traffic-plan-2026-12.md (30 Nov 2026).
 Lesson from The Rented Nest: early on, traffic is the bottleneck – seasonal timing, Pinterest volume and Instagram
 Reels move the needle faster than SEO (6–18 months).
 
