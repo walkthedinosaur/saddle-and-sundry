@@ -55,8 +55,13 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   behind a bot check from the shell; images.unsplash.com downloads work.)
 
 ## Accounts and IDs (fill in as they go live – never guess)
-- Pinterest: a NEW business account for Saddle & Sundry (Dylan creates it – A3). Tailwind account id: _not yet_.
-  **Never schedule Saddle & Sundry pins on The Rented Nest's Tailwind account (1658314) or Ledgerly's.**
+- Pinterest: business account **@saddleandsundry** (uk.pinterest.com/saddleandsundry, created 30 Nov 2026 as a separate
+  login linked in Dylan's Chrome). **Tailwind account id 1662702** (same Tailwind org as the others). Boards (ids):
+  Horse Riding Gifts UK 236579855364882533 · Pony Mad Kids Gifts …534 · Horse Rugs Guide UK …535 · Riding Clothes &
+  Boots …536 · Beginner & Returning Riders …537 · Riding Hats & Safety …538. Domain claim via the p:domain_verify meta
+  tag in build.py (PIN_VERIFY). Tailwind credits: 0 and no plan as of 30 Nov – scheduling pins costs 1 credit each, so
+  until Dylan approves credits/a plan, keep pins ready in tools/pins.json and do NOT schedule.
+  **Never schedule Saddle & Sundry pins on The Rented Nest's Tailwind account (1658314) or Ledgerly's (1662153).**
 - Instagram: professional account, no personal name (Dylan creates – A6). IG_ID: _not yet_.
 - Awin: publisher 3120264 (shared with The Rented Nest). saddleandsundry.co.uk added as a content promotional space
   (promo id 3648019) on 30 Nov 2026. Applied the same day, all PENDING approval: Naylors 112474 (5%), LeMieux UK 112598
