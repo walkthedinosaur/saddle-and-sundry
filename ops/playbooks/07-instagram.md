@@ -77,7 +77,7 @@ Standing permission from Dylan – post posts.json entries Mon/Wed/Fri, max 1 fe
 2. Open Create → Post. Keep that tab; open a second tab for slides.
 3. For each slide in order: open the PNG URL, run JS to set html/body/img `cursor:none`, body `margin:0;overflow:hidden`, img `100vw x 100vh, object-fit:fill` (await img.decode()), hover at the top-right corner, take a full-scale screenshot (not scaled), then upload_image that screenshot ID into the Create dialog's file input (re-find the gallery input after the first add).
 4. Crop 4:5 → Next → Next. Paste caption.txt exactly.
-5. HARD RULE (Dylan, 29 Nov): never share to Dylan's personal Facebook. Auto-share was switched OFF in Accounts Centre on 29 Nov (posts and stories). Before Share, check "Share to → Dylan White / Facebook" is OFF; if it shows on, switch it off ("Don't share this post"). If unsure, don't post – tell Dylan.
+5. HARD RULE (Dylan, 29 Nov): never share to Dylan's personal Facebook. Auto-share was switched OFF in Accounts Centre on 29 Nov (posts and stories). Before Share, check "Share to → Dylan's personal Facebook profile" is OFF; if it shows on, switch it off ("Don't share this post"). If unsure, don't post – tell Dylan.
 6. Share, wait for "Your post has been shared", confirm it tops the profile grid, then set `posted` + `url` in posts.json, commit and push.
 Known limit: screenshot route gives ~500px-wide slides. If quality complaints arise, move to the Meta Content Publishing API.
 
@@ -93,7 +93,7 @@ Setup (done 29 Nov): Facebook Page "Saddle & Sundry" (id 61597237133331) created
    c. Patch `HTMLInputElement.prototype.click` and `.showPicker`: for file inputs, set `this.files` from `window.__rnfiles` (via DataTransfer), dispatch input and change, and return without opening the OS dialog.
    d. Real-click **Add photo/video**. One 1080 × 1920 item should appear (remove any duplicate).
 5. Click **Edit** → **More stickers** → **Link**. Paste the guide URL with `?utm_source=instagram&utm_medium=story&utm_campaign=<slug>` and sticker text such as "See all the gifts" (25 chars max). Apply, then Apply. The sticker lands in the centre band under "Tap the link ↓" and can't be dragged, which is why the template leaves that band clear.
-6. Check the preview, then press **Share** (Share now). Verify it on instagram.com ("Your story" ring), and check the Accounts Centre auto-share to Dylan White is still OFF.
+6. Check the preview, then press **Share** (Share now). Verify it on instagram.com ("Your story" ring), and check the Accounts Centre auto-share to Dylan's personal Facebook is still OFF.
 7. Log it in posts.json (`story_posted` date) and in ops/reports/ops-daily.md.
 Reels (next to prove): Business Suite → Create reel accepts video. Try the same relay plus click-patch with reel.mp4. If it works, use it for Reels and a full-size carousel, and drop the low-res screenshot route.
 

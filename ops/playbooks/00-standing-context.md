@@ -1,6 +1,6 @@
 # Saddle & Sundry – standing context for every agent run
 
-Read this first on every run. Owner: Dylan White (walkthedinosaur@gmail.com). The business runs itself; Dylan is
+Read this first on every run. Owner: Dylan (never name him publicly – this repo is PUBLIC, so no surnames, emails or personal details here). The business runs itself; Dylan is
 consulted ONLY for the approval types below, batched into one list in the Monday CEO report.
 Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md), copying The Rented Nest's architecture.
 
@@ -9,22 +9,22 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   rugs, yard and tack room, beginner/returning riders, gifts. Practical help – what to buy, what size, what standard,
   what it typically costs. Audience: leisure and riding-club riders, returning adult riders, parents of pony-mad
   children, gift buyers. Not covered: vet/health advice, competition news, product testing.
-- Brand: **Saddle & Sundry**. Domain: **saddleandsundry.co.uk** (Dylan buys it – approval list item A1). Country UK,
+- Brand: **Saddle & Sundry**. Domain: **saddleandsundry.co.uk** (bought by Dylan; DNS on his Cloudflare, DNS only –
+  never switch the records to proxied). Country UK,
   currency £, UK English. Never use Dylan's name publicly on the business.
 - Money: affiliate commission (Awin equestrian retailers + Amazon UK). Revenue goal: steady growth over years to a
   reliable monthly income with minimal input from Dylan.
-- **Monthly spend ceiling: £100.** Current spend: £0 (domain ~£10/yr once bought; Tailwind only after Dylan's yes).
+- **Monthly spend ceiling: about £250** (Dylan's blueprint and project rules, 30 Nov 2026; was £100 in the 29 Nov draft).
+  Current spend: £0 a month (domain bought by Dylan, yearly; Tailwind only after Dylan's yes). Every spend still needs his yes.
 - Launch: pulled forward by Dylan on 29 Nov 2026 from 11 Jan 2027 to **this week**, to catch Christmas gift traffic.
 
 ## Where things live
-- Repo: **github.com/walkthedinosaur/saddle-and-sundry** (branch main) – Dylan creates it (approval list A2; agents
-  cannot create repos). UNTIL IT EXISTS, the site lives in the Rented Nest repo at `sites/equestrian/site/`
-  (walkthedinosaur/rented-nest) – work there, and never touch the Rented Nest's own content/, docs/ or tools/.
-  Once the new repo exists, the first run that sees it copies `sites/equestrian/site/` into it (keep history simple:
-  one "Import from staging" commit), turns on GitHub Pages (Settings → Pages → main /docs) if the API allows, and
-  replaces the staging folder with a README pointing to the new repo (register S-02).
-  **Scheduled runs cannot add a repository themselves** (found 30 Nov). Until Dylan has given the tasks access to
-  saddle-and-sundry (approval A11 / register S-20), a refused clone means "keep working in staging" – don't retry.
+- Repo: **github.com/walkthedinosaur/saddle-and-sundry** (branch main, PUBLIC – GitHub Pages on the free plan needs
+  that). Imported from staging on 30 Nov 2026 ("Import from staging"); GitHub Pages serves main /docs on the custom
+  domain (switched on 30 Nov; HTTPS certificate was pending that afternoon).
+  The old staging copy in the Rented Nest repo (`sites/equestrian/site/`) is FROZEN since 30 Nov – never work or
+  commit there. If a run cannot clone or push saddle-and-sundry, stop and say so in its final reply ("Saddle & Sundry
+  repo not reachable from this run") so the CEO report raises it – don't fall back to staging.
 - Commit as "Saddle & Sundry agents" <walkthedinosaur@users.noreply.github.com>.
 - `python3 build.py` builds content/ → docs/ (GitHub Pages serves docs/; CNAME saddleandsundry.co.uk). Brand settings
   (Instagram, Pinterest, GoatCounter code, Pinterest verify code, Amazon tag) are in the config block at the top of
@@ -72,6 +72,8 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   the website, Pinterest and Instagram for Saddle & Sundry at the best rate for growth, without per-post approval –
   within the playbook rules and rates, and only from the Saddle & Sundry accounts (never Dylan's personal ones, never
   The Rented Nest's or Ledgerly's).
+- Board meeting (on demand, when Dylan asks in the project): review strategy and reach, update
+  ops/plan/growth-plan-*.md and the register. No scheduled task for it.
 - Tell him plainly what's working and what isn't. Never invent numbers, prices, quotes, studies or sources.
 
 ## Rules that always apply
@@ -90,6 +92,9 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   "usage limit reached"). Keep runs focused; if a run hits the limit, log it and let the daily operator catch up.
 
 ## Approvals log
+- 30 Nov 2026 – A1 domain bought and DNS set (Cloudflare, 4 A records + www CNAME, DNS only); A2 repo created, made
+  public and imported; Pages switched on. Dylan pasted his blueprint again in the project chat; spend ceiling now about
+  £250. Outstanding hands-on items are in the latest ceo-*.md / chat approval list (B1–B9).
 - 29 Nov 2026 – Dylan: "yes to all" on A1–A10. Agents may now act on: A4 (apply to Naylors, LeMieux UK, GS Equestrian
   and TRI Equestrian on Awin once Dylan has added saddleandsundry.co.uk as a promotional space – accepting each
   programme's terms is covered by this yes), A9 (posting permission above), A10 (the two old Rented Nest-run Site #2
