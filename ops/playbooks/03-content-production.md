@@ -52,6 +52,13 @@ Output: new pins queued to ~6 days ahead, up to 2 new pages live, owned register
     next run with the built-in browser (note it in register #18).
 
 ## E. Pins
+**Saddle & Sundry has NO paid Tailwind plan (30 Nov 2026).** Steps 11 and 18 below describe Tailwind and only apply
+if Dylan buys a plan later. Until then: design pins exactly as in steps 12–14, but instead of create_posts give each new
+pin "channel": "rss" and a "release" date (YYYY-MM-DD) – one pin per day, starting the day after the last release
+date already in tools/pins.json (and not before 11 Dec 2026, when the Tailwind trial queue ends). The board's RSS feed
+(build.py PIN_FEEDS) publishes it within 24h of that date once the site is rebuilt and pushed. A run fills up to 7 days
+ahead. Check the previous week's RSS pins appear on uk.pinterest.com/saddleandsundry; if they don't, note it in the
+register (S-26) and message Dylan. Never schedule on Tailwind again without a plan – trial schedules are used up.
 11. Pin volume (reset 30 Oct – read growth-plan Engine 1): fill only the OPEN slots in the next 4 days (1 slot a day
     at present, so Tue run ≤4 pins, Fri run ≤3). Make every pin FRESH in a v3 style (step 13) –
     do NOT schedule the old Tailwind drafts: they are all the same photo2 template, and Dylan asked on 3 Nov 2026 for
