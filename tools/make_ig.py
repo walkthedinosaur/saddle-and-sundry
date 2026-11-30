@@ -68,7 +68,7 @@ def cover(p, a, b):
     <p style="margin-top:24px;color:#6b665d;font-size:36px;">{html.escape(p['sub'])}</p>
   </div>
   <div style="flex:1"></div>
-  <div class="foot" style="margin:0 0 56px 70px;align-self:flex-start;background:rgba(250,246,239,.95);border-radius:999px;padding:12px 28px 12px 14px;">{LOGO}<span>Swipe for the list →</span></div>
+  <div class="foot" style="margin:0 0 56px 70px;align-self:flex-start;background:rgba(250,246,239,.95);border-radius:999px;padding:12px 28px 12px 14px;">{LOGO}<span>{html.escape(p.get("cover_cta", "Swipe for the list →"))}</span></div>
 </div>""")
 
 
@@ -111,9 +111,9 @@ def tip(i, n, t, a, b, pop=None):
 def end(p, a, b):
     return wrap(f"""
 <div class="s" style="background:{b};color:#fbf6ea;padding:120px 90px 90px;">
-  <h2 style="font-size:88px;">The full guide is one tap away</h2>
+  <h2 style="font-size:88px;">{html.escape(p.get("end_title", "The full guide is one tap away"))}</h2>
   <p style="margin-top:44px;opacity:.95;">{html.escape(p.get("end_text", "Prices, retailers and the details are on our website – tap the link in our bio."))}</p>
-  <p style="margin-top:36px;opacity:.95;">Save this post for later ↓</p>
+  <p style="margin-top:36px;opacity:.95;">{html.escape(p.get("end_save", "Save this post for later ↓"))}</p>
   <div style="flex:1"></div>
   <div class="foot" style="background:#fbf6ea;color:#2e2419;border-radius:999px;padding:12px 28px 12px 14px;align-self:flex-start;">{LOGO}<span>saddleandsundry.co.uk</span></div>
 </div>""")
