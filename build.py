@@ -30,9 +30,9 @@ BRAND_PLAIN = "Saddle & Sundry"
 TAGLINE = "Plain-English buying guides for UK riders"
 DOMAIN = "saddleandsundry.co.uk"
 INSTAGRAM = ""   # e.g. "https://www.instagram.com/saddleandsundry/" – set when the account exists
-PINTEREST = ""   # e.g. "https://www.pinterest.com/saddleandsundry/" – set when the account exists
+PINTEREST = "https://uk.pinterest.com/saddleandsundry/"  # business account created 30 Nov 2026 (Tailwind account 1662702)
 GOATCOUNTER = ""  # e.g. "saddleandsundry" – set when the GoatCounter site exists
-PIN_VERIFY = ""   # Pinterest domain-verify code – set at launch
+PIN_VERIFY = "cad4af5b324f71e5f331f75b562ae401"  # Pinterest domain claim, 30 Nov 2026
 # ---------------------------------------
 LOGO = (ROOT / "static" / "logo.svg").read_text()
 
