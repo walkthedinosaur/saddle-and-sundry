@@ -43,7 +43,7 @@ DISCLOSURE = (
 )
 
 
-AMAZON_TAG = "therentednest-21"  # TEMPORARY: same Associates account; switch to the site's own tracking ID at launch (register S-06)
+AMAZON_TAG = "saddleandsundry-21"  # Saddle & Sundry's own tracking ID on the shared Associates account (created 30 Nov 2026, register S-06)
 SHORTCODE = re.compile(r"\{\{amazon:([^|}]+)\|([^}]+)\}\}")
 # {{awin:<advertiser id>|<destination url>|<label>}} -> Awin tracked deep link
 AWIN_PUBLISHER = "3120264"
