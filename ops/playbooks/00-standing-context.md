@@ -58,11 +58,12 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
 - Pinterest: a NEW business account for Saddle & Sundry (Dylan creates it – A3). Tailwind account id: _not yet_.
   **Never schedule Saddle & Sundry pins on The Rented Nest's Tailwind account (1658314) or Ledgerly's.**
 - Instagram: professional account, no personal name (Dylan creates – A6). IG_ID: _not yet_.
-- Awin: publisher 3120264 (shared with The Rented Nest). Dylan adds saddleandsundry.co.uk as a promotional space (A4);
-  then agents apply to Naylors 112474 (5%), LeMieux UK 112598 (5% net), GS Equestrian 49229 (4% new / 2% returning),
-  TRI Equestrian 117311 – one yes from Dylan covers the four (A4). Until approved, Awin links earn nothing.
-- Amazon UK Associates: same account as The Rented Nest; build.py uses tag therentednest-21 TEMPORARILY until Dylan
-  adds the site and creates its own tracking ID (A5). Note the 3-qualifying-sales-in-180-days rule applies to the
+- Awin: publisher 3120264 (shared with The Rented Nest). saddleandsundry.co.uk added as a content promotional space
+  (promo id 3648019) on 30 Nov 2026. Applied the same day, all PENDING approval: Naylors 112474 (5%), LeMieux UK 112598
+  (5% net), GS Equestrian 49229 (4% new / 2% returning), TRI Equestrian 117311 (Irish retailer – check it ships to the UK
+  before linking). Until a programme is approved, its Awin links earn nothing; the CEO run checks statuses weekly.
+- Amazon UK Associates: same account as The Rented Nest. saddleandsundry.co.uk added to the account's website list and
+  tracking ID **saddleandsundry-21** created on 30 Nov 2026; build.py uses it. Note the 3-qualifying-sales-in-180-days rule applies to the
   account (already running for The Rented Nest).
 - Analytics: GoatCounter site code _not yet_ (A7; read-only API token goes only in task prompts, never in the repo);
   Google Search Console + Bing Webmaster (A8 – DNS TXT record; agents give the record); IndexNow key in
