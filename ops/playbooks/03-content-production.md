@@ -107,6 +107,9 @@ because Pinterest will not connect an empty feed and the feeds get connected on 
 ## F2. Instagram (Fridays only)
 18a. Follow ops/playbooks/07-instagram.md – make next week's 3 Instagram carousel posts.
 
+## F3. Facebook Reel (Tuesdays only)
+Follow ops/playbooks/08-facebook-reels.md: one Reel a week from the best seasonal guide, Page only.
+
 ## G. Log
 19. Append a 3-line run log to ops/reports/content-log.md: (1) pages added/changed and register items ticked,
     (2) pins scheduled and queue end date, (3) credits left and any playbook fix made this run.

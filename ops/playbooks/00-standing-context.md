@@ -75,6 +75,8 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   Page id 61597029063320 – https://www.facebook.com/profile.php?id=61597029063320. No friend invites sent; Meta
   marketing emails off. Instagram @saddleandsundry (Gmail +saddle address) was suspended on creation 30 Nov;
   appeal pending – do not retry or create another account until it is decided (S-24).
+  Facebook Page Reels: playbook 08 (tool tools/make_fb_reels.py, data ops/facebook/reels.json, phone page
+  /social/facebook/). Page-only posting; Instagram untouched; Meta API not set up (R3, later).
 - Awin: publisher 3120264 (shared with The Rented Nest). saddleandsundry.co.uk added as a content promotional space
   (promo id 3648019) on 30 Nov 2026. Applied the same day, all PENDING approval: Naylors 112474 (5%), LeMieux UK 112598
   (5% net), GS Equestrian 49229 (4% new / 2% returning), TRI Equestrian 117311 (Irish retailer – check it ships to the UK
@@ -115,6 +117,8 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   "usage limit reached"). Keep runs focused; if a run hits the limit, log it and let the daily operator catch up.
 
 ## Approvals log
+- 30 Nov 2026 – Dylan: R1 yes – post the 3 Christmas Facebook Reels (1, 3, 5 Dec) as the Page only, and add a weekly
+  Reel step (playbook 08). R2 (music) and R3 (Meta API) not answered: defaults kept – no music added by us, no API for now.
 - 30 Nov 2026 – Dylan: "yes to all" on B1–B10 (launch audit, ops/reports/launch-audit-2026-11-30.md). Agents may act on:
   B9 spend ceiling about £250 confirmed; B8 owner's name/email removed from both repos' working files (git history left
   as is); B10 audit PRs merged. Dylan's hands-on steps (sign-ins, accounts, tokens – he does these himself): B1 Pinterest
