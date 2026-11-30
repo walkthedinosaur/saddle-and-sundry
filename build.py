@@ -116,7 +116,7 @@ def page(meta, inner):
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -296,12 +296,13 @@ def render_links(p, guides):
 </div></article>"""
 
 
-POP = [("#ff5c8a", "#1d1b3a"), ("#ffb627", "#1d1b3a"), ("#3d6bff", "#ffffff"), ("#c6f432", "#1d1b3a"),
-       ("#8b5cf6", "#ffffff"), ("#ff7a3d", "#1d1b3a"), ("#14b8a6", "#ffffff")]
+# Country palette (30 Nov 2026): leather, moss, brass, claret, lichen, slate, oat – (colour, text on it)
+POP = [("#6b4226", "#fdf8ee"), ("#4e6a3d", "#fdf8ee"), ("#b8893f", "#2e2419"), ("#7a2e2a", "#fdf8ee"),
+       ("#a9b07c", "#2e2419"), ("#4a5560", "#fdf8ee"), ("#c8b48a", "#2e2419")]
 
 
 def label_colour(label, order):
-    """Stable bright colour per topic label (same as the Instagram 'pop' palette)."""
+    """Stable earthy colour per topic label (same as the Instagram 'country' palette)."""
     return POP[order.index(label) % len(POP)] if label in order else POP[0]
 
 

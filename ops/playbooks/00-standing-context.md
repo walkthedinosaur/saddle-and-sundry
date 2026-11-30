@@ -18,6 +18,12 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   Current spend: £0 a month (domain bought by Dylan, yearly; Tailwind only after Dylan's yes). Every spend still needs his yes.
 - Launch: pulled forward by Dylan on 29 Nov 2026 from 11 Jan 2027 to **this week**, to catch Christmas gift traffic.
 
+## Look and feel (30 Nov 2026)
+- Country-casual, clearly different from The Rented Nest: tack-room leather browns, moss and bottle greens, tweed
+  and cream; Libre Baskerville headings + Nunito Sans body; saddle-stitch dashed rules, soft shadows, no tilted
+  "sticker" cards. Never reintroduce neon/bright colours on the site, pins or Instagram (Dylan: "lose the neon and go
+  with browns and greens"). Site styles: static/style.css ("Country look" block at the end).
+
 ## Where things live
 - Repo: **github.com/walkthedinosaur/saddle-and-sundry** (branch main, PUBLIC – GitHub Pages on the free plan needs
   that). Imported from staging on 30 Nov 2026 ("Import from staging"); GitHub Pages serves main /docs on the custom

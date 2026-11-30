@@ -21,8 +21,9 @@ latest growth review; nothing out of season. Updated every Friday run in step 5a
 - Scheduled task "Saddle & Sundry – Instagram reminder" (Mon/Wed/Fri 11:47) pushes Dylan a one-line reminder with
   that day's post. Expected reminder wording from 19 Nov: "post the carousel, then share the Story with a Link sticker to
   <guide URL>" (the Story is the only clickable route to the site; update the scheduled task's prompt only when asked). If no post exists for the day it tells him so – then the next content run must fill the gap first.
-- Visual style: theme "pop" (bright colour panel per slide) for everyday posts, "halloween" or another seasonal
-  palette for events. Every tip gets a photo that actually shows it; leave it out rather than use a mismatch.
+- Visual style: theme "country" (one earthy colour panel per slide: leather, moss, brass, bottle green, tweed, claret)
+  for everyday posts, "halloween" (muted autumn) or another seasonal palette for events. No neon or bright colours
+  (Dylan, 30 Nov 2026: "lose the neon and go with browns and greens"); "pop" is kept only as an alias of "country". Every tip gets a photo that actually shows it; leave it out rather than use a mismatch.
 - Seasonal/timely posts (Halloween, Bonfire Night, Black Friday, Christmas, January sales) beat evergreen ones in
   their week – check the calendar when picking guides.
 
