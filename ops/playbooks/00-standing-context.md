@@ -63,6 +63,9 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   until Dylan approves credits/a plan, keep pins ready in tools/pins.json and do NOT schedule.
   **Never schedule Saddle & Sundry pins on The Rented Nest's Tailwind account (1658314) or Ledgerly's (1662153).**
 - Instagram: professional account, no personal name (Dylan creates – A6). IG_ID: _not yet_.
+- Facebook Page: "Saddle & Sundry", created 30 Nov 2026 (category Website, bio + saddleandsundry.co.uk, no phone/email),
+  Page id 61597029063320 – https://www.facebook.com/profile.php?id=61597029063320. No friend invites sent; Meta
+  marketing emails off. Next: link the Instagram account to it, then Meta business portfolio + system user (S-24).
 - Awin: publisher 3120264 (shared with The Rented Nest). saddleandsundry.co.uk added as a content promotional space
   (promo id 3648019) on 30 Nov 2026. Applied the same day, all PENDING approval: Naylors 112474 (5%), LeMieux UK 112598
   (5% net), GS Equestrian 49229 (4% new / 2% returning), TRI Equestrian 117311 (Irish retailer – check it ships to the UK
