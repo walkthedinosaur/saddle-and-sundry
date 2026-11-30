@@ -31,3 +31,6 @@ private groups ask joining questions – answer honestly as "Saddle & Sundry, a 
 Weekly batch of 3–5 draft answers, approved by Dylan, posted word for word as the Page. Answers must stand alone
 without a link; add a guide link only where the group allows links, and say "#ad – the guide has shop links" when it
 does. Never the same text in two groups. Group 1: no links unless an admin agrees; at most one Monday post a fortnight.
+
+## Outcome (30 Nov 2026)
+Dylan picked 1, 2 and 3. Joined as the Page: **Equestrians UK**, **Equestrian Life – All things Horsey**. **Happy Hackers For Riders of A Certain Age UK**: join request pending; its membership question asks the member's age and requires UK residency – left unanswered for Dylan (a Page has no age). Groups 4–8 not joined.
