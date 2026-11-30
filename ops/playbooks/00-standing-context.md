@@ -14,7 +14,7 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   currency £, UK English. Never use Dylan's name publicly on the business.
 - Money: affiliate commission (Awin equestrian retailers + Amazon UK). Revenue goal: steady growth over years to a
   reliable monthly income with minimal input from Dylan.
-- **Monthly spend ceiling: about £250** (Dylan's blueprint and project rules, 30 Nov 2026; was £100 in the 29 Nov draft).
+- **Monthly spend ceiling: about £250** (confirmed by Dylan 30 Nov 2026, B9; was £100 in the 29 Nov draft).
   Current spend: £0 a month (domain bought by Dylan, yearly; Tailwind only after Dylan's yes). Every spend still needs his yes.
 - Launch: pulled forward by Dylan on 29 Nov 2026 from 11 Jan 2027 to **this week**, to catch Christmas gift traffic.
 
