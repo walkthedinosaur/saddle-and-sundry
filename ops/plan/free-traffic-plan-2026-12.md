@@ -108,6 +108,8 @@ Console impressions/clicks and Discover report (it only appears once there is en
 dropped and reported plainly.
 
 ## Approval list for Dylan (batched – recommended answers)
+**Decided 30 Nov 2026:** F1 yes, F2 yes, F3 yes (from January). F4 not approved (listen only). F5 later.
+
 - **F1** Join up to 10 UK equestrian Facebook groups **as the Saddle & Sundry Page** (list prepared first, each with
   its rules). Recommend **yes**.
 - **F2** Helpful group answers: agents draft, you approve each weekly batch before anything posts. Recommend **yes**.

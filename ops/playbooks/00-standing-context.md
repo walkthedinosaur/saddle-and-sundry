@@ -115,6 +115,11 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   "usage limit reached"). Keep runs focused; if a run hits the limit, log it and let the daily operator catch up.
 
 ## Approvals log
+- 30 Nov 2026 – Dylan: YES to F1 (join up to 10 UK rider Facebook groups as the Saddle & Sundry Page – he sees the list
+  first), F2 (weekly draft group answers, posted only after he approves each batch, word for word, as the Page), F3 (outreach
+  emails to riding clubs/schools, max 5 a week, from January; he approves template, each batch and the sending address).
+  F4 (Reddit/forum posting) not approved – listen only. F5 (YouTube Shorts) later, after the Instagram appeal.
+  See ops/plan/free-traffic-plan-2026-12.md.
 - 30 Nov 2026 – Dylan: "yes to all" on B1–B10 (launch audit, ops/reports/launch-audit-2026-11-30.md). Agents may act on:
   B9 spend ceiling about £250 confirmed; B8 owner's name/email removed from both repos' working files (git history left
   as is); B10 audit PRs merged. Dylan's hands-on steps (sign-ins, accounts, tokens – he does these himself): B1 Pinterest
