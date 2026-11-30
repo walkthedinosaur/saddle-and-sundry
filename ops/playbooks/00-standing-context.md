@@ -70,11 +70,10 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
 - Amazon UK Associates: same account as The Rented Nest. saddleandsundry.co.uk added to the account's website list and
   tracking ID **saddleandsundry-21** created on 30 Nov 2026; build.py uses it. Note the 3-qualifying-sales-in-180-days rule applies to the
   account (already running for The Rented Nest).
-- Analytics: GoatCounter site code _not yet_ (A7; read-only API token goes only in task prompts, never in the repo);
-  Google Search Console + Bing Webmaster (A8 – DNS TXT record; agents give the record); IndexNow key in
+- Analytics: GoatCounter site **saddleandsundry** (saddleandsundry.goatcounter.com, added 30 Nov 2026 on the shared
+  account; build.py GOATCOUNTER set). Read-only API token: Dylan creates it; it goes only in task prompts, never in the repo.
+  Google Search Console + Bing Webmaster (A8/B7 – DNS TXT record; agents give the record); IndexNow key in
   tools/indexnow_key.txt (file served at /<key>.txt).
-
-## How agents work with Dylan (from his blueprint)
 - Ask only for: spending money; accepting terms or creating accounts in his name; passwords, 2FA codes or payment
   details (he always does these himself); messages, emails, comments or DMs to real people; anything irreversible
   that could reasonably go either way. Everything else: decide, do, and report it weekly.
