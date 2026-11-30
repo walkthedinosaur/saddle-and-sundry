@@ -3,7 +3,7 @@
 
 Each pin entry: slug, headline, sub, label, guide, layout, photo.
   Old layouts (photo2|photo|a|b|c) use theme (sage|clay|oat|pine).
-  v3 layouts (overlay|split|poster|checklist|frame|numbered|arch|duo|script) use palette + font;
+  v3 layouts (overlay|split|poster|checklist|frame|numbered|arch|duo|script) use palette + font (country look, 30 Nov 2026);
   checklist needs points [3-4 short strings], numbered needs num, duo needs photo_b, script takes kicker.
 Run: python3 tools/make_pins.py [slugs] [--file other.json] [--out dir]   (needs Playwright + Chromium)
 Then: python3 tools/check_pin_variety.py
@@ -21,19 +21,19 @@ OUT = ROOT / "static" / "pins"
 LOGO = (ROOT / "static" / "logo.svg").read_text()
 
 THEMES = {
-    "sage": ("#a9b89b", "#6f8261", "#faf6ef", "#2b2a27"),
-    "clay": ("#e8b799", "#b9643f", "#fffaf4", "#2b2a27"),
-    "oat":  ("#f1e6d3", "#d2bd98", "#2b2a27", "#2b2a27"),
-    "pine": ("#7f9a83", "#34503f", "#faf6ef", "#2b2a27"),
+    "sage": ("#a9b89b", "#6f8261", "#fbf6ea", "#2e2419"),
+    "clay": ("#e8b799", "#b9643f", "#fffaf4", "#2e2419"),
+    "oat":  ("#f1e6d3", "#d2bd98", "#2e2419", "#2e2419"),
+    "pine": ("#7f9a83", "#34503f", "#fbf6ea", "#2e2419"),
 }
 
 CSS = """
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Nunito+Sans:wght@600;700;800&display=swap');
 * { margin:0; padding:0; box-sizing:border-box; }
-body { width:1000px; height:1500px; font-family:Inter, sans-serif; }
+body { width:1000px; height:1500px; font-family:'Nunito Sans', sans-serif; }
 .pin { width:1000px; height:1500px; position:relative; overflow:hidden; display:flex; flex-direction:column; }
 .label { font-weight:700; letter-spacing:.16em; text-transform:uppercase; font-size:30px; }
-h1 { font-family:Fraunces, Georgia, serif; font-weight:700; line-height:1.03; letter-spacing:-.02em; }
+h1 { font-family:'Libre Baskerville', Georgia, serif; font-weight:700; line-height:1.1; letter-spacing:-.02em; }
 .sub { font-size:40px; line-height:1.35; font-weight:500; }
 .foot { display:flex; align-items:center; gap:18px; font-size:34px; font-weight:700; }
 .foot svg { width:70px; height:70px; }
@@ -43,30 +43,31 @@ h1 { font-family:Fraunces, Georgia, serif; font-weight:700; line-height:1.03; le
 # v3 styles (added 3 Nov 2026 after Dylan: "the pins all look the same").
 # Each pin picks a layout + palette + font; tools/check_pin_variety.py enforces rotation.
 # palette: (background, ink on background, accent, soft tint)
-PALETTES = {
-    "terracotta": ("#c4572f", "#fff7ee", "#f6c89f", "#f3dccb"),
-    "navy":       ("#1f2d4a", "#f5efe4", "#e9b949", "#d6dbe6"),
-    "mustard":    ("#e3a92b", "#2a2118", "#fff4dc", "#f7e3b4"),
-    "forest":     ("#2f4a3a", "#f4efe3", "#e8a27c", "#d4dfd6"),
-    "blush":      ("#f2cfc4", "#3a2320", "#b5473a", "#f8e4dd"),
-    "cobalt":     ("#2747a6", "#ffffff", "#ffd166", "#dbe2f5"),
-    "charcoal":   ("#262626", "#fafafa", "#ff8a5b", "#e4e4e4"),
-    "berry":      ("#8e1f2f", "#fff3e6", "#e6c36a", "#f2d9d6"),
-    "mint":       ("#cfe6d8", "#1f3a2e", "#2f7d5b", "#e6f2ea"),
-    "lilac":      ("#d9cdea", "#2c2440", "#6b4fa0", "#ece6f4"),
-    "cream":      ("#f6efe2", "#2b2a27", "#c4572f", "#fbf7f0"),
-    "teal":       ("#1d6a6a", "#f2fbf9", "#ffcf99", "#d2e8e6"),
+PALETTES = {  # country palette (30 Nov 2026): browns, greens, tweed and cream – no neon
+    "saddle":     ("#6b4226", "#fdf8ee", "#e3c58a", "#efe3cf"),
+    "moss":       ("#4e6a3d", "#fbf6ea", "#e3c58a", "#dfe5d3"),
+    "brass":      ("#b8893f", "#2e2419", "#fbf6ea", "#efe0bf"),
+    "bottle":     ("#2f4a32", "#f4efe3", "#d9a066", "#d4dfd6"),
+    "tweed":      ("#d8c7a0", "#2e2419", "#6b4226", "#efe6d2"),
+    "claret":     ("#7a2e2a", "#fdf3e6", "#e6c36a", "#f0dcd6"),
+    "heather":    ("#7b6a7d", "#fbf6ea", "#e3c58a", "#e6e0e6"),
+    "oat":        ("#ece2cc", "#2e2419", "#8b5a2b", "#f6f0e2"),
+    "lichen":     ("#a9b07c", "#2e2419", "#2f4a32", "#e9ecd9"),
+    "conker":     ("#8b5a2b", "#fdf8ee", "#f0d9a8", "#f1e1cc"),
+    "slate":      ("#4a5560", "#f6f3ec", "#d9b25a", "#dfe2e5"),
+    "cream":      ("#f6efe2", "#2e2419", "#4e6a3d", "#fbf7f0"),
 }
-FONTS = {  # heading font, weight, letter-spacing, line-height
-    "fraunces": ("'Fraunces', Georgia, serif", 700, "-.02em", 1.03),
-    "dmserif":  ("'DM Serif Display', Georgia, serif", 400, "-.01em", 1.02),
-    "archivo":  ("'Archivo Black', Impact, sans-serif", 400, "-.02em", 1.0),
-    "playfair": ("'Playfair Display', Georgia, serif", 800, "-.01em", 1.05),
-    "space":    ("'Space Grotesk', Inter, sans-serif", 700, "-.03em", 1.0),
-    "bricolage":("'Bricolage Grotesque', Inter, sans-serif", 800, "-.03em", 0.98),
+LIGHT_BG = {"#d8c7a0", "#ece2cc", "#a9b07c", "#f6efe2", "#b8893f"}  # backgrounds that need dark text accents
+FONTS = {  # heading font, weight, letter-spacing, line-height – classic, country-magazine serifs
+    "baskerville": ("'Libre Baskerville', Georgia, serif", 700, "-.01em", 1.1),
+    "dmserif":     ("'DM Serif Display', Georgia, serif", 400, "-.01em", 1.02),
+    "playfair":    ("'Playfair Display', Georgia, serif", 800, "-.01em", 1.05),
+    "lora":        ("'Lora', Georgia, serif", 700, "-.01em", 1.08),
+    "cormorant":   ("'Cormorant Garamond', Georgia, serif", 700, "-.01em", 1.0),
+    "zilla":       ("'Zilla Slab', Rockwell, serif", 700, "-.01em", 1.02),
 }
-V3_FONTS_CSS = ("@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bricolage+Grotesque:opsz,wght@12..96,800"
-                "&family=Caveat:wght@700&family=DM+Serif+Display&family=Playfair+Display:wght@800&family=Space+Grotesk:wght@700&display=swap');")
+V3_FONTS_CSS = ("@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Lora:wght@700&family=Zilla+Slab:wght@700"
+                "&family=Caveat:wght@700&family=DM+Serif+Display&family=Playfair+Display:wght@800&family=Libre+Baskerville:wght@700&display=swap');")
 V3_LAYOUTS = {"overlay", "split", "poster", "checklist", "frame", "numbered", "arch", "duo", "script"}
 
 
@@ -76,7 +77,7 @@ def _img(name):
 
 def render_v3(p):
     bg, ink, acc, tint = PALETTES[p.get("palette", "cream")]
-    fam, wt, ls, lh = FONTS[p.get("font", "fraunces")]
+    fam, wt, ls, lh = FONTS[p.get("font", "baskerville")]
     head = html.escape(p["headline"])
     sub = html.escape(p.get("sub", ""))
     label = html.escape(p.get("label", ""))
@@ -89,7 +90,7 @@ def render_v3(p):
         body = f"""
 <div class="pin" style="background:url({photo}) center/cover;color:#fff;">
   <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.25) 50%,rgba(0,0,0,.82) 100%);"></div>
-  <div style="position:relative;margin:60px 0 0 60px;align-self:flex-start;background:{acc};color:#1d1b18;padding:14px 28px;border-radius:999px;" class="label">{label}</div>
+  <div style="position:relative;margin:60px 0 0 60px;align-self:flex-start;background:{acc};color:#2e2419;padding:14px 28px;border-radius:999px;" class="label">{label}</div>
   <div style="flex:1"></div>
   <div style="position:relative;padding:0 70px 70px;">
     {H(118, 'text-shadow:0 2px 24px rgba(0,0,0,.35);')}
@@ -115,7 +116,7 @@ def render_v3(p):
   <p class="sub" style="margin-top:26px;font-size:38px;opacity:.9;max-width:820px;">{sub}</p>
   <div style="position:relative;flex:1;margin-top:50px;">
     <div style="position:absolute;inset:0 30px 70px 30px;background:url({photo}) center/cover;border:16px solid #fff;border-radius:8px;transform:rotate(-2.5deg);box-shadow:0 18px 40px rgba(0,0,0,.25);"></div>
-    <div style="position:absolute;right:0;top:-40px;width:210px;height:210px;border-radius:50%;background:{acc};color:#1d1b18;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:28px;line-height:1.15;padding:24px;transform:rotate(8deg);text-transform:uppercase;letter-spacing:.06em;">{label}</div>
+    <div style="position:absolute;right:0;top:-40px;width:210px;height:210px;border-radius:50%;background:{acc};color:#2e2419;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:28px;line-height:1.15;padding:24px;transform:rotate(8deg);text-transform:uppercase;letter-spacing:.06em;">{label}</div>
   </div>
   <div style="margin-top:6px;">{url}</div>
 </div>"""
@@ -135,7 +136,7 @@ def render_v3(p):
 <div class="pin" style="background:{bg};padding:46px;">
   <div style="flex:1;background:url({photo}) center/cover;border-radius:22px;position:relative;display:flex;flex-direction:column;justify-content:flex-end;">
     <div style="margin:0 40px -10px;background:#fffdf8;color:#24221f;border-radius:22px;padding:50px 54px 46px;box-shadow:0 20px 50px rgba(0,0,0,.22);text-align:center;">
-      <div class="label" style="color:{bg if bg not in ('#f6efe2','#cfe6d8','#d9cdea','#f2cfc4') else acc};font-size:26px;">{label}</div>
+      <div class="label" style="color:{bg if bg not in LIGHT_BG else acc};font-size:26px;">{label}</div>
       {H(86, 'margin-top:18px;')}
       <p class="sub" style="margin-top:18px;font-size:32px;color:#6b665d;">{sub}</p>
     </div>
@@ -156,7 +157,7 @@ def render_v3(p):
     elif lay == "arch":    # photo in an arch window on a tinted background
         body = f"""
 <div class="pin" style="background:{tint};color:#24221f;align-items:center;padding:70px 80px 56px;text-align:center;">
-  <div class="label" style="color:{acc if bg in ('#f6efe2','#cfe6d8','#d9cdea','#f2cfc4','#e3a92b') else bg};">{label}</div>
+  <div class="label" style="color:{acc if bg in LIGHT_BG else bg};">{label}</div>
   {H(92, 'margin-top:20px;')}
   <div style="flex:1;width:100%;margin-top:44px;background:url({photo}) center/cover;border-radius:420px 420px 24px 24px;border:14px solid {bg};"></div>
   <p class="sub" style="margin-top:30px;font-size:34px;color:#5b564e;">{sub}</p>
@@ -202,7 +203,7 @@ def render(p):
         img = base64.b64encode((ROOT / "static" / "photos" / p["photo"]).read_bytes()).decode()
         body = f"""
 <div class="pin" style="background:url(data:image/jpeg;base64,{img}) center/cover;color:{dark};">
-  <div style="background:#faf6ef;padding:62px 64px 52px;border-bottom:12px solid {b};">
+  <div style="background:#fbf6ea;padding:62px 64px 52px;border-bottom:12px solid {b};">
     <div class="label" style="color:{b if p["theme"] != "oat" else "#8a6d45"};font-size:26px;">{label}</div>
     <h1 style="font-size:{p.get('size', 92)}px;margin-top:22px;">{head}</h1>
     <p class="sub" style="margin-top:20px;color:#6b665d;font-size:34px;">{sub}</p>
@@ -213,9 +214,9 @@ def render(p):
     elif p["layout"] == "photo":
         img = base64.b64encode((ROOT / "static" / "photos" / p["photo"]).read_bytes()).decode()
         body = f"""
-<div class="pin" style="background:#faf6ef;color:{dark};">
+<div class="pin" style="background:#fbf6ea;color:{dark};">
   <div style="height:880px;background:url(data:image/jpeg;base64,{img}) center/cover;position:relative;">
-    <div class="label" style="position:absolute;left:60px;bottom:40px;background:#faf6ef;color:{dark};padding:14px 28px;border-radius:999px;font-size:26px;">{label}</div>
+    <div class="label" style="position:absolute;left:60px;bottom:40px;background:#fbf6ea;color:{dark};padding:14px 28px;border-radius:999px;font-size:26px;">{label}</div>
   </div>
   <div style="padding:52px 64px 56px;display:flex;flex-direction:column;flex:1;border-top:14px solid {b};">
     <h1 style="font-size:84px;">{head}</h1>
@@ -235,9 +236,9 @@ def render(p):
 </div>"""
     elif p["layout"] == "b":
         body = f"""
-<div class="pin" style="background:#faf6ef;color:{dark};">
+<div class="pin" style="background:#fbf6ea;color:{dark};">
   <div style="height:640px;background:linear-gradient(150deg,{a},{b});padding:90px;display:flex;align-items:flex-end;">
-    <div class="label" style="background:#faf6ef;color:{dark};padding:16px 30px;border-radius:999px;">{label}</div>
+    <div class="label" style="background:#fbf6ea;color:{dark};padding:16px 30px;border-radius:999px;">{label}</div>
   </div>
   <div style="padding:70px 90px 90px;display:flex;flex-direction:column;flex:1;">
     <h1 style="font-size:96px;">{head}</h1>
@@ -249,7 +250,7 @@ def render(p):
     else:
         body = f"""
 <div class="pin" style="background:{b};padding:70px;">
-  <div style="background:#faf6ef;color:{dark};border-radius:36px;flex:1;padding:100px 80px 80px;display:flex;flex-direction:column;">
+  <div style="background:#fbf6ea;color:{dark};border-radius:36px;flex:1;padding:100px 80px 80px;display:flex;flex-direction:column;">
     <div class="label" style="color:{b};">{label}</div>
     <h1 style="font-size:104px;margin-top:50px;">{head}</h1>
     <div style="width:140px;height:10px;background:{a};border-radius:10px;margin:56px 0;"></div>

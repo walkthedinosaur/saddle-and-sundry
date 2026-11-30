@@ -68,8 +68,9 @@ Output: new pins queued to ~6 days ahead, up to 2 new pages live, owned register
     headline ≤7 words, sub line, label, guide URL with a #anchor that exists, board, title ≤100 chars, description
     starting "Ad – " ≤500 chars, alt. Rotate hard (changed 3 Nov 2026 – Dylan: "the pins all look the same"):
     no two pins in a row share a layout, palette or font; no layout or palette more than twice per run; match the
-    palette to the topic where it helps (berry/forest for Christmas, mustard/terracotta for Black Friday, teal/mint
-    for safety pages, navy/charcoal for sizing guides) but never the same one twice running. Checklist pins (3–4 short
+    palette to the topic where it helps (claret/bottle for Christmas, brass/conker for Black Friday, moss/lichen
+    for safety pages, slate/tweed for sizing guides) but never the same one twice running. All palettes and fonts are
+    the country look (browns, greens, tweed, cream; classic serifs) since 30 Nov 2026 – never add neon or bright colours. Checklist pins (3–4 short
     points) and numbered pins ("7 ways…") are the save-friendly formats – use at least one per run.
 13a. Search wording (added 16 Nov 2026 – Dylan approved; Pinterest reach for new pins is ~0.5 impressions, so pins
     must be found through Pinterest SEARCH, not the feed). For every pin pick ONE exact UK search phrase people type

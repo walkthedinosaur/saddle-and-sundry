@@ -26,25 +26,28 @@ THEMES = {
     "clay": ("#e8b799", "#b9643f"),
     "oat": ("#f1e6d3", "#8a6d45"),
     "pine": ("#7f9a83", "#34503f"),
-    "pop": ("#ff5c8a", "#1d1b3a"),
-    "halloween": ("#ff7518", "#16121c"),
+    "country": ("#6b4226", "#2e2419"),
+    "pop": ("#6b4226", "#2e2419"),  # old name, now renders the country palette
+    "halloween": ("#b5652a", "#2e2419"),
 }
-POP = [("#ff5c8a", "#1d1b3a"), ("#ffb627", "#1d1b3a"), ("#3d6bff", "#ffffff"), ("#c6f432", "#1d1b3a"),
-       ("#8b5cf6", "#ffffff"), ("#ff7a3d", "#1d1b3a")]  # theme "pop": bright, one colour per slide
-SPOOKY = [("#ff7518", "#16121c"), ("#6b2fd6", "#ffffff"), ("#a3ff3c", "#16121c"), ("#16121c", "#ff7518"),
-          ("#e0218a", "#ffffff"), ("#ffd23f", "#16121c")]  # theme "halloween"
-CYCLES = {"pop": POP, "halloween": SPOOKY}
+# Country palette (30 Nov 2026, Dylan: "lose the neon, go with browns and greens"):
+# saddle leather, moss, brass, bottle green, tweed oat, claret – one colour per slide
+COUNTRY = [("#6b4226", "#fdf8ee"), ("#4e6a3d", "#fdf8ee"), ("#b8893f", "#2e2419"), ("#2f4a32", "#fdf8ee"),
+           ("#d8c7a0", "#2e2419"), ("#7a2e2a", "#fdf8ee")]
+SPOOKY = [("#b5652a", "#fdf8ee"), ("#4b2e3f", "#fdf8ee"), ("#7d8a3e", "#fdf8ee"), ("#2e2419", "#e0a050"),
+          ("#7a2e2a", "#fdf8ee"), ("#d9b25a", "#2e2419")]  # theme "halloween" (muted autumn)
+CYCLES = {"country": COUNTRY, "pop": COUNTRY, "halloween": SPOOKY}
 CSS = """
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Nunito+Sans:wght@600;700;800&display=swap');
 * { margin:0; padding:0; box-sizing:border-box; }
-body { width:1080px; height:1350px; font-family:Inter, sans-serif; color:#2b2a27; }
+body { width:1080px; height:1350px; font-family:'Nunito Sans', sans-serif; color:#2e2419; }
 .s { width:1080px; height:1350px; position:relative; overflow:hidden; display:flex; flex-direction:column; }
 .label { font-weight:700; letter-spacing:.16em; text-transform:uppercase; font-size:28px; }
-h1, h2 { font-family:Fraunces, Georgia, serif; font-weight:700; line-height:1.05; letter-spacing:-.02em; }
+h1, h2 { font-family:'Libre Baskerville', Georgia, serif; font-weight:700; line-height:1.12; letter-spacing:-.01em; }
 p { font-size:40px; line-height:1.4; font-weight:500; }
 .foot { display:flex; align-items:center; gap:16px; font-size:30px; font-weight:700; }
 .foot svg { width:60px; height:60px; }
-.num { font-family:Fraunces, Georgia, serif; font-weight:700; font-size:150px; line-height:1; }
+.num { font-family:'Libre Baskerville', Georgia, serif; font-weight:700; font-size:150px; line-height:1; }
 """
 
 
@@ -59,7 +62,7 @@ def cover(p, a, b):
         img = f"background:url(data:image/jpeg;base64,{data}) center/cover;"
     return wrap(f"""
 <div class="s" style="{img or f'background:{a};'}">
-  <div style="background:#faf6ef;margin:70px;padding:64px 60px;border-radius:32px;border-bottom:12px solid {b};">
+  <div style="background:#fbf6ea;margin:70px;padding:64px 60px;border-radius:32px;border-bottom:12px solid {b};">
     <div class="label" style="color:{b};">{html.escape(p['label'])}</div>
     <h1 style="font-size:{p.get('size', 96)}px;margin-top:24px;">{html.escape(p['headline'])}</h1>
     <p style="margin-top:24px;color:#6b665d;font-size:36px;">{html.escape(p['sub'])}</p>
@@ -75,12 +78,12 @@ def photo_css(name):
 
 
 def tip(i, n, t, a, b, pop=None):
-    bg, fg, sub = "#faf6ef", "#2b2a27", "#4a4740"
+    bg, fg, sub = "#fbf6ea", "#2e2419", "#4a4740"
     if pop:
         bg, fg = pop[(i - 1) % len(pop)]
         sub = fg
     foot = f'''<div class="foot" style="justify-content:space-between;color:{fg};"><span style="display:flex;align-items:center;gap:16px;">{LOGO}Saddle &amp; Sundry</span><span style="opacity:.75;">{i}/{n}</span></div>'''
-    badge_bg, badge_fg, badge_bd = ("#ffffff", "#1d1b3a", "#1d1b3a") if pop else ("#faf6ef", b, a)
+    badge_bg, badge_fg, badge_bd = ("#fbf6ea", "#2e2419", "#b8893f") if pop else ("#fbf6ea", b, a)
     if t.get("photo"):  # photo top, text below
         return wrap(f"""
 <div class="s" style="background:{bg};">
@@ -107,12 +110,12 @@ def tip(i, n, t, a, b, pop=None):
 
 def end(p, a, b):
     return wrap(f"""
-<div class="s" style="background:{b};color:#faf6ef;padding:120px 90px 90px;">
+<div class="s" style="background:{b};color:#fbf6ea;padding:120px 90px 90px;">
   <h2 style="font-size:88px;">The full guide is one tap away</h2>
   <p style="margin-top:44px;opacity:.95;">{html.escape(p.get("end_text", "Prices, retailers and the details are on our website – tap the link in our bio."))}</p>
   <p style="margin-top:36px;opacity:.95;">Save this post for later ↓</p>
   <div style="flex:1"></div>
-  <div class="foot" style="background:#faf6ef;color:#2b2a27;border-radius:999px;padding:12px 28px 12px 14px;align-self:flex-start;">{LOGO}<span>saddleandsundry.co.uk</span></div>
+  <div class="foot" style="background:#fbf6ea;color:#2e2419;border-radius:999px;padding:12px 28px 12px 14px;align-self:flex-start;">{LOGO}<span>saddleandsundry.co.uk</span></div>
 </div>""")
 
 
@@ -124,17 +127,17 @@ def story(p, a, b):
     bg = photo_css(p["photo"]) if p.get("photo") else f"background:{a};"
     hook = p.get("story_hook") or f"All {len(p['tips'])} ideas + the details in our full guide"
     return f"""<!doctype html><html><head><meta charset='utf-8'><style>{CSS}
-body {{ height:1920px; background:#faf6ef; }}</style></head><body>
-<div style="width:1080px;height:1920px;position:relative;overflow:hidden;background:#faf6ef;">
-  <div style="position:absolute;left:0;right:0;top:0;height:10px;background:linear-gradient(90deg,#ff5c8a 0 20%,#ffb627 20% 40%,#3d6bff 40% 60%,#c6f432 60% 80%,#8b5cf6 80%);"></div>
+body {{ height:1920px; background:#fbf6ea; }}</style></head><body>
+<div style="width:1080px;height:1920px;position:relative;overflow:hidden;background:#fbf6ea;">
+  <div style="position:absolute;left:0;right:0;top:0;height:10px;background:#2f4a32;border-bottom:4px dashed #b8893f;"></div>
   <div style="position:absolute;left:60px;right:60px;top:140px;background:#fff;padding:48px 52px 52px;border-radius:34px;box-shadow:12px 12px 0 {b};">
     <div class="label" style="color:{b};font-size:26px;">{html.escape(p['label'])}</div>
     <h1 style="font-size:{min(p.get('size', 96), 84)}px;margin-top:20px;">{html.escape(p['headline'])}</h1>
     <p style="margin-top:18px;color:#6b665d;font-size:32px;">{html.escape(p['sub'])}</p>
   </div>
   <div style="position:absolute;left:60px;right:60px;top:700px;text-align:center;">
-    <h2 style="font-size:78px;color:#1d1b3a;">Tap the link <span style="color:#ff5c8a;">↓</span></h2>
-    <p style="margin-top:10px;font-size:34px;line-height:1.25;color:#1d1b3a;font-weight:700;">{html.escape(hook)}</p>
+    <h2 style="font-size:78px;color:#2e2419;">Tap the link <span style="color:#8b5a2b;">↓</span></h2>
+    <p style="margin-top:10px;font-size:34px;line-height:1.25;color:#2e2419;font-weight:700;">{html.escape(hook)}</p>
   </div>
   <div style="position:absolute;left:40px;right:40px;top:1080px;height:600px;border-radius:44px;{bg}box-shadow:14px 14px 0 {b};"></div>
 </div></body></html>"""
@@ -203,7 +206,7 @@ def write_index(posts):
     (OUT / "index.html").write_text(f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>Instagram posts – Saddle &amp; Sundry</title><style>
-body{{font-family:system-ui,sans-serif;margin:0;padding:16px;background:#faf6ef;color:#2b2a27}}
+body{{font-family:system-ui,sans-serif;margin:0;padding:16px;background:#fbf6ea;color:#2e2419}}
 section{{margin:0 0 40px}} h2{{font-size:18px}} .m{{color:#6b665d;font-size:14px}}
 .row{{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory}} .row img{{width:78vw;max-width:360px;scroll-snap-align:start;border-radius:8px}}
 .story{{display:flex;gap:12px;align-items:flex-start;margin-top:12px;background:#fff;border-radius:10px;padding:10px}} .story img{{width:34vw;max-width:180px;border-radius:8px;flex:none}} .story p{{margin:0;font-size:14px;word-break:break-word}}

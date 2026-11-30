@@ -1,14 +1,14 @@
 :root {
-  --cream: #faf6ef;
-  --paper: #ffffff;
-  --ink: #2b2a27;
-  --muted: #6b665d;
-  --sage: #4f7a63;
-  --sage-deep: #2f5d46;
-  --clay: #a8673a;
-  --line: #e7dfd2;
-  --serif: "Fraunces", Georgia, "Times New Roman", serif;
-  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --cream: #f3ecdd;
+  --paper: #fffaf0;
+  --ink: #2e2419;
+  --muted: #6a5d4b;
+  --sage: #5d6e3f;
+  --sage-deep: #2f4a32;
+  --clay: #8b5a2b;
+  --line: #dccfb6;
+  --serif: "Libre Baskerville", Georgia, "Times New Roman", serif;
+  --sans: "Nunito Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -71,7 +71,7 @@ article ul, article ol { padding-left: 22px; }
 article li { margin: 6px 0; }
 .meta { font-size: 14px; color: var(--muted); margin-bottom: 28px; }
 
-.disclosure { background: #fff7ef; border: 1px solid #f0d9c6; border-radius: 10px; padding: 12px 16px; font-size: 14px; color: #5a4636; margin: 0 0 32px; }
+.disclosure { background: #f7efe0; border: 1px solid #e2cfae; border-radius: 10px; padding: 12px 16px; font-size: 14px; color: #5a4630; margin: 0 0 32px; }
 .disclosure strong { color: var(--clay); }
 
 .idea { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin: 18px 0; }
@@ -102,9 +102,9 @@ article .section-img { display:block; width:100%; height:auto; aspect-ratio: 16 
 .related { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); }
 .related h2 { font-size: 22px; margin-top: 0; }
 
-.signup { background: #f4f1ea; border-radius: 12px; padding: 20px 22px; margin: 36px 0; }
+.signup { background: #ebe4d2; border-radius: 12px; padding: 20px 22px; margin: 36px 0; }
 .signup .signup-title { margin-top: 0; }
-.btn { display: inline-block; background: #4F5F45; color: #fff !important; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+.btn { display: inline-block; background: #2f4a32; color: #fff !important; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; }
 .shop-line a { display:inline-block; font-size:14.5px; font-weight:600; text-decoration:none; background: var(--sage-deep); color:#fff; padding:7px 14px; border-radius:999px; margin-left:4px; }
 
 /* Data pages (added 22 Oct 2026) */
@@ -132,8 +132,10 @@ article .section-img { display:block; width:100%; height:auto; aspect-ratio: 16 
 
 .related .follow{margin-top:1.2rem;font-weight:600}
 
-/* ===== Brighter look (30 Oct 2026) – same palette as the Instagram posts ===== */
-:root { --pink:#ff5c8a; --sun:#ffb627; --blue:#3d6bff; --lime:#c6f432; --violet:#8b5cf6; --navy:#1d1b3a; }
+/* ===== Accent layer (30 Oct 2026; recoloured to the country palette 30 Nov 2026) =====
+   Variable names kept from the old bright scheme so later rules still work:
+   pink = saddle leather, sun = brass, blue = moss, lime = lichen, violet = conker, navy = dark tack brown. */
+:root { --pink:#8b5a2b; --sun:#b8893f; --blue:#4e6a3d; --lime:#a9b07c; --violet:#6b3e26; --navy:#2e2419; }
 .site-header { background: var(--cream); position: relative; }
 .site-header::after { content:""; position:absolute; left:0; right:0; bottom:-1px; height:5px;
   background: linear-gradient(90deg, var(--pink) 0 20%, var(--sun) 20% 40%, var(--blue) 40% 60%, var(--lime) 60% 80%, var(--violet) 80% 100%); }
@@ -151,7 +153,7 @@ article .section-img { display:block; width:100%; height:auto; aspect-ratio: 16 
 .pill-ghost { border: 2px solid var(--navy); color: var(--navy); }
 .pill-ghost:hover { background: var(--navy); color: #fff; }
 .collage { position: relative; height: 420px; }
-.collage img { position:absolute; width: 62%; aspect-ratio: 4/5; object-fit: cover; border-radius: 18px; border: 6px solid #fff; box-shadow: 0 14px 30px rgba(29,27,58,.18); }
+.collage img { position:absolute; width: 62%; aspect-ratio: 4/5; object-fit: cover; border-radius: 18px; border: 6px solid #fff; box-shadow: 0 14px 30px rgba(46,36,25,.18); }
 .collage .t1 { left: 0; top: 30px; transform: rotate(-6deg); outline: 6px solid var(--sun); }
 .collage .t2 { right: 0; top: 0; width: 52%; transform: rotate(5deg); outline: 6px solid var(--blue); }
 .collage .t3 { left: 26%; bottom: -10px; width: 46%; transform: rotate(2deg); outline: 6px solid var(--pink); }
@@ -166,7 +168,7 @@ article .section-img { display:block; width:100%; height:auto; aspect-ratio: 16 
 .chip.on { background: var(--c); color: var(--t); }
 
 /* Cards */
-.card { --c: var(--pink); --t: var(--navy); border: 0; box-shadow: 0 2px 0 rgba(29,27,58,.06), 0 6px 18px rgba(29,27,58,.06); border-bottom: 6px solid var(--c); }
+.card { --c: var(--pink); --t: var(--navy); border: 0; box-shadow: 0 2px 0 rgba(46,36,25,.06), 0 6px 18px rgba(46,36,25,.06); border-bottom: 6px solid var(--c); }
 .card:hover { transform: translateY(-4px) rotate(-.3deg); box-shadow: 6px 6px 0 var(--c); }
 .card .swatch span { background: var(--c); color: var(--t); font-family: var(--sans); font-weight: 700; font-size: 13px; letter-spacing: .02em; }
 .card .go { display:inline-block; margin-top: 14px; font-weight: 700; font-size: 14.5px; color: var(--navy); border-bottom: 3px solid var(--c); }
@@ -180,23 +182,23 @@ article h2:nth-of-type(5n+2)::after { background: var(--sun); }
 article h2:nth-of-type(5n+3)::after { background: var(--blue); }
 article h2:nth-of-type(5n+4)::after { background: var(--lime); }
 article h2:nth-of-type(5n+5)::after { background: var(--violet); }
-.idea { border: 0; border-left: 8px solid var(--pink); box-shadow: 0 4px 16px rgba(29,27,58,.06); }
+.idea { border: 0; border-left: 8px solid var(--pink); box-shadow: 0 4px 16px rgba(46,36,25,.06); }
 .idea:nth-of-type(5n+2) { border-left-color: var(--sun); }
 .idea:nth-of-type(5n+3) { border-left-color: var(--blue); }
 .idea:nth-of-type(5n+4) { border-left-color: var(--lime); }
 .idea:nth-of-type(5n+5) { border-left-color: var(--violet); }
 .idea .shop a, .shop-line a { background: var(--navy); }
 .idea .shop a:hover, .shop-line a:hover { background: var(--pink); color: var(--navy); }
-.tip { border-left: 0; background: #fff6d6; border-radius: 12px; padding: 14px 18px; color: var(--navy); }
-.tip::before { content: "Tip  "; font-weight: 800; color: #8a5a00; }
+.tip { border-left: 0; background: #efe8d6; border-radius: 12px; padding: 14px 18px; color: var(--navy); }
+.tip::before { content: "Tip  "; font-weight: 800; color: #4d5f33; }
 article .hero { box-shadow: 8px 8px 0 var(--sun); }
-.related { border-top: 0; background: #fff; border-radius: 16px; padding: 24px 24px 20px; box-shadow: 0 4px 16px rgba(29,27,58,.06); }
+.related { border-top: 0; background: #fff; border-radius: 16px; padding: 24px 24px 20px; box-shadow: 0 4px 16px rgba(46,36,25,.06); }
 .related .follow a { color: var(--pink); }
 .btn { background: var(--pink); color: var(--navy) !important; box-shadow: 3px 3px 0 var(--navy); }
-.signup { background: #efe9ff; }
+.signup { background: #ebe4d2; }
 
 /* Footer */
-.site-footer { background: var(--navy); color: #d9d6ea; border-top: 0; }
+.site-footer { background: var(--navy); color: #e6dcc6; border-top: 0; }
 .site-footer a { color: #fff; }
 .site-footer a:hover { color: var(--lime); }
 
@@ -226,17 +228,17 @@ section.hero { overflow-x: clip; }
 .season-links a:hover { transform: translateY(-1px); box-shadow: 3px 3px 0 #fff; }
 
 /* Direct shop buttons (#89, board 19 Nov): home seasonal cards + /links picks */
-.season-ad { font-size: 13px; margin: -4px 0 12px; color: #d9d6ee; }
+.season-ad { font-size: 13px; margin: -4px 0 12px; color: #e6dcc6; }
 .season-ad strong { color: var(--sun); } .season-ad a { color: #fff; }
 .season-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 0 0 14px; }
 .scard { background: #fff; color: var(--navy); border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 6px; }
 .scard-guide { font-weight: 700; color: var(--navy); font-size: 16px; }
-.scard-item { font-size: 13px; color: #4a4766; line-height: 1.3; flex: 1; }
+.scard-item { font-size: 13px; color: #5e5446; line-height: 1.3; flex: 1; }
 .scard .shop a, .picks .shop a { display: inline-block; background: var(--pink); color: var(--navy); font-weight: 700; font-size: 14px; text-decoration: none; padding: 8px 12px; border-radius: 999px; line-height: 1.2; }
 .scard .shop a:hover, .picks .shop a:hover { box-shadow: 2px 2px 0 var(--navy); }
 .picks { margin: 0 0 32px; }
 .picks h2 { margin: 0 0 8px; }
-.picks-ad { font-size: 14px; background: #fff7ef; border: 1px solid #f0d9c6; border-radius: 10px; padding: 10px 14px; color: #5a4636; margin: 0 0 12px; }
+.picks-ad { font-size: 14px; background: #f7efe0; border: 1px solid #e2cfae; border-radius: 10px; padding: 10px 14px; color: #5a4630; margin: 0 0 12px; }
 .picks-ad strong { color: var(--clay); }
 .picklist { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
 .picklist li { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin: 0; max-width: none; padding: 12px 14px; border: 1.5px solid var(--navy); border-radius: 14px; background: #fff; }
@@ -281,7 +283,7 @@ article.guide .hero { margin: 0 0 28px; }
 .guide .ideas > .idea { margin: 0; }
 .guide .idea { position: relative; display: flex; flex-direction: column; background: #fff; border: 0;
   border-left: 8px solid var(--accent, var(--pink)); border-radius: 16px; padding: 18px 20px 20px;
-  box-shadow: 0 4px 16px rgba(29,27,58,.07); transition: transform .15s ease, box-shadow .15s ease; }
+  box-shadow: 0 4px 16px rgba(46,36,25,.07); transition: transform .15s ease, box-shadow .15s ease; }
 .guide .idea:hover { transform: translateY(-3px); box-shadow: 6px 6px 0 var(--accent, var(--pink)); }
 .guide .idea:has(h3:target) { box-shadow: 0 0 0 4px var(--sun), 6px 6px 0 4px var(--navy); }
 .guide .idea h3 { font-size: 21px; margin: 0 0 6px; }
@@ -299,11 +301,11 @@ article.guide .hero { margin: 0 0 28px; }
 .guide .idea.has-img { padding: 0; overflow: hidden; border-left: 0; border-bottom: 6px solid var(--accent, var(--pink)); }
 .guide .idea.has-img > :not(.idea-fig):not(.tag) { margin-left: 20px; margin-right: 20px; }
 .guide .idea.has-img > .shop { padding-bottom: 20px; }
-.idea-fig { position: relative; margin: 0 0 16px; aspect-ratio: 4 / 3; overflow: hidden; background: #efe7da; }
+.idea-fig { position: relative; margin: 0 0 16px; aspect-ratio: 4 / 3; overflow: hidden; background: #e6dcc6; }
 .idea-fig img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
 .guide .idea:hover .idea-fig img { transform: scale(1.04); }
 .idea-note { position: absolute; right: 8px; bottom: 8px; font: 600 11px/1 var(--sans); letter-spacing: .02em;
-  color: #fff; background: rgba(29,27,58,.66); padding: 5px 8px; border-radius: 999px; pointer-events: none; }
+  color: #fff; background: rgba(46,36,25,.66); padding: 5px 8px; border-radius: 999px; pointer-events: none; }
 .guide .idea.has-img .tag { position: absolute; top: 12px; left: 12px; z-index: 1; margin: 0; box-shadow: 2px 2px 0 var(--navy); }
 /* jumping to a card's h3 (Pinterest #anchors, picks) should show its photo too */
 .guide .idea.has-img h3[id] { scroll-margin-top: calc((100vw - 32px) * .75 + 36px); }
@@ -334,9 +336,9 @@ article.guide .hero { margin: 0 0 28px; }
 .guide-body > .picks { max-width: none; }
 .guide .pick { position: relative; scroll-snap-align: start; display: flex; flex-direction: column; min-height: 44px;
   background: #fff; color: var(--navy); text-decoration: none; border-radius: 16px; overflow: hidden;
-  box-shadow: 0 4px 14px rgba(29,27,58,.08); counter-increment: pick; transition: transform .15s ease, box-shadow .15s ease; }
+  box-shadow: 0 4px 14px rgba(46,36,25,.08); counter-increment: pick; transition: transform .15s ease, box-shadow .15s ease; }
 .guide .pick:hover { color: var(--navy); transform: translateY(-3px); box-shadow: 5px 5px 0 var(--pink); }
-.guide .pick img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: #efe7da; }
+.guide .pick img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: #e6dcc6; }
 .guide .pick span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   min-height: calc(2 * 1.25em + 22px); padding: 11px 12px; font-weight: 700; font-size: 14.5px; line-height: 1.25; }
 .guide .pick { align-self: start; }
@@ -358,7 +360,7 @@ article.guide .hero { margin: 0 0 28px; }
 
 /* Gallery mosaic (2–4 photos) */
 .guide .gallery { display: grid; gap: 10px; grid-template-columns: 1fr 1fr; grid-auto-rows: clamp(180px, 46vw, 380px); margin: 8px auto 26px; }
-.guide .gallery img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; background: #efe7da; }
+.guide .gallery img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; background: #e6dcc6; }
 .guide .gallery:has(> img:nth-child(3)) { grid-template-columns: 3fr 2fr; grid-auto-rows: clamp(110px, 25vw, 220px); }
 .guide .gallery:has(> img:nth-child(3)) > img:first-child { grid-row: span 2; }
 .guide .gallery:has(> img:nth-child(4)) { grid-template-columns: 2fr 1fr 1fr; }
@@ -367,9 +369,9 @@ article.guide .hero { margin: 0 0 28px; }
   .guide .gallery:has(> img:nth-child(3)) { grid-auto-rows: clamp(110px, 18vw, 210px); } }
 
 /* Tip callout */
-.guide .tip { background: #fff6d6; border-left: 6px solid var(--sun); border-radius: 14px; padding: 14px 18px 14px 18px; color: var(--navy); }
+.guide .tip { background: #efe8d6; border-left: 6px solid var(--sun); border-radius: 14px; padding: 14px 18px 14px 18px; color: var(--navy); }
 .guide .tip:has(> strong:first-child)::before { content: none; }
-.guide aside.tip > strong:first-child { display: block; font: 800 12.5px/1.2 var(--sans); text-transform: uppercase; letter-spacing: .1em; color: #8a5a00; margin-bottom: 6px; }
+.guide aside.tip > strong:first-child { display: block; font: 800 12.5px/1.2 var(--sans); text-transform: uppercase; letter-spacing: .1em; color: #4d5f33; margin-bottom: 6px; }
 
 /* Related guides with thumbnails */
 .related-list { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 12px; }
@@ -406,3 +408,128 @@ article.guide .hero { margin: 0 0 28px; }
 .quick-buys .shop a:hover { box-shadow: 2px 2px 0 var(--navy); }
 .quick-buys .why { font-size: 14px; }
 .quick-buys .tip { margin-top: 12px; }
+
+/* ===== Country look (30 Nov 2026) =====
+   Dylan: "more country casual … lose the neon and go with browns and greens".
+   Tack-room leather, moss, tweed and cream; saddle-stitch dashes instead of rainbow bars;
+   soft shadows instead of hard offset "sticker" shadows; no tilted cards. */
+:root { --stitch: rgba(139,90,43,.55); --tweed: #e9e0cc; --bottle: #2f4a32; --parchment: #fbf6ea; }
+body {
+  background-color: var(--cream);
+  background-image:
+    repeating-linear-gradient(45deg, rgba(110,90,60,.025) 0 2px, transparent 2px 6px),
+    repeating-linear-gradient(-45deg, rgba(70,90,50,.02) 0 2px, transparent 2px 6px);
+}
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.01em; }
+h1 { line-height: 1.12; }
+a { color: var(--bottle); }
+a:hover { color: var(--clay); }
+
+/* Header: cream band, saddle-stitch line, green rule */
+.site-header { background: var(--parchment); border-bottom: 3px solid var(--bottle); }
+.site-header::after { height: 0; bottom: 6px; left: 0; right: 0; background: none;
+  border-top: 2px dashed var(--stitch); }
+.brand span { font-weight: 700; font-size: 21px; letter-spacing: 0; }
+.nav a { font-weight: 700; color: var(--ink); }
+.nav a:hover { color: var(--clay); }
+
+/* Hero */
+.eyebrow { color: var(--clay); font-family: var(--serif); font-style: italic; text-transform: none;
+  letter-spacing: 0; font-size: 17px; font-weight: 400; }
+.hero h1 .mark { background: none; color: var(--bottle); font-style: italic; padding: 0;
+  text-decoration: underline; text-decoration-color: var(--sun); text-decoration-thickness: .08em; text-underline-offset: .14em; }
+.pill { border-radius: 6px; font-weight: 700; letter-spacing: .01em; }
+.pill-pink { background: var(--bottle); color: var(--parchment); box-shadow: 0 2px 0 #1d2f20; }
+.pill-pink:hover { background: var(--clay); color: var(--parchment); transform: none; box-shadow: 0 2px 0 #5c3a1b; }
+.pill-ghost { border: 2px solid var(--clay); color: var(--clay); background: transparent; }
+.pill-ghost:hover { background: var(--clay); color: var(--parchment); }
+
+/* Snapshot collage: photos pinned up in the tack room, gentle angles, cream mounts */
+.collage img { border: 8px solid var(--parchment); border-radius: 4px; outline: 1px solid var(--line);
+  box-shadow: 0 10px 24px rgba(46,36,25,.18); }
+.collage .t1 { transform: rotate(-3deg); outline: 1px solid var(--line); }
+.collage .t2 { transform: rotate(2.5deg); outline: 1px solid var(--line); }
+.collage .t3 { transform: rotate(1deg); outline: 1px solid var(--line); }
+/* Rosette badge */
+.collage .sticker { background: var(--bottle); color: var(--parchment); font-family: var(--serif); font-style: italic; font-weight: 400;
+  font-size: 17px; line-height: 1.2; transform: rotate(-6deg);
+  border: 2px dashed rgba(251,246,234,.6); box-shadow: 0 0 0 6px var(--sun), 0 0 0 9px var(--bottle), 0 8px 20px rgba(46,36,25,.3); }
+
+/* Topic chips */
+.chip { --c: var(--ink); --t: var(--parchment); border-width: 1.5px; background: var(--parchment); color: var(--ink);
+  border-radius: 6px; font-weight: 700; }
+
+/* Guide cards */
+.card { border: 1px solid var(--line); border-bottom: 4px solid var(--c); border-radius: 8px; background: var(--paper);
+  box-shadow: 0 2px 8px rgba(46,36,25,.06); }
+.card:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(46,36,25,.12); }
+.card .swatch span { border-radius: 4px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: 11.5px; }
+.card .go { color: var(--clay); border-bottom: 1.5px dashed var(--stitch); }
+.section-title { font-size: 32px; }
+.section-title::after { content: ""; display: block; width: 64px; margin-top: 10px; border-top: 2px dashed var(--stitch); }
+
+/* Seasonal strip: bottle-green panel with a stitched edge */
+.season-in { background: var(--bottle); border-radius: 10px; box-shadow: 0 8px 22px rgba(46,36,25,.18);
+  outline: 2px dashed rgba(251,246,234,.35); outline-offset: -9px; }
+.season-title { font-weight: 700; }
+.season-links a, .season-links a:nth-child(n) { background: var(--parchment); color: var(--ink); border-radius: 6px; }
+.season-links a:nth-child(5n+2) { background: var(--tweed); } .season-links a:nth-child(5n+3) { background: #d9c9a3; }
+.season-links a:hover { transform: none; box-shadow: none; background: var(--sun); color: var(--ink); }
+.season-ad strong { color: #e3c58a; }
+.scard { background: var(--parchment); border-radius: 8px; }
+.scard .shop a, .picks .shop a, .quick-buys .shop a { background: var(--bottle); color: var(--parchment); border-radius: 6px; }
+.scard .shop a:hover, .picks .shop a:hover, .quick-buys .shop a:hover { background: var(--clay); color: var(--parchment); box-shadow: none; }
+.picklist li { border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
+
+/* Guides */
+article .eyebrow { background: none; color: var(--clay); padding: 0; border-radius: 0; }
+article h2::after { width: 56px; height: 0; border-radius: 0; background: none; border-top: 2px dashed var(--stitch); }
+article h2:nth-of-type(n)::after { background: none; }
+.idea { border-left-width: 5px; border-radius: 8px; background: var(--paper); }
+.idea .shop a, .shop-line a { background: var(--bottle); color: var(--parchment); border-radius: 6px; }
+.idea .shop a:hover, .shop-line a:hover { background: var(--clay); color: var(--parchment); }
+.tip { background: var(--tweed); color: var(--ink); border-left: 5px solid var(--blue); border-radius: 8px; }
+.tip::before { color: #4d5f33; }
+article .hero { box-shadow: 0 12px 28px rgba(46,36,25,.16); border-radius: 8px; }
+.related { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; }
+.related .follow a { color: var(--clay); }
+.btn { background: var(--bottle); color: var(--parchment) !important; box-shadow: none; border-radius: 6px; }
+.btn:hover { background: var(--clay); }
+.disclosure, .picks-ad { border-radius: 8px; }
+
+/* Visual guide pages */
+.guide .idea { background: var(--paper); border-radius: 10px; box-shadow: 0 3px 12px rgba(46,36,25,.07); border-left-width: 5px; }
+.guide .idea:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(46,36,25,.12); }
+.guide .idea:has(h3:target) { box-shadow: 0 0 0 3px var(--sun), 0 10px 22px rgba(46,36,25,.14); }
+.guide .idea.has-img { border-bottom-width: 4px; }
+.guide .idea .shop a, .guide .shop-line a { background: var(--bottle); color: var(--parchment); border-radius: 6px; box-shadow: 0 2px 0 #1d2f20; }
+.guide .idea .shop a + a, .guide .shop-line a + a { background: transparent; color: var(--clay); box-shadow: inset 0 0 0 1.5px var(--clay); }
+.guide .idea .shop a:hover, .guide .shop-line a:hover { background: var(--clay); color: var(--parchment); transform: none; box-shadow: 0 2px 0 #5c3a1b; }
+.guide .tag { background: var(--tweed); color: var(--ink); border-radius: 4px; border: 1px solid var(--line); }
+.guide .idea.has-img .tag { box-shadow: none; background: var(--parchment); }
+.idea-note { background: rgba(46,36,25,.7); }
+.guide .pick { background: var(--paper); border-radius: 10px; border: 1px solid var(--line); }
+.guide .pick:hover { box-shadow: 0 10px 22px rgba(46,36,25,.14); }
+.guide .pick::before, .guide .pick:nth-child(n)::before { background: var(--bottle); color: var(--parchment); box-shadow: 0 0 0 2px var(--parchment); font-family: var(--serif); }
+.guide .pick::after { background: rgba(251,246,234,.94); }
+.guide .gallery img { border-radius: 8px; }
+.guide .tip { background: var(--tweed); border-left: 5px solid var(--blue); border-radius: 8px; color: var(--ink); }
+.guide aside.tip > strong:first-child { color: #4d5f33; }
+.related-list img, .related-list .rel-swatch { border-radius: 6px; background: linear-gradient(135deg, var(--lime), var(--blue)); }
+@media (min-width: 1024px) {
+  .guide.has-hero .guide-head .hero { border-radius: 10px; box-shadow: 0 16px 34px rgba(46,36,25,.18);
+    border: 8px solid var(--parchment); }
+}
+
+/* Link-in-bio page */
+.linkbtn { border-radius: 8px; border-width: 1.5px; }
+.linklist.featured .linkbtn, .linklist.featured li:nth-child(n) .linkbtn { background: var(--bottle); color: var(--parchment); }
+.linklist.featured li:nth-child(2n) .linkbtn { background: var(--clay); color: var(--parchment); }
+
+/* Footer: dark tack brown with a stitched top edge */
+.site-footer { background: var(--navy); color: #e6dcc6; position: relative; }
+.site-footer::before { content: ""; position: absolute; left: 0; right: 0; top: 8px; border-top: 2px dashed rgba(184,137,63,.5); }
+.site-footer a { color: var(--parchment); }
+.site-footer a:hover { color: #e3c58a; }
+@media (min-width: 1024px) { .guide-head h1 { font-size: 40px; } }
+article h1 { font-size: clamp(30px, 5vw, 42px); }
