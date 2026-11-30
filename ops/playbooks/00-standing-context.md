@@ -92,6 +92,13 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   "usage limit reached"). Keep runs focused; if a run hits the limit, log it and let the daily operator catch up.
 
 ## Approvals log
+- 30 Nov 2026 – Dylan: "yes to all" on B1–B10 (launch audit, ops/reports/launch-audit-2026-11-30.md). Agents may act on:
+  B9 spend ceiling about £250 confirmed; B8 owner's name/email removed from both repos' working files (git history left
+  as is); B10 audit PRs merged. Dylan's hands-on steps (sign-ins, accounts, tokens – he does these himself): B1 Pinterest
+  business account + Tailwind connect (start on the free tier; any paid plan is still a spend he confirms at checkout),
+  B2 Awin promotional space (then agents apply to the 4 retailers – already approved under A4), B3 Amazon tracking ID,
+  B4 GoatCounter site + read-only token, B5 Instagram professional account + brand Facebook Page, B6 Meta developer app +
+  system-user token, B7 Search Console + Bing DNS records (SEO agent supplies them).
 - 30 Nov 2026 – A1 domain bought and DNS set (Cloudflare, 4 A records + www CNAME, DNS only); A2 repo created, made
   public and imported; Pages switched on. Dylan pasted his blueprint again in the project chat; spend ceiling now about
   £250. Outstanding hands-on items are in the latest ceo-*.md / chat approval list (B1–B9).
