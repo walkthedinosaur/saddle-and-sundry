@@ -27,4 +27,4 @@ Reels move the needle faster than SEO (6–18 months).
 
 ## Metrics the CEO report tracks weekly
 Visits (GoatCounter), affiliate click events (amazon-*/awin-*), Pinterest impressions/saves/outbound clicks,
-Instagram reach, Search Console impressions/clicks, guides published, spend vs the £100 ceiling.
+Instagram reach, Search Console impressions/clicks, guides published, spend vs the ~£250 ceiling.

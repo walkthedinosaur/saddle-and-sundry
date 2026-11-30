@@ -3,7 +3,7 @@
 Ranked by how much of Dylan's time or how many missed runs each item removes. The Tuesday automation engineer does the
 top item each week, proves it works and documents it.
 
-1. Repo import + Pages enable done by agents (S-02) – Dylan's only step is creating the empty repo.
+1. DONE 30 Nov – repo import + Pages (S-02). Next: an HTTPS/200 check in the daily operator's health checks.
 2. DNS: give Dylan the exact records in one paste-ready block (S-03); check propagation and HTTPS automatically.
 3. Photo pipeline: a tools/fetch_photos.py that takes Unsplash slugs, resolves them via search-found pages,
    checks the licence text and downloads – so drafts never ship with broken images (S-04).
