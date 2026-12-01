@@ -34,7 +34,9 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
 - Commit as "Saddle & Sundry agents" <walkthedinosaur@users.noreply.github.com>.
 - `python3 build.py` builds content/ → docs/ (GitHub Pages serves docs/; CNAME saddleandsundry.co.uk). Brand settings
   (Instagram, Pinterest, GoatCounter code, Pinterest verify code, Amazon tag) are in the config block at the top of
-  build.py – fill them in as each account goes live.
+  build.py – fill them in as each account goes live. build.py ends with tools/check_brand.py (S-14): if it prints FAIL
+  lines and stops, fix them before pushing – never push around it. `--render <scratch dir>` gives a contact sheet of
+  every pin palette and Instagram theme.
 - Ops brain: ops/playbooks/00–07, ops/playbooks/05-plan-register.md, ops/plan/growth-plan-2026q4-q1.md,
   ops/plan/automation-backlog.md, ops/reports/ (ops-daily.md, content-log.md, ceo-*, growth-*, seo-*).
 

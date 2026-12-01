@@ -72,12 +72,12 @@ because Pinterest will not connect an empty feed and the feeds get connected on 
     pass the 7-day spacing rule (no other pin to the same page, without #anchor, published or queued within 7 days
     either side; check tools/tailwind_queue.json + list_posts queued/sent). One pin per page per week at most.
 13. Add the entries to tools/pins.json: slug v3-… (must be NEW – grep pins.json first; a reused slug overwrites a published pin's PNG, 27 Nov 2026), a v3 layout + palette + font (see tools/make_pins.py docstring:
-    overlay, split, poster, checklist, frame, numbered, arch, duo, script; 12 palettes; 6 fonts), unique photo,
+    overlay, split, poster, checklist, frame, numbered, arch, duo, script; 14 palettes; 6 fonts), unique photo,
     headline ≤7 words, sub line, label, guide URL with a #anchor that exists, board, title ≤100 chars, description
     starting "Ad – " ≤500 chars, alt. Rotate hard (changed 3 Nov 2026 – Dylan: "the pins all look the same"):
     no two pins in a row share a layout, palette or font; no layout or palette more than twice per run; match the
     palette to the topic where it helps (claret/bottle for Christmas, brass/conker for Black Friday, moss/lichen
-    for safety pages, slate/tweed for sizing guides) but never the same one twice running. All palettes and fonts are
+    for safety pages, slate/tweed for sizing guides, navy/dapple for rider kit and hats – added 1 Dec 2026) but never the same one twice running. All palettes and fonts are
     the country look (browns, greens, tweed, cream; classic serifs) since 30 Nov 2026 – never add neon or bright colours. Checklist pins (3–4 short
     points) and numbered pins ("7 ways…") are the save-friendly formats – use at least one per run.
 13a. Search wording (added 16 Nov 2026 – Dylan approved; Pinterest reach for new pins is ~0.5 impressions, so pins
@@ -89,7 +89,10 @@ because Pinterest will not connect an empty feed and the feeds get connected on 
     where it reads naturally, (4) in the alt text. Add 2–3 close variants later in the description in plain sentences
     (no hashtag lists). The board must match the phrase's topic. No two pins in one run use the same lead phrase.
     Log each pin's lead phrase in tools/pins.json as "keyword" so the growth review can compare phrases.
-14. Render with tools/make_pins.py, then run `python3 tools/check_pin_variety.py <new slugs>` – it must pass. View a
+14. Render with tools/make_pins.py, then run `python3 tools/check_pin_variety.py <new slugs>` and
+    `python3 tools/check_brand.py` – both must pass (check_brand also runs inside build.py and stops the build on a
+    FAIL: old sister-site brand or account ids, neon/unreadable colours, unknown palette/font/theme, non-S&S board,
+    guide URL off-site or missing, description not starting "Ad – "). View a
     contact sheet of the batch next to the previous run's pins: text fits, nothing overlaps, and the batch looks
     clearly different from last time. Fix and re-render failures.
 

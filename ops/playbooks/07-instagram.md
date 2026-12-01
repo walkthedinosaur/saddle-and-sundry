@@ -21,8 +21,8 @@ latest growth review; nothing out of season. Updated every Friday run in step 5a
 - Scheduled task "Saddle & Sundry – Instagram reminder" (Mon/Wed/Fri 11:47) pushes Dylan a one-line reminder with
   that day's post. Expected reminder wording from 19 Nov: "post the carousel, then share the Story with a Link sticker to
   <guide URL>" (the Story is the only clickable route to the site; update the scheduled task's prompt only when asked). If no post exists for the day it tells him so – then the next content run must fill the gap first.
-- Visual style: theme "country" (one earthy colour panel per slide: leather, moss, brass, bottle green, tweed, claret)
-  for everyday posts, "halloween" (muted autumn) or another seasonal palette for events. No neon or bright colours
+- Visual style: theme "country" (the default; one earthy colour panel per slide: leather, moss, brass, bottle green, tweed, claret)
+  for everyday posts, or a single-colour theme (saddle, moss, bottle, tweed, claret, navy – added 1 Dec 2026), "halloween" (muted autumn) or another seasonal palette for events. No neon or bright colours
   (Dylan, 30 Nov 2026: "lose the neon and go with browns and greens"); "pop" is kept only as an alias of "country". Every tip gets a photo that actually shows it; leave it out rather than use a mismatch.
 - Seasonal/timely posts (Halloween, Bonfire Night, Black Friday, Christmas, January sales) beat evergreen ones in
   their week – check the calendar when picking guides.
@@ -39,7 +39,8 @@ latest growth review; nothing out of season. Updated every Friday run in step 5a
    contains affiliate links." if the guide has affiliate links, then 10–15 relevant hashtags (UK rider/home terms).
    No product prices, no testing claims, no invented stats.
 4. `python3 tools/make_ig.py <slugs>` – renders slides + story.png into static/social/<week>/<slug>/ and rebuilds
-   static/social/index.html (noindex, robots-disallowed). View slide 1, one tip slide and story.png; fix text that overflows.
+   static/social/index.html (noindex, robots-disallowed). View slide 1, one tip slide and story.png; fix text that overflows. `python3 tools/check_brand.py` must pass
+   (unknown themes, off-site guide URLs and sister-site branding fail it; old names sage/clay/oat/pine now render country colours).
 4a. Story with a Link sticker (added 19 Nov 2026 – carousel slides and captions can't carry clickable links, so Dylan
    couldn't click through from the last slide). Every post gets story.png (1080x1920): the cover without the swipe chip
    in the top two-thirds, "Tap the link below ↓" + a one-line hook, and a dashed "place link sticker here" box. Set

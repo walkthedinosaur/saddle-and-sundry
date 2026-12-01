@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Saddle & Sundry static site (template: The Rented Nest).
+"""Build the Saddle & Sundry static site.
 
 Content lives in content/ as HTML fragments with a small header block:
 
@@ -430,6 +430,10 @@ def main():
     )
     pin_feeds()
     print(f"Built {len(items)} pages ({len(guides)} guides) into {OUT}")
+    # Brand guard (S-14): old sister-site brand/accounts, neon or unreadable palettes, unknown pin/post themes.
+    import subprocess, sys
+    if subprocess.run([sys.executable, str(ROOT / "tools" / "check_brand.py")]).returncode:
+        sys.exit("Brand check failed – fix the FAIL lines above before pushing (tools/check_brand.py)")
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render Instagram carousel posts (1080x1350 PNG slides) from ops/instagram/posts.json.
 
-Each post: {"slug", "week" (YYYY-MM-DD), "theme" (sage|clay|oat|pine), "photo" (file in static/photos, cover),
+Each post: {"slug", "week" (YYYY-MM-DD), "theme" (country – default | saddle|moss|bottle|tweed|claret|navy | halloween), "photo" (file in static/photos, cover),
             "label", "headline", "sub", "tips": [{"title","text","photo"?}, ...] (3-6; tip photo optional, shown top half), "guide", "caption"}
             optional "story_hook" (one line under "Tap the link below" on the Story; defaults to "sub")
 Output: static/social/<week>/<slug>/01.png ... + story.png (1080x1920 Story for a Link sticker) + caption.txt,
@@ -21,20 +21,27 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "static" / "social"  # served at /social/ (noindex, robots-disallowed)
 LOGO = (ROOT / "static" / "logo.svg").read_text()
-THEMES = {
-    "sage": ("#a9b89b", "#6f8261"),
-    "clay": ("#e8b799", "#b9643f"),
-    "oat": ("#f1e6d3", "#8a6d45"),
-    "pine": ("#7f9a83", "#34503f"),
-    "country": ("#6b4226", "#2e2419"),
-    "pop": ("#6b4226", "#2e2419"),  # old name, now renders the country palette
+THEMES = {  # (light/accent, dark panel) – cream text sits on the dark one, so keep it >= 4.5:1 (tools/check_brand.py)
+    "country": ("#c98a4b", "#6b4226"),   # default: one earthy colour per tip slide (COUNTRY cycle)
+    "saddle": ("#c98a4b", "#6b4226"),
+    "moss": ("#a9b07c", "#4e6a3d"),
+    "bottle": ("#7f9a83", "#2f4a32"),
+    "tweed": ("#d8c7a0", "#8b5a2b"),
+    "claret": ("#e6c36a", "#7a2e2a"),
+    "navy": ("#d9b25a", "#26324a"),
+    # names from the sister site's tools, kept so old entries still render – mapped to country colours (S-14)
+    "sage": ("#a9b07c", "#4e6a3d"),
+    "clay": ("#c98a4b", "#6b4226"),
+    "oat": ("#efe3cf", "#8b5a2b"),
+    "pine": ("#7f9a83", "#2f4a32"),
+    "pop": ("#c98a4b", "#6b4226"),  # old name, renders the country palette
     "halloween": ("#b5652a", "#2e2419"),
 }
 # Country palette (30 Nov 2026, Dylan: "lose the neon, go with browns and greens"):
 # saddle leather, moss, brass, bottle green, tweed oat, claret – one colour per slide
 COUNTRY = [("#6b4226", "#fdf8ee"), ("#4e6a3d", "#fdf8ee"), ("#b8893f", "#2e2419"), ("#2f4a32", "#fdf8ee"),
            ("#d8c7a0", "#2e2419"), ("#7a2e2a", "#fdf8ee")]
-SPOOKY = [("#b5652a", "#fdf8ee"), ("#4b2e3f", "#fdf8ee"), ("#7d8a3e", "#fdf8ee"), ("#2e2419", "#e0a050"),
+SPOOKY = [("#9a4f22", "#fdf8ee"), ("#4b2e3f", "#fdf8ee"), ("#5f6b2e", "#fdf8ee"), ("#2e2419", "#e0a050"),
           ("#7a2e2a", "#fdf8ee"), ("#d9b25a", "#2e2419")]  # theme "halloween" (muted autumn)
 CYCLES = {"country": COUNTRY, "pop": COUNTRY, "halloween": SPOOKY}
 CSS = """
@@ -155,12 +162,12 @@ def main():
         for p in posts:
             if only and p["slug"] not in only:
                 continue
-            a, b = THEMES[p.get("theme", "sage")]
+            a, b = THEMES[p.get("theme", "country")]
             d = OUT / p["week"] / p["slug"]
             d.mkdir(parents=True, exist_ok=True)
             if not story_only:
                 slides = [cover(p, a, b)]
-                slides += [tip(i, len(p["tips"]), t, a, b, CYCLES.get(p.get("theme"))) for i, t in enumerate(p["tips"], 1)]
+                slides += [tip(i, len(p["tips"]), t, a, b, CYCLES.get(p.get("theme", "country"))) for i, t in enumerate(p["tips"], 1)]
                 slides.append(end(p, a, b))
                 for k, s in enumerate(slides, 1):
                     page.set_content(s, wait_until="networkidle")

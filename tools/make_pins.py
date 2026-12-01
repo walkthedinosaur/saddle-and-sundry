@@ -2,11 +2,11 @@
 """Render pin graphics (1000x1500 PNG) from tools/pins.json into docs/pins/.
 
 Each pin entry: slug, headline, sub, label, guide, layout, photo.
-  Old layouts (photo2|photo|a|b|c) use theme (sage|clay|oat|pine).
+  Old layouts (photo2|photo|a|b|c) use theme (sage|clay|oat|pine – now country colours); retired for new pins.
   v3 layouts (overlay|split|poster|checklist|frame|numbered|arch|duo|script) use palette + font (country look, 30 Nov 2026);
   checklist needs points [3-4 short strings], numbered needs num, duo needs photo_b, script takes kicker.
 Run: python3 tools/make_pins.py [slugs] [--file other.json] [--out dir]   (needs Playwright + Chromium)
-Then: python3 tools/check_pin_variety.py
+Then: python3 tools/check_pin_variety.py  and  python3 tools/check_brand.py
 """
 import base64
 import html
@@ -20,11 +20,13 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "static" / "pins"
 LOGO = (ROOT / "static" / "logo.svg").read_text()
 
+# Legacy layouts (photo2|photo|a|b|c) are retired for new pins; their theme names came from the sister site, so they
+# now render country colours (S-14, 1 Dec 2026): sage → moss, clay → saddle leather, oat → tweed, pine → bottle green.
 THEMES = {
-    "sage": ("#a9b89b", "#6f8261", "#fbf6ea", "#2e2419"),
-    "clay": ("#e8b799", "#b9643f", "#fffaf4", "#2e2419"),
-    "oat":  ("#f1e6d3", "#d2bd98", "#2e2419", "#2e2419"),
-    "pine": ("#7f9a83", "#34503f", "#fbf6ea", "#2e2419"),
+    "sage": ("#a9b07c", "#4e6a3d", "#fbf6ea", "#2e2419"),
+    "clay": ("#c98a4b", "#6b4226", "#fdf8ee", "#2e2419"),
+    "oat":  ("#efe3cf", "#8b5a2b", "#2e2419", "#2e2419"),
+    "pine": ("#7f9a83", "#2f4a32", "#fbf6ea", "#2e2419"),
 }
 
 CSS = """
@@ -56,8 +58,11 @@ PALETTES = {  # country palette (30 Nov 2026): browns, greens, tweed and cream �
     "conker":     ("#8b5a2b", "#fdf8ee", "#f0d9a8", "#f1e1cc"),
     "slate":      ("#4a5560", "#f6f3ec", "#d9b25a", "#dfe2e5"),
     "cream":      ("#f6efe2", "#2e2419", "#4e6a3d", "#fbf7f0"),
+    # Equestrian additions (S-14, 1 Dec 2026): show-jacket navy with brass, dapple-grey with bottle green
+    "navy":       ("#26324a", "#f6f1e6", "#d9b25a", "#dde2ea"),
+    "dapple":     ("#c9c6bd", "#2e2419", "#2f4a32", "#efeee9"),
 }
-LIGHT_BG = {"#d8c7a0", "#ece2cc", "#a9b07c", "#f6efe2", "#b8893f"}  # backgrounds that need dark text accents
+LIGHT_BG = {"#d8c7a0", "#ece2cc", "#a9b07c", "#f6efe2", "#b8893f", "#c9c6bd"}  # backgrounds that need dark text accents
 FONTS = {  # heading font, weight, letter-spacing, line-height – classic, country-magazine serifs
     "baskerville": ("'Libre Baskerville', Georgia, serif", 700, "-.01em", 1.1),
     "dmserif":     ("'DM Serif Display', Georgia, serif", 400, "-.01em", 1.02),
