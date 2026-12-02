@@ -1,56 +1,77 @@
-# Site #2 (equestrian) – starting target queries
-Written 28 Oct 2026. Search volumes NOT verified. Before drafting any of these, check the UK search results:
-skip it if forums, Horse & Hound or retailer pages answer it well already and we can't do better, and note why.
-Mark [x] when a draft exists in drafts/, [b] when a brief exists in briefs/.
+# Saddle & Sundry – target queries (covered / not covered)
+
+Rebuilt 2 Dec 2026 by the SEO run (S-15) from the 28 Oct starting list (Rented Nest repo, sites/equestrian/target-queries.md).
+**Search volumes: NOT verified** – no keyword tool and Search Console not yet verified (S-09). Priority is judgement only.
+Before drafting, check the UK results: skip a query if Horse & Hound, Your Horse, the BHS or retailers already answer it
+well and we can't do better – note why here.
+
+Status key: **COVERED** (live guide, URL given) · **BRIEF** (brief waiting in ops/seo/briefs/) · **NOT COVERED** ·
+**PARTIAL** (answered inside another guide; a page of its own may or may not be worth it).
+Update this file whenever a guide is published or a brief is written.
 
 ## Rider kit and sizing
-- [ ] riding hat safety standards explained uk (PAS015, VG1, Snell, ASTM – check BETA + governing bodies on the day)
-- [x] how to measure your head for a riding hat
-- [ ] how often should you replace a riding hat
-- [ ] body protector levels explained uk (BETA levels – check BETA on the day)
-- [x] jodhpurs vs breeches – what's the difference
-- [x] long riding boots vs jodhpur boots and half chaps
-- [x] what to wear horse riding in winter uk
-- [ ] best riding gloves for winter (buyer's guide, no testing claims)
-- [ ] riding air vest – how they work and who needs one (check BETA/BE on the day)
+| Query | Status | Page / brief | Notes |
+|---|---|---|---|
+| how to measure your head for a riding hat | COVERED | /guides/how-to-measure-your-head-for-a-riding-hat-uk.html | FAQ block added 2 Dec |
+| riding hat safety standards explained uk (PAS015, VG1, Snell, ASTM) | BRIEF | briefs/riding-hat-standards-and-when-to-replace.md | Standards only from BETA/BHS pages opened on the day |
+| how often should you replace a riding hat | BRIEF | briefs/riding-hat-standards-and-when-to-replace.md | Same page as above; an H&H forum thread asks exactly this |
+| body protector levels explained uk | BRIEF | briefs/body-protector-or-air-vest.md | Real rider questions in community-2026-11-29.md |
+| riding air vest – how they work and who needs one | BRIEF | briefs/body-protector-or-air-vest.md | Same page |
+| jodhpurs vs breeches | COVERED | /guides/jodhpurs-vs-breeches-uk.html | |
+| long riding boots vs jodhpur boots and half chaps | COVERED | /guides/long-riding-boots-vs-jodhpur-boots-uk.html | |
+| what to wear horse riding in winter uk | COVERED | /guides/what-to-wear-horse-riding-in-winter-uk.html | |
+| best riding gloves for winter | PARTIAL | winter guide (gloves section) | Own page only if Search Console shows glove queries |
+| hi-vis for horse riders uk | NOT COVERED | – | In S-12 list; BHS hi-vis page is the source |
 
 ## Horse kit
-- [x] horse rug weights explained (lightweight, medium, heavyweight, grams of fill)
-- [x] how to measure a horse for a rug
-- [x] turnout rug vs stable rug – which do you need
-- [ ] when to rug a horse uk (point to vet/BHS for welfare questions)
-- [ ] how to wash and reproof a horse rug
-- [ ] saddle pad vs numnah – what's the difference
-- [ ] matching saddle pad sets – how to put a set together
-- [ ] horse grooming kit checklist
-- [ ] headcollar sizes explained (pony, cob, full)
+| Query | Status | Page / brief | Notes |
+|---|---|---|---|
+| horse rug weights explained | COVERED | /guides/horse-rug-weights-explained-uk.html | |
+| how to measure a horse for a rug | COVERED | /guides/how-to-measure-a-horse-for-a-rug-uk.html | FAQ block added 2 Dec |
+| turnout rug vs stable rug | COVERED | /guides/turnout-rug-vs-stable-rug-uk.html | |
+| when to rug a horse uk | PARTIAL | rug weights guide (too warm / too cold) | Welfare topic – BHS/vet sources only |
+| how to wash and reproof a horse rug | BRIEF | briefs/how-to-wash-and-reproof-a-horse-rug.md | Forum threads ask about washing machines |
+| saddle pad vs numnah | NOT COVERED | – | |
+| matching saddle pad sets | NOT COVERED | – | Pinterest-friendly; low priority for search |
+| horse grooming kit checklist | BRIEF | briefs/horse-grooming-kit-checklist-uk.md | Top results mostly US sites – UK gap |
+| headcollar sizes explained (pony, cob, full) | NOT COVERED | – | |
 
 ## Yard and tack room
-- [ ] tack room organisation ideas on a budget
-- [ ] winter yard essentials checklist
-- [ ] how to clean leather tack
-- [ ] what to keep in a horse first aid kit (point to vet; list contents from BHS/vet source)
-- [ ] stable bedding types compared (straw, shavings, pellets)
+| Query | Status | Page / brief | Notes |
+|---|---|---|---|
+| tack room organisation ideas on a budget | NOT COVERED | – | |
+| winter yard essentials checklist | NOT COVERED | – | In S-12 list |
+| how to clean leather tack | NOT COVERED | – | |
+| what to keep in a horse first aid kit | NOT COVERED | – | Vet/BHS sources only; "speak to your vet" |
+| stable bedding types compared | NOT COVERED | – | |
 
 ## Beginner and returning riders
-- [x] what to wear for your first riding lesson uk
-- [ ] beginner horse riding kit list and cost uk
-- [x] getting back into horse riding as an adult
-- [ ] how much do riding lessons cost uk (sources + date; no invented prices)
-- [ ] how much does it cost to own a horse uk (sources + date)
-- [ ] loaning vs buying a horse uk
+| Query | Status | Page / brief | Notes |
+|---|---|---|---|
+| what to wear for your first riding lesson uk | COVERED | /guides/what-to-wear-first-riding-lesson-uk.html | |
+| getting back into horse riding as an adult | COVERED | /guides/getting-back-into-horse-riding-adult-uk.html | |
+| beginner horse riding kit list and cost uk | PARTIAL | first-lesson guide | |
+| how much do riding lessons cost uk | NOT COVERED | – | Dated sources needed; no invented prices |
+| how much does it cost to own a horse uk | NOT COVERED | – | Dated sources needed |
+| loaning vs buying a horse uk | NOT COVERED | – | |
+| first pony kit list | NOT COVERED | – | In S-12 list |
 
-## Gifts
-- [ ] gifts for horse lovers uk
-- [x] gifts for horse riders (practical)
-- [x] gifts for pony mad girls / kids
-- [ ] horse gifts under £20
-- [ ] horse gifts under £50
-- [x] stocking fillers for horse riders
-- [ ] personalised horse gifts uk
-- [ ] gifts for a new horse owner
+## Gifts (seasonal – until 24 Dec)
+| Query | Status | Page / brief | Notes |
+|---|---|---|---|
+| gifts for horse riders (practical) | COVERED | /guides/practical-gifts-for-horse-riders-uk.html | |
+| gifts for pony mad girls / kids | COVERED | /guides/gifts-for-pony-mad-kids-uk.html | |
+| stocking fillers for horse riders | COVERED | /guides/stocking-fillers-for-horse-riders-uk.html | |
+| horse gifts under £20 | PARTIAL | stocking fillers guide | Same intent – don't make a duplicate page |
+| gifts for horse lovers uk | PARTIAL | practical gifts guide | Big-publisher query; long tail only |
+| horse gifts under £50 | NOT COVERED | – | Too late to rank this Christmas; consider for 2027 |
+| personalised horse gifts uk | NOT COVERED | – | |
+| gifts for a new horse owner | NOT COVERED | – | |
 
 ## Seasonal / evergreen
-- [ ] spring rug changeover – when to switch rugs
-- [ ] pony club camp kit list
-- [ ] what to wear to a horse show as a spectator uk
+| Query | Status | Page / brief | Notes |
+|---|---|---|---|
+| boxing day / january sales riding kit | NOT COVERED | – | In S-12 list; needs to be live before 26 Dec |
+| spring rug changeover | NOT COVERED | – | Brief by Feb 2027 |
+| pony club camp kit list | NOT COVERED | – | Brief by Apr 2027 |
+| what to wear to a horse show as a spectator uk | NOT COVERED | – | |

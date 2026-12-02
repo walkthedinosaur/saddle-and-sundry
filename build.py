@@ -5,6 +5,7 @@ Content lives in content/ as HTML fragments with a small header block:
 
     title: Page title
     description: One-line summary for search and Pinterest
+    seo_title / seo_description (optional): shorter <title> (<=60) and meta description (<=155) for search
     kind: guide | page | home
     card: sw-sage            (guides only: card colour)
     date: 2026-10-10         (guides only)
@@ -108,14 +109,18 @@ GC_SCRIPT = (f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/c
 def page(meta, inner):
     title = meta["title"]
     full_title = title if meta.get("kind") == "home" else f"{title} | {BRAND_PLAIN}"
+    if meta.get("seo_title"):  # optional short search title (SEO run, 2 Dec 2026); brand added only if it fits in 60
+        st = meta["seo_title"]
+        full_title = st if len(f"{st} | {BRAND_PLAIN}") > 60 else f"{st} | {BRAND_PLAIN}"
     desc = html.escape(meta.get("description", ""))
+    meta_desc = html.escape(meta.get("seo_description") or meta.get("description", ""))
     return f"""<!doctype html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(full_title)}</title>
-<meta name="description" content="{desc}">
+<meta name="description" content="{meta_desc}">
 {f'<meta name="p:domain_verify" content="{PIN_VERIFY}"/>' if PIN_VERIFY else ""}
 <link rel="canonical" href="{SITE}{meta['url']}">
 <meta property="og:title" content="{html.escape(title)}">
