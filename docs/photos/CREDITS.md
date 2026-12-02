@@ -20,3 +20,11 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - kCpCd6oQTCw.jpg – Holly Mandarich – unsplash.com/photos/kCpCd6oQTCw – photo-1494984858525-798dd0b282f5 – free licence confirmed 30 Nov 2026
 - liRcAa1oOsg.jpg – Veronica Dudarev – unsplash.com/photos/liRcAa1oOsg – photo-1686201719148-b442020a1cd8 – free licence confirmed 30 Nov 2026
 - Not used: 3HmP1kOdACU (free, but a hatless western rider – wrong for a riding-hat guide). 39 other draft IDs could not be confirmed (no search hit; direct page fetch blocked) – replaced in the drafts with the licensed photos above.
+
+## Downloads 2 Dec 2026 (S-21 photo variety – gift guides; licence checked on each photo page: "Free to use under the Unsplash License"; downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- C75Pzpry7Us.jpg – Ken Lawson – unsplash.com/photos/C75Pzpry7Us – photo-1525280325798-a4ffbc12b85a – free licence confirmed 2 Dec 2026
+- B3Gg6d4vz-Q.jpg – C. Teacher – unsplash.com/photos/B3Gg6d4vz-Q – photo-1575397239207-5a84acfa097b – free licence confirmed 2 Dec 2026
+- YHmZBuNCLvQ.jpg – Mockup Graphics – unsplash.com/photos/YHmZBuNCLvQ – photo-1615486364462-ef6363adbc18 – free licence confirmed 2 Dec 2026
+- vqKLB4cwfko.jpg – HIMSHEK KUMAR – unsplash.com/photos/vqKLB4cwfko – photo-1568011596541-2804535cc524 – free licence confirmed 2 Dec 2026
+- DDgT66iCzWU.jpg – Alexander Schimmeck – unsplash.com/photos/DDgT66iCzWU – photo-1784113667800-97a92f0db8a6 – free licence confirmed 2 Dec 2026
+- Checked free but not used (subject wrong): MQlVnTc4OBg (a deer, not a horse), Xn_XGrd5--I (a bull figurine), cVVaKiQvqII (carved unicorn).
