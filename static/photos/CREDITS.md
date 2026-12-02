@@ -28,3 +28,9 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - vqKLB4cwfko.jpg – HIMSHEK KUMAR – unsplash.com/photos/vqKLB4cwfko – photo-1568011596541-2804535cc524 – free licence confirmed 2 Dec 2026
 - DDgT66iCzWU.jpg – Alexander Schimmeck – unsplash.com/photos/DDgT66iCzWU – photo-1784113667800-97a92f0db8a6 – free licence confirmed 2 Dec 2026
 - Checked free but not used (subject wrong): MQlVnTc4OBg (a deer, not a horse), Xn_XGrd5--I (a bull figurine), cVVaKiQvqII (carved unicorn).
+
+## Downloads 2 Dec 2026, evening (S-21 – riding-hat guide; licence checked on each photo page: "Free to use under the Unsplash License"; downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- K7OoAc0D4Fc.jpg – Sergey Semin – unsplash.com/photos/K7OoAc0D4Fc – photo-1598514780031-c0fddfd11238 – free licence confirmed 2 Dec 2026
+- VtNoCwbtIsM.jpg – Kyle Mackie – unsplash.com/photos/VtNoCwbtIsM – photo-1592329047382-36ac19b79cf6 – free licence confirmed 2 Dec 2026 (cropped to the top 1200×900 so the hat stays in frame)
+- RAScMb_BKtQ.jpg – Greg Rosenke – unsplash.com/photos/RAScMb_BKtQ – photo-1681759128396-3f80ef2d39dd – free licence confirmed 2 Dec 2026
+- iV5PFopXKrc.jpg – Bernie Almanzar – unsplash.com/photos/iV5PFopXKrc – photo-1633356313560-9e855c4c6a2c – free licence confirmed 2 Dec 2026
