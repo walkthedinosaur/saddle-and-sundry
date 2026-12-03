@@ -34,3 +34,12 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - VtNoCwbtIsM.jpg – Kyle Mackie – unsplash.com/photos/VtNoCwbtIsM – photo-1592329047382-36ac19b79cf6 – free licence confirmed 2 Dec 2026 (cropped to the top 1200×900 so the hat stays in frame)
 - RAScMb_BKtQ.jpg – Greg Rosenke – unsplash.com/photos/RAScMb_BKtQ – photo-1681759128396-3f80ef2d39dd – free licence confirmed 2 Dec 2026
 - iV5PFopXKrc.jpg – Bernie Almanzar – unsplash.com/photos/iV5PFopXKrc – photo-1633356313560-9e855c4c6a2c – free licence confirmed 2 Dec 2026
+
+## Downloads 3 Dec 2026 (S-21 – rug guides; licence checked on each photo page: "Free to use under the Unsplash License"; downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- 4cl2cv8zT9o.jpg – Laura Roberts – unsplash.com/photos/4cl2cv8zT9o – photo-1668036268100-042a154a60d7 – free licence confirmed 3 Dec 2026
+- TZAS30v-NTg.jpg – Jacob Jolibois – unsplash.com/photos/TZAS30v-NTg – photo-1576692192914-9abed71b3ef9 – free licence confirmed 3 Dec 2026
+- OnQ0PHt7Eq0.jpg – Andreas Haubold – unsplash.com/photos/OnQ0PHt7Eq0 – photo-1768666892430-6517287de9f7 – free licence confirmed 3 Dec 2026 (cropped to 1200×900)
+- gzwT8MDc6Rc.jpg – Rob Potter – unsplash.com/photos/gzwT8MDc6Rc – photo-1613738227320-579c503de8b4 – free licence confirmed 3 Dec 2026 (cropped to 1200×900)
+- vUG0yqxdGGk.jpg – Alexander Mass – unsplash.com/photos/vUG0yqxdGGk – photo-1761245048235-8e089f329d29 – free licence confirmed 3 Dec 2026 (cropped to 1200×900)
+- xFQPGOVCk5c.jpg – Filipe Dos Santos Mendes – unsplash.com/photos/xFQPGOVCk5c – photo-1485201567137-7771be2f710c – free licence confirmed 3 Dec 2026
+- Not used: N83IP3Q3rAA (horse in a blanket in snow – licence page could not be fetched this run).
