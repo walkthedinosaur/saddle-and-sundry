@@ -43,3 +43,10 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - vUG0yqxdGGk.jpg – Alexander Mass – unsplash.com/photos/vUG0yqxdGGk – photo-1761245048235-8e089f329d29 – free licence confirmed 3 Dec 2026 (cropped to 1200×900)
 - xFQPGOVCk5c.jpg – Filipe Dos Santos Mendes – unsplash.com/photos/xFQPGOVCk5c – photo-1485201567137-7771be2f710c – free licence confirmed 3 Dec 2026
 - Not used: N83IP3Q3rAA (horse in a blanket in snow – licence page could not be fetched this run).
+
+## Downloads 4 Dec 2026 (S-21 – winter riding-clothes guide; licence checked on each photo page: "Free to use under the Unsplash License"; downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- R4VdoYeJeOQ.jpg – Annie Spratt – unsplash.com/photos/R4VdoYeJeOQ – photo-1423145369430-a9ea0de096cd – free licence confirmed 4 Dec 2026
+- vxN1RQyoxyQ.jpg – Valerie Semenova – unsplash.com/photos/vxN1RQyoxyQ – flagged/photo-1567367444743-c8ec7b815193 – free licence confirmed 4 Dec 2026
+- 7Y8gfWM-1dw.jpg – Beth Macdonald – unsplash.com/photos/7Y8gfWM-1dw – photo-1609128231746-356e747a53bc – free licence confirmed 4 Dec 2026
+- -pP8Yy3ARaU.jpg – Janko Ferlič – unsplash.com/photos/-pP8Yy3ARaU – photo-1598362042346-70c59713811f – free licence confirmed 4 Dec 2026 (cropped to 1200×900)
+- Checked free but not used: jnRiKEyMWcw (rider in a baseball cap, not a riding hat), f-ui6u_z0Bs (summer groundwork, off-topic). Licence pages for MLtTdNgHw30 and N83IP3Q3rAA could not be fetched this run.
