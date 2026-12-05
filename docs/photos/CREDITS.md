@@ -50,3 +50,9 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - 7Y8gfWM-1dw.jpg – Beth Macdonald – unsplash.com/photos/7Y8gfWM-1dw – photo-1609128231746-356e747a53bc – free licence confirmed 4 Dec 2026
 - -pP8Yy3ARaU.jpg – Janko Ferlič – unsplash.com/photos/-pP8Yy3ARaU – photo-1598362042346-70c59713811f – free licence confirmed 4 Dec 2026 (cropped to 1200×900)
 - Checked free but not used: jnRiKEyMWcw (rider in a baseball cap, not a riding hat), f-ui6u_z0Bs (summer groundwork, off-topic). Licence pages for MLtTdNgHw30 and N83IP3Q3rAA could not be fetched this run.
+
+## Downloads 5 Dec 2026 (S-21 – first-lesson guide; licence checked on each photo page: "Free to use under the Unsplash License"; downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- MKPLRRaVXwc.jpg – Lorenzo Hamers – unsplash.com/photos/MKPLRRaVXwc – photo-1693811668479-6259a87702ad – free licence confirmed 5 Dec 2026 (cropped to 1200×900)
+- ilox07iZ5iE.jpg – Jez Timms – unsplash.com/photos/ilox07iZ5iE – photo-1497624138727-ebc770ef361e – free licence confirmed 5 Dec 2026
+- jTq3l8oSOjQ.jpg – Kristin O Karlsen – unsplash.com/photos/jTq3l8oSOjQ – photo-1677154483427-0845a4bf0efc – free licence confirmed 5 Dec 2026 (cropped to 1200×900)
+- Checked free but not used: vee1z2EwZIk (rider in jeans – clashes with the guide's no-jeans advice), dnGpcKuzx1U (western barrel racing in jeans), gEoMsWkSBjo (motorbike boot), xq7akh6vSys (western saddles). Licence pages for 3SM_F21nzSw and MLtTdNgHw30 could not be fetched this run.
