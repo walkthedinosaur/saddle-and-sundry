@@ -33,7 +33,7 @@ Update this file whenever a guide is published or a brief is written.
 | how to wash and reproof a horse rug | BRIEF | briefs/how-to-wash-and-reproof-a-horse-rug.md | Forum threads ask about washing machines |
 | saddle pad vs numnah | NOT COVERED | – | |
 | matching saddle pad sets | NOT COVERED | – | Pinterest-friendly; low priority for search |
-| horse grooming kit checklist | BRIEF | briefs/horse-grooming-kit-checklist-uk.md | Top results mostly US sites – UK gap |
+| horse grooming kit checklist | COVERED [x] | /guides/horse-grooming-kit-checklist-uk.html (6 Dec 2026) | Top results mostly US sites – UK gap |
 | headcollar sizes explained (pony, cob, full) | NOT COVERED | – | |
 
 ## Yard and tack room

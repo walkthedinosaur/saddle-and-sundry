@@ -1,5 +1,5 @@
 # Brief: Horse grooming kit checklist – what goes in a grooming box (UK)
-Status: UNWRITTEN · written by SEO run 2 Dec 2026 · register S-12 (grooming kit essentials)
+Status: WRITTEN 6 Dec 2026 (/guides/horse-grooming-kit-checklist-uk.html) · written by SEO run 2 Dec 2026 · register S-12 (grooming kit essentials)
 Suggested slug: horse-grooming-kit-checklist-uk · label: Horse kit
 
 ## Target queries (volumes NOT verified)

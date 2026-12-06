@@ -62,3 +62,10 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - 1eDw9xWI6oo.jpg – A B (@restedtraveler) – unsplash.com/photos/1eDw9xWI6oo – photo-1739249678653-105d71f61463 – free licence confirmed 6 Dec 2026
 - juRjEaL7NEU.jpg – Philippe Oursel – unsplash.com/photos/juRjEaL7NEU – photo-1592513597265-2b3fc514cdf2 – free licence confirmed 6 Dec 2026
 - Checked free but not used: X0-ByAswe9M (black-and-white head shot, didn't suit the sections), uNX6e26b7gk and TfoCCDnJJlw (western/cowboy hat), 9Xs9s9Pe274 (image served from a "flagged/" path – skipped). I3YmoveXbJs is Unsplash+ – not used.
+
+## Downloads 6 Dec 2026 (content run – grooming kit guide; licence checked on each photo page via WebFetch: "Free to use under the Unsplash License", not Unsplash+; downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- oNLRbUHyijM.jpg – Michael Austin – unsplash.com/photos/oNLRbUHyijM – photo-1659283947410-55c3974e2cbd – free licence confirmed 6 Dec 2026 (portrait, cropped to 1200×900)
+- PWLHpr3S2YM.jpg – Akbar Nemati – unsplash.com/photos/PWLHpr3S2YM – photo-1717528155652-6c624c795dc2 – free licence confirmed 6 Dec 2026
+- TZAS30v-NTg.jpg – already in the library (3 Dec, rug-weights guide); reused once in the grooming guide, licence re-confirmed 6 Dec 2026
+- Z7OFlKUEwb8.jpg – Jonathan Bean – unsplash.com/photos/Z7OFlKUEwb8 – photo-1456419753477-6950a7f45546 – free licence confirmed 6 Dec 2026
+- xq7akh6vSys.jpg – Ray Shrewsberry – unsplash.com/photos/xq7akh6vSys – photo-1641585863082-441e049e2101 – free licence confirmed 6 Dec 2026 (cropped to 1200×900)
