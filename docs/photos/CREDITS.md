@@ -56,3 +56,9 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - ilox07iZ5iE.jpg – Jez Timms – unsplash.com/photos/ilox07iZ5iE – photo-1497624138727-ebc770ef361e – free licence confirmed 5 Dec 2026
 - jTq3l8oSOjQ.jpg – Kristin O Karlsen – unsplash.com/photos/jTq3l8oSOjQ – photo-1677154483427-0845a4bf0efc – free licence confirmed 5 Dec 2026 (cropped to 1200×900)
 - Checked free but not used: vee1z2EwZIk (rider in jeans – clashes with the guide's no-jeans advice), dnGpcKuzx1U (western barrel racing in jeans), gEoMsWkSBjo (motorbike boot), xq7akh6vSys (western saddles). Licence pages for 3SM_F21nzSw and MLtTdNgHw30 could not be fetched this run.
+
+## Downloads 6 Dec 2026 (S-21 – long-boots and returning-riders guides; licence checked on each photo page: "Free to use under the Unsplash License"; downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- _5eR6th6ikI.jpg – Saung Digital – unsplash.com/photos/_5eR6th6ikI – photo-1726209503049-a705ac3fe28f – free licence confirmed 6 Dec 2026 (cropped to 1200×900)
+- 1eDw9xWI6oo.jpg – A B (@restedtraveler) – unsplash.com/photos/1eDw9xWI6oo – photo-1739249678653-105d71f61463 – free licence confirmed 6 Dec 2026
+- juRjEaL7NEU.jpg – Philippe Oursel – unsplash.com/photos/juRjEaL7NEU – photo-1592513597265-2b3fc514cdf2 – free licence confirmed 6 Dec 2026
+- Checked free but not used: X0-ByAswe9M (black-and-white head shot, didn't suit the sections), uNX6e26b7gk and TfoCCDnJJlw (western/cowboy hat), 9Xs9s9Pe274 (image served from a "flagged/" path – skipped). I3YmoveXbJs is Unsplash+ – not used.
