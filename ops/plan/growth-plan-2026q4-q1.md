@@ -14,6 +14,17 @@ Reels move the needle faster than SEO (6–18 months).
   (register S-19), so pinning starts the same day. Week-1 order: days 1–3 the three gift guides only (1/day each),
   days 4–7 add winter riding, first lesson, jodhpurs vs breeches, returning riders and the new safety-kit guides.
 - Content: 2 new guides per content run until 20 (register S-12); gift/stocking-filler and winter-riding first.
+- **Pinterest ramp, revised 6 Dec (growth review):** the free Tailwind trial meant the real week 1 ran at 1 pin/day
+  (1–10 Dec). From 11 Dec the free RSS feeds carry the ramp: **3/day 11–17 Dec**, **5/day from 18 Dec only if the
+  11–13 Dec RSS pins have published** (checked at the 13 Dec review), then by results. Spacing at 3+/day: never the
+  same guide twice a day; a guide at most twice in 7 days, ≥3 days apart, new #anchor and image each time.
+  Mix: gift-led to 17 Dec, then New Year riders from 18 Dec – a pin made now reaches people in January.
+- Content order (6 Dec, one page per run): body protectors & air vests (8 Dec), wash and reproof a rug (11 Dec),
+  first horse/pony checklist (15 Dec), Boxing Day/January sales kit (18 Dec, live before 26 Dec).
+- **What the first week showed (1–6 Dec):** 33 visits, 5 affiliate clicks (all winter-clothes guide, 1–2 Dec).
+  Facebook sent 11 visits – more than all other sources; Pinterest 0 impressions (new account); Google/Bing 1 each.
+  Christmas traffic will not come from Pinterest this year; Facebook (if Dylan allows brand-Page posts, S-38) and
+  search are the nearer levers.
 
 ## Phase 2 – New Year riders (27 Dec – end Feb)
 - Switch the seasonal focus on 27 Dec: returning riders, first lessons, January sales on kit, winter riding kit,
