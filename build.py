@@ -34,6 +34,7 @@ INSTAGRAM = ""   # e.g. "https://www.instagram.com/saddleandsundry/" – set whe
 PINTEREST = "https://uk.pinterest.com/saddleandsundry/"  # business account created 30 Nov 2026 (Tailwind account 1662702)
 GOATCOUNTER = "saddleandsundry"  # site added 30 Nov 2026 on the shared GoatCounter account
 PIN_VERIFY = "cad4af5b324f71e5f331f75b562ae401"  # Pinterest domain claim, 30 Nov 2026
+BING_VERIFY = "60B8C9F50EE4570F7852DD110FA2BD3E"  # Bing Webmaster Tools site verification, 7 Dec 2026 – keep
 # Pinterest RSS auto-publish (free route instead of a paid Tailwind plan, 30 Nov 2026, register S-26).
 # One feed per board: docs/feeds/pins-<name>.xml. A pin in tools/pins.json goes into its board's feed when it has
 # "channel": "rss" and its "release" date (YYYY-MM-DD, UTC) is today or earlier. Pinterest publishes the oldest
@@ -122,6 +123,7 @@ def page(meta, inner):
 <title>{html.escape(full_title)}</title>
 <meta name="description" content="{meta_desc}">
 {f'<meta name="p:domain_verify" content="{PIN_VERIFY}"/>' if PIN_VERIFY else ""}
+{f'<meta name="msvalidate.01" content="{BING_VERIFY}" />' if BING_VERIFY else ""}
 <link rel="canonical" href="{SITE}{meta['url']}">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{desc}">
