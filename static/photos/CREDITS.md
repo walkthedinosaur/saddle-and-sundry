@@ -69,3 +69,11 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - TZAS30v-NTg.jpg – already in the library (3 Dec, rug-weights guide); reused once in the grooming guide, licence re-confirmed 6 Dec 2026
 - Z7OFlKUEwb8.jpg – Jonathan Bean – unsplash.com/photos/Z7OFlKUEwb8 – photo-1456419753477-6950a7f45546 – free licence confirmed 6 Dec 2026
 - xq7akh6vSys.jpg – Ray Shrewsberry – unsplash.com/photos/xq7akh6vSys – photo-1641585863082-441e049e2101 – free licence confirmed 6 Dec 2026 (cropped to 1200×900)
+
+## Downloads 7 Dec 2026 (content run – body protector / air vest guide; licence checked on each photo page via WebFetch: "Free to use under the Unsplash License", not Unsplash+ – three of the four pages came back from the fetch tool's stored copy (retrieved 1–20 Nov 2026) rather than a fresh load; downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- fEkD64282T4.jpg – Alexander Schimmeck – unsplash.com/photos/fEkD64282T4 – photo-1784113667861-acbb41bae46c – free licence (Porlock, UK)
+- TF72aeJU0gc.jpg – Kathrine Heigan – unsplash.com/photos/TF72aeJU0gc – photo-1714553572249-3513cdeb6f75 – free licence
+- PiuuSeBmtio.jpg – Harry Dona – unsplash.com/photos/PiuuSeBmtio – photo-1743248798898-55b8378ce22d – free licence
+- jbBzZ4q9MbM.jpg – Michaela Šiška – unsplash.com/photos/jbBzZ4q9MbM – photo-1560780820-f0035fb3084b – free licence
+- MKPLRRaVXwc.jpg and _5eR6th6ikI.jpg – already in the library; each reused once in this guide
+- Checked but not used: UvtgTksTHBQ, qUwT3MCdEqE, R7Zq6K6Y4gY (Unsplash+); 7IYOZt-KPUk, jM-iXmWSqdM (free, but no rider visible at 1200px crop)

@@ -1,5 +1,5 @@
 # Brief: Body protector or air vest? Levels explained for everyday riders (UK)
-Status: UNWRITTEN · written by SEO run 2 Dec 2026 · register S-12 (body protectors & air vests)
+Status: WRITTEN 7 Dec 2026 (/guides/body-protector-vs-air-vest-uk.html) · written by SEO run 2 Dec 2026 · register S-12 (body protectors & air vests)
 Suggested slug: body-protector-vs-air-vest-uk · label: Rider kit · ads: yes (Awin/Amazon only where checked)
 
 ## Target queries (volumes NOT verified)
