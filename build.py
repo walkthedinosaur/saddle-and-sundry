@@ -441,6 +441,10 @@ def main():
     import subprocess, sys
     if subprocess.run([sys.executable, str(ROOT / "tools" / "check_brand.py")]).returncode:
         sys.exit("Brand check failed – fix the FAIL lines above before pushing (tools/check_brand.py)")
+    # Feed guard (S-42): rss pins publishable, every board feed non-empty on connection day, feeds match today.
+    # --build turns pacing problems into WARN so the daily rebuild (S-37) is never blocked by a planning issue.
+    if subprocess.run([sys.executable, str(ROOT / "tools" / "check_feeds.py"), "--build"]).returncode:
+        sys.exit("Feed check failed – fix the FAIL lines above before pushing (tools/check_feeds.py)")
 
 
 if __name__ == "__main__":

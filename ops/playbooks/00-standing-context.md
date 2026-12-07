@@ -37,6 +37,10 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   build.py – fill them in as each account goes live. build.py ends with tools/check_brand.py (S-14): if it prints FAIL
   lines and stops, fix them before pushing – never push around it. `--render <scratch dir>` gives a contact sheet of
   every pin palette and Instagram theme.
+  Then tools/check_feeds.py --build (S-42): every rss pin has a PNG, a real board and a guide #anchor that exists;
+  every board feed has a pin on/before the connection day (CONNECT_DATE in the tool); docs/feeds match today's
+  releases. Run it alone (`python3 tools/check_feeds.py`) for the pacing rules as FAIL, `--on YYYY-MM-DD` to
+  preview a day, `--live` to check the live feeds, their images and guide links (and spot a missed daily rebuild).
 - Ops brain: ops/playbooks/00–07, ops/playbooks/05-plan-register.md, ops/plan/growth-plan-2026q4-q1.md,
   ops/plan/automation-backlog.md, ops/reports/ (ops-daily.md, content-log.md, ceo-*, growth-*, seo-*).
 

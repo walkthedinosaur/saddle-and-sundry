@@ -59,8 +59,13 @@ pin "channel": "rss" and a "release" date (YYYY-MM-DD) – as many pins per day 
 date already in tools/pins.json (and not before 11 Dec 2026, when the Tailwind trial queue ends). The board's RSS feed
 (build.py PIN_FEEDS) publishes it within 24h of that date once the site is rebuilt and pushed. A run fills up to 7 days
 ahead. Check the previous week's RSS pins appear on uk.pinterest.com/saddleandsundry; if they don't, note it in the
-register (S-26) and message Dylan. The Tue 8 Dec run must release at least one rss pin per board for 11–17 Dec,
-because Pinterest will not connect an empty feed and the feeds get connected on 11 Dec. Never schedule on Tailwind again without a plan – trial schedules are used up.
+register (S-26) and message Dylan. Pinterest will not connect an empty feed and the feeds get connected on 11 Dec,
+so every board needs a pin released ON OR BEFORE 11 Dec – done 7 Dec: the bank now releases one pin per board on
+11 Dec (6 that day, one per board, as a one-off), so new pins start on 12 Dec at the growth review's daily rate.
+**Before pushing pins run `python3 tools/check_feeds.py` – it must print "OK – feeds pass"** (release dates, PNGs,
+boards, #anchors that exist, connection day, ≤ cap/day, same guide never twice a day / ≥3 days apart / ≤2 in 7 days,
+same #anchor never twice in 7 days, Tailwind queue included). Use `--cap N` when the growth review changes the rate.
+WARN lines list days with no pin ahead – fill them. Never schedule on Tailwind again without a plan – trial schedules are used up.
 11. Pin volume (reset 30 Oct – read growth-plan Engine 1): fill only the OPEN slots in the next 4 days (1 slot a day
     at present, so Tue run ≤4 pins, Fri run ≤3). Make every pin FRESH in a v3 style (step 13) –
     do NOT schedule the old Tailwind drafts: they are all the same photo2 template, and Dylan asked on 3 Nov 2026 for
@@ -90,8 +95,8 @@ because Pinterest will not connect an empty feed and the feeds get connected on 
     where it reads naturally, (4) in the alt text. Add 2–3 close variants later in the description in plain sentences
     (no hashtag lists). The board must match the phrase's topic. No two pins in one run use the same lead phrase.
     Log each pin's lead phrase in tools/pins.json as "keyword" so the growth review can compare phrases.
-14. Render with tools/make_pins.py, then run `python3 tools/check_pin_variety.py <new slugs>` and
-    `python3 tools/check_brand.py` – both must pass (check_brand also runs inside build.py and stops the build on a
+14. Render with tools/make_pins.py, then run `python3 tools/check_pin_variety.py <new slugs>`,
+    `python3 tools/check_feeds.py` (rss pins) and `python3 tools/check_brand.py` – all must pass (check_brand also runs inside build.py and stops the build on a
     FAIL: old sister-site brand or account ids, neon/unreadable colours, unknown palette/font/theme, non-S&S board,
     guide URL off-site or missing, description not starting "Ad – "). View a
     contact sheet of the batch next to the previous run's pins: text fits, nothing overlaps, and the batch looks
