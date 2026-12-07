@@ -117,6 +117,9 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   "usage limit reached"). Keep runs focused; if a run hits the limit, log it and let the daily operator catch up.
 
 ## Approvals log
+- 3 Dec 2026 – Dylan (chat): GoatCounter read-only token given (prompts only, never the repo; Operator + CEO prompt
+  edits still pending – S-30); no separate Awin account for now, revisit if LeMieux and TRI also reject; Naylors may be
+  re-applied to after the 30-day wait (S-36). 7 Dec CEO list (B4, B5/B6, B7, B11–B13) awaiting answers – S-40.
 - 30 Nov 2026 – Dylan: "yes to all" on B1–B10 (launch audit, ops/reports/launch-audit-2026-11-30.md). Agents may act on:
   B9 spend ceiling about £250 confirmed; B8 owner's name/email removed from both repos' working files (git history left
   as is); B10 audit PRs merged. Dylan's hands-on steps (sign-ins, accounts, tokens – he does these himself): B1 Pinterest
