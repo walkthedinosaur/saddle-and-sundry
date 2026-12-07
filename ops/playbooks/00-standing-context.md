@@ -117,9 +117,16 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   "usage limit reached"). Keep runs focused; if a run hits the limit, log it and let the daily operator catch up.
 
 ## Approvals log
+- 7 Dec 2026 – Dylan (reply to the CEO report): "consider all approved" on B4, B5/B6, B7, B11, B12, B13.
+  B4 done the same day: GoatCounter token added to the Operator and CEO task prompts (prompts only). B11: agents may
+  post a guide link to the brand Facebook Page (id 61597029063320) 2–3 times a week – brand Page only, never his
+  personal profile, Page posts only (no comments, group posts or DMs); no cloud route to post yet (S-41). Whether
+  Dylan shared the first guides on Facebook himself: not answered. Dylan's own steps still to do: B7 Search Console +
+  Bing (S-09), B12 Pinterest password (S-31), B13 connect the RSS feeds from 11 Dec (S-33), B5/B6 check the Instagram
+  appeal (S-29 – no appeal email in Gmail as of 7 Dec; he didn't know where to look, steps given in chat).
 - 3 Dec 2026 – Dylan (chat): GoatCounter read-only token given (prompts only, never the repo; Operator + CEO prompt
   edits still pending – S-30); no separate Awin account for now, revisit if LeMieux and TRI also reject; Naylors may be
-  re-applied to after the 30-day wait (S-36). 7 Dec CEO list (B4, B5/B6, B7, B11–B13) awaiting answers – S-40.
+  re-applied to after the 30-day wait (S-36). 7 Dec CEO list – see the 7 Dec line above.
 - 30 Nov 2026 – Dylan: "yes to all" on B1–B10 (launch audit, ops/reports/launch-audit-2026-11-30.md). Agents may act on:
   B9 spend ceiling about £250 confirmed; B8 owner's name/email removed from both repos' working files (git history left
   as is); B10 audit PRs merged. Dylan's hands-on steps (sign-ins, accounts, tokens – he does these himself): B1 Pinterest
