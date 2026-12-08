@@ -41,6 +41,16 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   every board feed has a pin on/before the connection day (CONNECT_DATE in the tool); docs/feeds match today's
   releases. Run it alone (`python3 tools/check_feeds.py`) for the pacing rules as FAIL, `--on YYYY-MM-DD` to
   preview a day, `--live` to check the live feeds, their images and guide links (and spot a missed daily rebuild).
+  Then tools/check_links.py --offline (S-35): every Awin link has our awinaffid, a known merchant id whose shop
+  matches the destination host, https, no region path (/de/, /us/) and no ?page=; every Amazon link has our tag.
+  **Live link check:** `python3 tools/check_links.py` (after a build; ~20 s) fetches every Awin destination and source
+  link – FAIL on 404s, soft 404s, dead products now redirecting to a brand/collection/home page; WARN on other
+  redirects, sold-out products, dead sources and shops that block cloud checks (naylors.com, yourhorse.co.uk answer
+  403 – not a fault). `--guide <slug>` checks one page. Geo redirects from the US cloud IP (lemieux.com/us/,
+  us.gsequestrian.com) are handled. Amazon search pages aren't fetched (bot wall). **Daily operator:** run it in the
+  health check and fix any FAIL that day (swap the dead product for a live one or its category page, or remove it –
+  never guess a URL); log the summary line. Awin programme statuses live in MERCHANTS at the top of the tool – the
+  CEO run updates them when Awin approves/rejects a programme.
 - Ops brain: ops/playbooks/00–07, ops/playbooks/05-plan-register.md, ops/plan/growth-plan-2026q4-q1.md,
   ops/plan/automation-backlog.md, ops/reports/ (ops-daily.md, content-log.md, ceo-*, growth-*, seo-*).
 

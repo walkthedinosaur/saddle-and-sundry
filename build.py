@@ -445,6 +445,11 @@ def main():
     # --build turns pacing problems into WARN so the daily rebuild (S-37) is never blocked by a planning issue.
     if subprocess.run([sys.executable, str(ROOT / "tools" / "check_feeds.py"), "--build"]).returncode:
         sys.exit("Feed check failed – fix the FAIL lines above before pushing (tools/check_feeds.py)")
+    # Link guard (S-35): Awin merchant/host/affid, region and ?page= URLs, Amazon tag – offline, so builds stay fast.
+    # The live half (dead pages, product -> brand-page redirects) is `python3 tools/check_links.py` (content step 16,
+    # daily operator).
+    if subprocess.run([sys.executable, str(ROOT / "tools" / "check_links.py"), "--offline"]).returncode:
+        sys.exit("Link check failed – fix the FAIL lines above before pushing (tools/check_links.py)")
 
 
 if __name__ == "__main__":

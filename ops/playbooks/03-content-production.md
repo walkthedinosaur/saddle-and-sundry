@@ -50,6 +50,8 @@ Output: new pins queued to ~6 days ahead, up to 2 new pages live, owned register
     Cloud runs (from 13 Nov 2026) can't WebFetch an awin1.com link (permission prompt, nobody to answer): find the
     destination via WebSearch, confirm it's live with WebFetch, add the link, and leave the click-through test to the
     next run with the built-in browser (note it in register #18).
+    Every link is then checked by tools/check_links.py (step 16): no need to re-open old links by hand. A link to a
+    programme not yet in MERCHANTS (tools/check_links.py) fails the build – add the programme there first.
 
 ## E. Pins
 **Saddle & Sundry has NO paid Tailwind plan (30 Nov 2026).** Steps 11 and 18 below describe Tailwind and only apply
@@ -104,7 +106,10 @@ WARN lines list days with no pin ahead – fill them. Never schedule on Tailwind
 
 ## F. Publish and schedule
 15. `python3 build.py`, commit, push.
-16. Wait ~70s, then check every new page and pin PNG returns 200.
+16. Wait ~70s, then check every new page and pin PNG returns 200, and run `python3 tools/check_links.py` (S-35,
+    whole site, ~20 s): fix every FAIL (dead/redirected product → live product or category page, found and opened
+    today; never guess) and rebuild + push before finishing; note WARNs worth acting on in the content log. This
+    replaces the old manual per-guide link pass.
 17. Run `python3 tools/indexnow.py <new and changed page URLs>`.
 18. Schedule the NEW pins in one batch (added 2 Nov 2026): Tailwind create_posts (account <S&S Tailwind account id in 00>) with one entry per
     pin – mediaUrl https://saddleandsundry.co.uk/pins/<slug>.png, title, description, url, boardId, altText,

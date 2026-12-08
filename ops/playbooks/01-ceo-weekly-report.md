@@ -20,7 +20,8 @@ Second line: outbound clicks to retailers (Amazon + Awin), the leading indicator
 3. Website: GoatCounter API (read-only token, created 11 Nov 2026 – the token is in the scheduled-task prompt only, never in this repo). Works from the cloud even when Dylan's computer is offline. Endpoints: /api/v0/stats/total, /stats/hits, /stats/toprefs, /stats/campaigns (start/end as ISO dates). Counts start 28 Oct 2026; Cloudflare (built-in browser, often signed out) is only a fallback for earlier dates.
    Last 7 days: visits, top pages, referrers (Pinterest/Google).
 4. Awin (built-in browser, ui.awin.com/awin/affiliate/3120264): programme statuses (Joined/Pending/Rejected) and
-   any clicks/commission; update ops/awin-applications.xlsx Status + Date decided.
+   any clicks/commission; update ops/awin-applications.xlsx Status + Date decided, and the status in MERCHANTS
+   at the top of tools/check_links.py (approved/pending/rejected; add a new programme with its shop host).
 5. Amazon: from forwarded Associates emails only (no login) – qualifying sales so far, days left to the deadline,
    any warnings.
 6. Email sweep per ops/email-monitoring.md (read-only).
