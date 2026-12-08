@@ -77,3 +77,11 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - jbBzZ4q9MbM.jpg – Michaela Šiška – unsplash.com/photos/jbBzZ4q9MbM – photo-1560780820-f0035fb3084b – free licence
 - MKPLRRaVXwc.jpg and _5eR6th6ikI.jpg – already in the library; each reused once in this guide
 - Checked but not used: UvtgTksTHBQ, qUwT3MCdEqE, R7Zq6K6Y4gY (Unsplash+); 7IYOZt-KPUk, jM-iXmWSqdM (free, but no rider visible at 1200px crop)
+
+## Downloads 8 Dec 2026 (content run – rug washing and reproofing guide; licence checked on each photo page via WebFetch: "Free to use under the Unsplash License", not Unsplash+ – the fetch tool returned stored copies of the pages (retrieved 15 Nov–6 Dec 2026); downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- EXYJY4SiF50.jpg – Pauli Nie (@paulify) – unsplash.com/photos/EXYJY4SiF50 – photo-1761641236643-f899d92ac64c – free licence (Austria)
+- cAhduKkk2r8.jpg – the blowup (@theblowup) – unsplash.com/photos/cAhduKkk2r8 – photo-1648627667032-d02d79b28066 – free licence
+- KNu3FSepC0c.jpg – Faraz Ahanin (@farazahanin) – unsplash.com/photos/KNu3FSepC0c – photo-1723900670604-e2eae2629c79 – free licence
+- avBsFpexxt8.jpg – Vidar Nordli-Mathisen (@vidarnm) – unsplash.com/photos/avBsFpexxt8 – photo-1533739093852-1bcc50897807 – free licence
+- B3Gg6d4vz-Q.jpg – already in the library; reused once in this guide
+- Checked but not used: 9KyYJmsAjDU, KzN7fnWivZ4 (Unsplash+); iAcf41WEtRU (free, but a US launderette with $ prices and a green cast)

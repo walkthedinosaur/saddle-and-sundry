@@ -30,7 +30,7 @@ Update this file whenever a guide is published or a brief is written.
 | how to measure a horse for a rug | COVERED | /guides/how-to-measure-a-horse-for-a-rug-uk.html | FAQ block added 2 Dec |
 | turnout rug vs stable rug | COVERED | /guides/turnout-rug-vs-stable-rug-uk.html | |
 | when to rug a horse uk | PARTIAL | rug weights guide (too warm / too cold) | Welfare topic – BHS/vet sources only |
-| how to wash and reproof a horse rug | BRIEF | briefs/how-to-wash-and-reproof-a-horse-rug.md | Forum threads ask about washing machines |
+| how to wash and reproof a horse rug | COVERED 8 Dec 2026 – /guides/how-to-wash-and-reproof-a-horse-rug-uk.html | briefs/how-to-wash-and-reproof-a-horse-rug.md | Forum threads ask about washing machines |
 | saddle pad vs numnah | NOT COVERED | – | |
 | matching saddle pad sets | NOT COVERED | – | Pinterest-friendly; low priority for search |
 | horse grooming kit checklist | COVERED [x] | /guides/horse-grooming-kit-checklist-uk.html (6 Dec 2026) | Top results mostly US sites – UK gap |

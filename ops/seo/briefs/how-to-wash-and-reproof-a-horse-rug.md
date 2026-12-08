@@ -1,5 +1,5 @@
 # Brief: How to wash and reproof a horse rug (UK)
-Status: UNWRITTEN · written by SEO run 2 Dec 2026 · register S-12 (rug care/washing)
+Status: WRITTEN 8 Dec 2026 (/guides/how-to-wash-and-reproof-a-horse-rug-uk.html) – was UNWRITTEN · written by SEO run 2 Dec 2026 · register S-12 (rug care/washing)
 Suggested slug: how-to-wash-and-reproof-a-horse-rug-uk · label: Rugs
 
 ## Target queries (volumes NOT verified)
