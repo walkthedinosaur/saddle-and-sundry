@@ -5,3 +5,4 @@
 | 2026-12-07 | practical-gifts-for-horse-riders-uk (planned) | – | SKIPPED: two Chrome browsers connected (Windows + macOS), none selected for the session; nothing posted. |
 | 2026-12-07 | practical-gifts-for-horse-riders-uk | Stuck for a present for the rider in your life? | POSTED (manual re-run on the Mac Chrome, as the Page, no boost); visible on Page with link preview; permalink not exposed |
 | 2026-12-08 | what-to-wear-horse-riding-in-winter-uk (planned) | – | SKIPPED: Claude in Chrome not connected (no browsers listed; Mac Chrome closed, asleep or extension signed out); nothing posted. |
+| 2026-12-09 | what-to-wear-horse-riding-in-winter-uk | Cold hands on the reins, or a coat too bulky to ride in? | POSTED (re-run on request after the 8 Dec skip; Mac Chrome, as the Page, Public, no groups, no boost); visible on Page with link preview; permalink not exposed. Note: a horse-grooming-kit link post (~17h old, not from this task) was already on the Page. |
