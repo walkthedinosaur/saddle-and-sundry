@@ -86,11 +86,11 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   30 Nov on help.pinterest.com). Pinterest API (S-28): Trial access pins are visible only to the creator, so it
   only helps after Standard access is approved.
   **Never schedule Saddle & Sundry pins on The Rented Nest's Tailwind account (1658314) or Ledgerly's (1662153).**
-- Instagram: professional account, no personal name (Dylan creates – A6). IG_ID: _not yet_.
+- Instagram: NONE. @saddleandsundry was permanently disabled by Instagram (30 Nov 2026, appeal refused, seen 10 Dec). Dylan decided 10 Dec: no Instagram for this site and never create a replacement account (ban-evasion risk to sister brands). Social = Facebook Page + Pinterest only.
 - Facebook Page: "Saddle & Sundry", created 30 Nov 2026 (category Website, bio + saddleandsundry.co.uk, no phone/email),
   Page id 61597029063320 – https://www.facebook.com/profile.php?id=61597029063320. No friend invites sent; Meta
-  marketing emails off. Instagram @saddleandsundry (Gmail +saddle address) was suspended on creation 30 Nov;
-  appeal pending – do not retry or create another account until it is decided (S-24).
+  marketing emails off. Instagram @saddleandsundry (Gmail +saddle address) was disabled on creation 30 Nov;
+  appeal refused – closed 10 Dec (S-24/S-29 closed).
 - Awin: publisher 3120264 (shared with The Rented Nest). saddleandsundry.co.uk added as a content promotional space
   (promo id 3648019) on 30 Nov 2026. Applied the same day, all PENDING approval: Naylors 112474 (5%), LeMieux UK 112598
   (5% net), GS Equestrian 49229 (4% new / 2% returning), TRI Equestrian 117311 (Irish retailer – check it ships to the UK
