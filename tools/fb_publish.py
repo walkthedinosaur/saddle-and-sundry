@@ -7,7 +7,7 @@ Never commit it, log it or put it in a report or message.
 
 Usage:
   FB_TOKEN=... python3 tools/fb_publish.py --check
-      token + Page check: confirms the token can act as Page 61597029063320 and lists its last 5 posts. Posts nothing.
+      token + Page check: confirms the token can act as the Saddle & Sundry Page and lists its last 5 posts. Posts nothing.
   FB_TOKEN=... python3 tools/fb_publish.py --link URL --message-file FILE [--force]
       posts FILE's text with URL as the link preview, AS THE PAGE (never a personal profile).
   python3 tools/fb_publish.py --selftest
@@ -23,7 +23,7 @@ Log the result in ops/facebook/posts.md and commit (not this script's job).
 """
 import datetime as dt, json, os, sys, urllib.parse, urllib.request
 
-PAGE_ID = "61597029063320"  # Saddle & Sundry Facebook Page
+PAGE_ID = "1466873733181614"  # Saddle & Sundry Facebook Page (Graph id; public profile.php id is 61597029063320)
 API = "https://graph.facebook.com/v21.0"
 
 
