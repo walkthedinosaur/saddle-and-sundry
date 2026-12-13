@@ -21,6 +21,14 @@ Reels move the needle faster than SEO (6–18 months).
   Mix: gift-led to 17 Dec, then New Year riders from 18 Dec – a pin made now reaches people in January.
 - Content order (6 Dec, one page per run): body protectors & air vests (8 Dec), wash and reproof a rug (11 Dec),
   first horse/pony checklist (15 Dec), Boxing Day/January sales kit (18 Dec, live before 26 Dec).
+- **Revised 13 Dec (growth review, S-39 = no):** no RSS pin has published (feeds not connected, S-33), Pinterest 0
+  impressions 1–11 Dec. **5/day from 18 Dec is cancelled** – hold 3/day, bank no further than 23 Dec until the feeds are
+  connected, re-check 20 Dec (S-48: 5/day from 25 Dec only if pins show impressions). Cap each feed to the newest ~2
+  days before/at connection so a late connection can't dump the backlog (S-47). Content order now: Boxing Day/January
+  sales guide Tue 15 Dec (hard date: live by 22 Dec), first horse/pony checklist Fri 18 Dec (the Fri 11 Dec run failed).
+- **Week 2 (7–13 Dec):** 33 visits (flat on week 1), 3 click events across 3 guides (all Awin programmes still
+  pending). Facebook ~11 visits, first Google visits (5, 4 to practical gifts), Pinterest 0. Facebook brand-Page posts
+  remain the nearest lever until the feeds publish and Search Console is verified.
 - **What the first week showed (1–6 Dec):** 33 visits, 5 affiliate clicks (all winter-clothes guide, 1–2 Dec).
   Facebook sent 11 visits – more than all other sources; Pinterest 0 impressions (new account); Google/Bing 1 each.
   Christmas traffic will not come from Pinterest this year; Facebook (if Dylan allows brand-Page posts, S-38) and
