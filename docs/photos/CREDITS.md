@@ -85,3 +85,10 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - avBsFpexxt8.jpg – Vidar Nordli-Mathisen (@vidarnm) – unsplash.com/photos/avBsFpexxt8 – photo-1533739093852-1bcc50897807 – free licence
 - B3Gg6d4vz-Q.jpg – already in the library; reused once in this guide
 - Checked but not used: 9KyYJmsAjDU, KzN7fnWivZ4 (Unsplash+); iAcf41WEtRU (free, but a US launderette with $ prices and a green cast)
+
+## Downloads 14 Dec 2026 (content run – Boxing Day / January sales guide; licence checked on each photo page via WebFetch: "Free to use under the Unsplash License", not Unsplash+ – gVlXgFGckCs and f0UQssCQyLY came back as the fetch tool's stored copies (retrieved 28 Oct 2026), GdPEA1poV7E fresh; downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- f0UQssCQyLY.jpg – Michael Navarro (@mitchnavar) – unsplash.com/photos/f0UQssCQyLY – photo-1792409416374-f80eff91a5f6 – free licence
+- GdPEA1poV7E.jpg – Alex Gorin (@alexgorin) – unsplash.com/photos/GdPEA1poV7E – photo-1783137631852-1dbebc8fa9d8 – free licence
+- gVlXgFGckCs.jpg – Raymond Petrik (@raymondpetrik) – unsplash.com/photos/gVlXgFGckCs – photo-1773353328317-7fe3526357b4 – free licence (portrait, cropped to 1200×900)
+- EXYJY4SiF50.jpg, 4cl2cv8zT9o.jpg, TF72aeJU0gc.jpg – already in the library; each reused once in this guide
+- Checked free but not used: VBGjIuTp1aw (hatless rider at night). N83IP3Q3rAA (horse in rug in snow) – licence page could not be fetched this run, not used.

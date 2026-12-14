@@ -71,7 +71,7 @@ Update this file whenever a guide is published or a brief is written.
 ## Seasonal / evergreen
 | Query | Status | Page / brief | Notes |
 |---|---|---|---|
-| boxing day / january sales riding kit | BRIEF | briefs/boxing-day-january-sales-riding-kit-uk.md | 9 Dec; must be live by Tue 22 Dec |
+| boxing day / january sales riding kit | COVERED | /guides/january-sales-riding-kit-uk.html | written 14 Dec 2026 (brief 9 Dec) |
 | spring rug changeover | NOT COVERED | – | Brief by Feb 2027 |
 | pony club camp kit list | NOT COVERED | – | Brief by Apr 2027 |
 | what to wear to a horse show as a spectator uk | NOT COVERED | – | |

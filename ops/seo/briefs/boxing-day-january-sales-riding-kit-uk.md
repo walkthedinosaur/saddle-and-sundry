@@ -1,5 +1,5 @@
 # Brief: Boxing Day and January sales – what riding kit is worth buying (UK)
-Status: UNWRITTEN · written by SEO run 9 Dec 2026 · register S-12 (Boxing Day/January sales buys) · must be LIVE by Tue 22 Dec
+Status: WRITTEN 14 Dec 2026 (/guides/january-sales-riding-kit-uk.html) · written by SEO run 9 Dec 2026 · register S-12 (Boxing Day/January sales buys) · must be LIVE by Tue 22 Dec
 Suggested slug: january-sales-riding-kit-uk · label: Rider kit
 
 ## Target queries (volumes NOT verified)
