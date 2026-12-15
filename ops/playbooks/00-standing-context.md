@@ -41,6 +41,16 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   every board feed has a pin on/before the connection day (CONNECT_DATE in the tool); docs/feeds match today's
   releases. Run it alone (`python3 tools/check_feeds.py`) for the pacing rules as FAIL, `--on YYYY-MM-DD` to
   preview a day, `--live` to check the live feeds, their images and guide links (and spot a missed daily rebuild).
+  **Feed window (S-47, 15 Dec 2026):** each feed lists only the last 2 days of released pins (or a board's newest
+  pin if it has none) – tools/feed_window.py, shared by build.py and check_feeds.py – so a feed (re-)connection never
+  publishes a backlog (the 14 Dec connection posted 14 pins at once). Older pins stay in pins.json.
+  **Daily rebuild = free GitHub Action (S-52, 15 Dec 2026):** .github/workflows/daily-rebuild.yml runs every day at
+  08:05 UTC (and on demand: Actions tab → Daily rebuild → Run workflow): build.py, commit + push docs/ only if it
+  changed (as "Saddle & Sundry agents"), request a Pages build, then `check_feeds.py --live --build` until the live
+  feeds match (up to 15 min). No Claude, no secrets. **No agent needs to rebuild daily any more** – the daily operator
+  only checks the latest "Daily rebuild" run is green (`gh api "repos/walkthedinosaur/saddle-and-sundry/actions/runs?per_page=5"`)
+  and, if red, reads its log, fixes the cause and re-runs it (`gh api -X POST repos/walkthedinosaur/saddle-and-sundry/actions/workflows/daily-rebuild.yml/dispatches -f ref=main`).
+  Content runs still build + push their own changes as before.
   Then tools/check_links.py --offline (S-35): every Awin link has our awinaffid, a known merchant id whose shop
   matches the destination host, https, no region path (/de/, /us/) and no ?page=; every Amazon link has our tag.
   **Live link check:** `python3 tools/check_links.py` (after a build; ~20 s) fetches every Awin destination and source
