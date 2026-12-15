@@ -1,5 +1,5 @@
 # Brief: First pony or horse kit list – what you need before it arrives (UK)
-Status: UNWRITTEN · written by SEO run 9 Dec 2026 · register S-12 (first pony kit list) / S-44 (Fri 11 Dec content run)
+Status: WRITTEN 15 Dec 2026 – /guides/first-pony-kit-list-uk.html · written by SEO run 9 Dec 2026 · register S-12 (first pony kit list) / S-44 (Fri 11 Dec content run)
 Suggested slug: first-pony-kit-list-uk · label: Horse kit
 
 ## Target queries (volumes NOT verified)

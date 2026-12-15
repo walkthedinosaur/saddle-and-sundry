@@ -54,7 +54,7 @@ Update this file whenever a guide is published or a brief is written.
 | how much do riding lessons cost uk | NOT COVERED | – | Dated sources needed; no invented prices |
 | how much does it cost to own a horse uk | NOT COVERED | – | Dated sources needed |
 | loaning vs buying a horse uk | NOT COVERED | – | |
-| first pony kit list / new horse checklist | BRIEF | briefs/first-pony-kit-list-uk.md | 9 Dec; ~15 H&H threads ask it (community 6 Dec); results forum/US-heavy. Next S-12 guide (S-44, Fri 11 Dec) |
+| first pony kit list / new horse checklist | COVERED | briefs/first-pony-kit-list-uk.md | 9 Dec; ~15 H&H threads ask it (community 6 Dec); results forum/US-heavy. Written 15 Dec: /guides/first-pony-kit-list-uk.html |
 
 ## Gifts (seasonal – until 24 Dec)
 | Query | Status | Page / brief | Notes |

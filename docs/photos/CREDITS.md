@@ -92,3 +92,10 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - gVlXgFGckCs.jpg – Raymond Petrik (@raymondpetrik) – unsplash.com/photos/gVlXgFGckCs – photo-1773353328317-7fe3526357b4 – free licence (portrait, cropped to 1200×900)
 - EXYJY4SiF50.jpg, 4cl2cv8zT9o.jpg, TF72aeJU0gc.jpg – already in the library; each reused once in this guide
 - Checked free but not used: VBGjIuTp1aw (hatless rider at night). N83IP3Q3rAA (horse in rug in snow) – licence page could not be fetched this run, not used.
+
+## Downloads 15 Dec 2026 (content run – first pony kit list; licence checked on each photo page via WebFetch: "Free to use under the Unsplash License", not Unsplash+ – all three came back as the fetch tool's stored copies (retrieved 3–24 Nov 2026); downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- bzBtfbI4TvA.jpg – Gábor Kárpáti (@gaborfromhungary) – unsplash.com/photos/bzBtfbI4TvA – photo-1756835712820-f47e07b3e511 – free licence
+- CTr3oFHzg88.jpg – Gábor Kárpáti (@gaborfromhungary) – unsplash.com/photos/CTr3oFHzg88 – photo-1756835506989-9130ff1c4d62 – free licence
+- q_vD4hoBY-8.jpg – Mr.Sulaiman (@llomii) – unsplash.com/photos/q_vD4hoBY-8 – photo-1604364069564-a4510f94f9f6 – free licence (portrait, cropped to 1200×900)
+- -pP8Yy3ARaU.jpg, KNu3FSepC0c.jpg, ilox07iZ5iE.jpg – already in the library; each reused once in this guide
+- Checked but not used: SZLzXxbCTD0 (free, but a motorbike hay load in Vietnam); qckP9ZUUNPU (Unsplash+)
