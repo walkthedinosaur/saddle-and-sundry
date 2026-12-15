@@ -39,6 +39,8 @@ BING_VERIFY = "60B8C9F50EE4570F7852DD110FA2BD3E"  # Bing Webmaster Tools site ve
 # One feed per board: docs/feeds/pins-<name>.xml. A pin in tools/pins.json goes into its board's feed when it has
 # "channel": "rss" and its "release" date (YYYY-MM-DD, UTC) is today or earlier. Pinterest publishes the oldest
 # feed item first and picks up changes within 24 hours, so release one pin a day to pace them.
+# S-47 (15 Dec 2026): each feed only lists the last 2 days of released pins (tools/feed_window.py), so a feed
+# (re-)connection never publishes a backlog. The free GitHub Action .github/workflows/daily-rebuild.yml rebuilds daily.
 PIN_FEEDS = {
     "236579855364882533": "gifts",       # Horse Riding Gifts UK
     "236579855364882534": "kids-gifts",  # Pony Mad Kids Gifts
@@ -361,15 +363,12 @@ def pin_feeds():
     """Write one RSS 2.0 feed per Pinterest board from released rss-channel pins (see PIN_FEEDS)."""
     import datetime
     from email.utils import format_datetime
+    import sys
+    sys.path.insert(0, str(ROOT / "tools"))
+    from feed_window import feed_selection  # S-47: only the last 2 days of released pins per feed
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     pins = json.loads((ROOT / "tools" / "pins.json").read_text())
-    feeds = {name: [] for name in PIN_FEEDS.values()}
-    for p in pins:
-        if p.get("channel") != "rss" or not p.get("release") or p["release"] > today:
-            continue
-        name = PIN_FEEDS.get(p.get("board"))
-        if name:
-            feeds[name].append(p)
+    feeds = feed_selection(pins, PIN_FEEDS, today)
     (OUT / "feeds").mkdir(exist_ok=True)
     esc = lambda t: html.escape(t, quote=True)
     for name, items in feeds.items():

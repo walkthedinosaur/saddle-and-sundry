@@ -22,9 +22,11 @@ Checks (FAIL stops build.py; fix pins.json and rebuild before pushing):
      twice on one day; same guide at most twice in 7 days and at least 3 days apart; never the same #anchor twice in
      7 days. In --build mode these are WARN, so the daily rebuild is never blocked by a planning problem.
   4. Runway: WARN for each of the next 7 days (from CONNECT_DATE on) with no rss pin – the feeds go quiet.
-  5. Local docs/feeds/*.xml parse and hold exactly the pins released by the date checked (stale build = FAIL).
-  6. --live: the live feed on saddleandsundry.co.uk holds every pin released by today (else the daily rebuild
-     did not run – S-37); each item's image and guide link return 200.
+  5. Local docs/feeds/*.xml parse and hold exactly the pins tools/feed_window.py selects for the date checked
+     (S-47: last 2 days of releases per feed, or the newest one if none – stale build = FAIL). WARN if more than
+     FIRST_PUBLISH_MAX new pins sit in the feeds at once (what a re-connection would post in one go).
+  6. --live: the live feeds on saddleandsundry.co.uk hold exactly that selection (missing pin = the daily rebuild
+     did not run – S-37; extra old pins = the S-47 cap is not live); each item's image and guide link return 200.
 Exit code 1 on any FAIL.
 """
 import argparse
@@ -38,9 +40,13 @@ import xml.etree.ElementTree as ET
 from collections import defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from feed_window import FEED_WINDOW_DAYS, feed_selection  # noqa: E402 – S-47 shared with build.py
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://saddleandsundry.co.uk"
 CONNECT_DATE = "2026-12-11"   # S-33: the day the 6 feeds get connected in Dylan's Chrome. Change if it moves.
+FIRST_PUBLISH_MAX = 6          # S-47: most new pins a (re-)connection may publish at once across the 6 feeds
 DAILY_CAP = 3                 # growth-2026-12-06.md §5: 3/day 11–17 Dec (S-39 may raise it to 5 from 18 Dec)
 
 
@@ -187,9 +193,14 @@ def main():
 
     # 5. Local feeds match the plan for `today`
     expected = defaultdict(set)
-    for rel, slug, _, ch, board in good:
-        if ch == "rss" and rel <= today.isoformat() and board in feeds:
-            expected[feeds[board]].add(slug)
+    window_start = (today - dt.timedelta(days=FEED_WINDOW_DAYS - 1)).isoformat()
+    fresh = 0
+    for name, items in feed_selection(pins, feeds, today).items():
+        expected[name] = {p["slug"] for p in items}
+        fresh += sum(1 for p in items if p["release"] >= window_start)
+    if fresh > FIRST_PUBLISH_MAX:
+        warns.append(f"{fresh} pins released {window_start}..{today} sit in the feeds – a re-connection would publish "
+                     f"them all at once (S-47 limit {FIRST_PUBLISH_MAX}); fine while feeds stay connected")
     for name in feeds.values():
         f = ROOT / "docs" / "feeds" / f"pins-{name}.xml"
         if not f.exists():
@@ -219,7 +230,11 @@ def main():
             missing = expected[name] - have
             if missing:
                 fails.append(f"live pins-{name}.xml is missing released pin(s) {sorted(missing)} – the daily rebuild "
-                             f"(S-37) has not been pushed: run python3 build.py, commit docs/, push")
+                             f"(S-37, GitHub Action daily-rebuild.yml) has not reached the site: check the Action run")
+            extra = have - expected[name]
+            if extra:
+                fails.append(f"live pins-{name}.xml still lists {len(extra)} pin(s) outside the {FEED_WINDOW_DAYS}-day "
+                             f"window (S-47) – rebuild and push")
             for g, link, img in items:
                 live_items += 1
                 for u in (img, link):
@@ -234,10 +249,11 @@ def main():
                         fails.append(f"live {u}: {e}")
 
     # Report
-    print(f"Feed check as of {today} (cap {a.cap}/day, connection day {CONNECT_DATE}):")
+    print(f"Feed check as of {today} (cap {a.cap}/day, feeds hold releases from {window_start} – S-47, "
+          f"{fresh} new pin(s) in the window):")
     for name in feeds.values():
         first = first_per_board.get(name)
-        print(f"  pins-{name:<10} released now: {len(expected[name])}  first rss pin: "
+        print(f"  pins-{name:<10} in feed now: {len(expected[name])}  first rss pin: "
               f"{first[0] + ' ' + first[1] if first else 'none'}")
     ahead = sorted({s[0] for s in good if s[3] == 'rss' and s[0] > today.isoformat()})
     if ahead:

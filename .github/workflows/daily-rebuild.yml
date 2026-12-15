@@ -1,0 +1,70 @@
+# Daily rebuild (register S-37 / S-52, added 15 Dec 2026) – free, no Claude, no secrets beyond GITHUB_TOKEN.
+# Each day's rss pins only enter their Pinterest feed when build.py runs on/after their release date, so this
+# rebuilds the site every morning, commits docs/ only if it changed, asks GitHub Pages to deploy, and then checks the
+# live feeds. A red run = the feeds did not update today; the daily operator looks at the Actions tab.
+name: Daily rebuild
+
+on:
+  schedule:
+    - cron: "5 8 * * *"   # 08:05 UTC daily
+  workflow_dispatch:
+
+permissions:
+  contents: write   # push the rebuilt docs/
+  pages: write      # request a Pages build
+
+concurrency:
+  group: daily-rebuild
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build, commit and push docs/ if changed
+        id: push
+        run: |
+          git config user.name "Saddle & Sundry agents"
+          git config user.email "walkthedinosaur@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 build.py            # includes check_brand, check_feeds --build, check_links --offline
+            git add docs
+            if git diff --cached --quiet; then
+              echo "docs/ unchanged – nothing to push"
+              echo "changed=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git commit -q -m "Daily rebuild $(date -u +%F) (GitHub Action)"
+            if git push origin HEAD:main; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "push rejected (someone pushed meanwhile) – rebuilding on the new main"; sleep 15
+          done
+          exit 1
+
+      - name: Ask GitHub Pages to deploy
+        if: steps.push.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "::warning::Pages build request refused – relying on the push to trigger Pages"
+
+      - name: Check the live feeds (waits up to 15 min for Pages + CDN)
+        run: |
+          for i in $(seq 1 15); do
+            if python3 tools/check_feeds.py --live --build; then exit 0; fi
+            echo "live feeds not updated yet (try $i/15) – waiting 60 s"; sleep 60
+          done
+          echo "::error::Live feeds still differ from today's build – see the FAIL lines above"
+          exit 1
