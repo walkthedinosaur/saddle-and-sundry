@@ -131,6 +131,7 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   "usage limit reached"). Keep runs focused; if a run hits the limit, log it and let the daily operator catch up.
 
 ## Approvals log
+- 15 Dec 2026 – Dylan (chat): when we re-apply to Naylors on Awin (S-36), it must be as **Saddle & Sundry**, not The Rented Nest. Naylors' 3 Dec rejection reason (Awin email): not enough UK performance statistics yet – come back with more. This changes the 3 Dec "no separate Awin account for now" decision for Naylors: a separate S&S publisher account is likely needed (Dylan creates it – CEO gives the steps on the next list).
 - 10 Dec 2026 – Dylan (chat): no Instagram for Saddle & Sundry and no replacement account (S-13/S-24/S-29/S-34 closed);
   Facebook Page posting moved to the cloud via the Graph API (S-41). 14 Dec CEO list: B13, B7, B12 still open (B4, B5/B6, B11 closed).
 - 7 Dec 2026 – Dylan (reply to the CEO report): "consider all approved" on B4, B5/B6, B7, B11, B12, B13.
