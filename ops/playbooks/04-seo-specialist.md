@@ -1,7 +1,7 @@
 # Playbook: SEO Specialist weekly run
 
 > Copied from The Rented Nest on 29 Nov 2026 and adapted. Where a step names a Rented Nest-specific source, board, account or number, use the Saddle & Sundry value in 00-standing-context.md instead; if 00 has no value yet (pre-launch), skip that step and note it.
-Trigger: every Wednesday ~10:30 UK.
+Trigger: part of the Sunday growth review since 14 Dec 2026 (the Wednesday run is off; "next Wednesday" below = next Sunday).
 Inputs: Google Search Console (built-in browser: search.google.com/search-console, property saddleandsundry.co.uk),
 ops/seo/target-queries.md, content/guides/, GoatCounter top pages (the S&S GoatCounter site (see 00), public).
 

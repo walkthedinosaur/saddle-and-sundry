@@ -4,6 +4,9 @@ Ranked by how much of Dylan's time or how many missed runs each item removes. Th
 top item each run, proves it works and documents it. Re-ranked 15 Dec 2026: mechanical, script-only jobs move to free GitHub Actions first (no Claude usage).
 
 ## Open (top = next run, Fri 1 Jan 2027)
+0. **Search data link (S-58, Dylan's money plan 16 Dec – first on 1 Jan):** Search Console + Bing reporting APIs readable from
+   cloud runs, with one sign-up step for Dylan and no keys in the repo.
+0b. **Rebuild timing (S-60):** the Action runs 6–11 h late, after Pinterest reads the feeds. Blocks S-53.
 1. Photo pipeline (S-46): tools/fetch_photos.py – takes Unsplash slugs, resolves them via search-found pages, checks
    the licence text, downloads at the 00 settings and appends CREDITS.md; build.py fails on a missing /photos/ image.
    Photo hunts took most of 5 operator runs (2–6 Dec, S-21) and every new guide needs 5–6 photos – the biggest

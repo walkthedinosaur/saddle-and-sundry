@@ -1,7 +1,7 @@
 # Saddle & Sundry – target queries (covered / not covered)
 
 Rebuilt 2 Dec 2026 by the SEO run (S-15); refreshed 9 Dec 2026 (statuses, 3 new briefs, winter FAQ) from the 28 Oct starting list (Rented Nest repo, sites/equestrian/target-queries.md).
-**Search volumes: NOT verified** – no keyword tool and Search Console not yet verified (S-09). Priority is judgement only.
+**Search volumes: NOT verified** – no keyword tool and Search Console verified 16 Dec but not readable from the cloud yet (S-58). Priority is judgement only.
 Before drafting, check the UK results: skip a query if Horse & Hound, Your Horse, the BHS or retailers already answer it
 well and we can't do better – note why here.
 
@@ -22,6 +22,7 @@ Update this file whenever a guide is published or a brief is written.
 | what to wear horse riding in winter uk | COVERED | /guides/what-to-wear-horse-riding-in-winter-uk.html | FAQ added 9 Dec (cold feet, warmest gloves, wearing a hat under a riding hat, hi-vis in daylight – H&H forum wording) |
 | best riding gloves for winter | PARTIAL | winter guide (gloves section) | Own page only if Search Console shows glove queries |
 | hi-vis for horse riders uk | BRIEF | briefs/hi-vis-for-horse-riders-uk.md | 9 Dec; BHS + Your Horse rank – our angle is the buying checklist. PARTIAL meanwhile in the winter guide |
+| how should long riding boots fit / how to measure for long boots | BRIEF | briefs/how-should-long-riding-boots-fit-uk.md | 20 Dec; brand guides rank, nobody compares them |
 
 ## Horse kit
 | Query | Status | Page / brief | Notes |
@@ -34,7 +35,8 @@ Update this file whenever a guide is published or a brief is written.
 | saddle pad vs numnah | NOT COVERED | – | |
 | matching saddle pad sets | NOT COVERED | – | Pinterest-friendly; low priority for search |
 | horse grooming kit checklist | COVERED | /guides/horse-grooming-kit-checklist-uk.html (6 Dec) | Top results mostly US sites – UK gap |
-| headcollar sizes explained (pony, cob, full) | NOT COVERED | – | |
+| headcollar sizes explained (pony, cob, full) | NOT COVERED | – | 20 Dec: results are brand size charts; low basket – skip for now |
+| what weight rug at 5 degrees / clipped horse / is a 50g rug worth it | COVERED | /guides/horse-rug-weights-explained-uk.html | Quick answers added 20 Dec from H&H wording |
 
 ## Yard and tack room
 | Query | Status | Page / brief | Notes |

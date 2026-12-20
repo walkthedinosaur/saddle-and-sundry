@@ -25,6 +25,11 @@ items (e.g. #7 welcome emails, #9 community answers) done and ticked.
    clicks – they matter most for the 3-sale deadline.
 5. Search Console: note queries with impressions; flag pages with impressions but low clicks (title/description fixes).
 
+5b. Money plan (Dylan, 16 Dec 2026 – see 00): EPV table by page and by partner (visits = GoatCounter total minus click events;
+   estimate = clicks × 5% × £40 × 3%, Awin at the published rate and £0 until approved), one improvement for each top-5
+   page, 0-click pages after 8 weeks live, one partner proposal a month, and one line on the 31 Mar 2027 gate.
+5c. SEO is part of this run since 14 Dec 2026: follow 04-seo-specialist.md and write seo-YYYY-MM-DD.md.
+
 ## C. Listen
 6. Find 10 open Reddit/Quora rider questions and write link-free draft answers in
    ops/reports/community-YYYY-MM-DD.md (register #9 – never post). Note the exact wording riders use – it feeds

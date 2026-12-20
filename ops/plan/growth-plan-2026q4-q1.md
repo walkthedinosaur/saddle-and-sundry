@@ -34,16 +34,21 @@ Reels move the needle faster than SEO (6–18 months).
   Christmas traffic will not come from Pinterest this year; Facebook (if Dylan allows brand-Page posts, S-38) and
   search are the nearer levers.
 
+- **Revised 20 Dec (S-48):** RSS feeds connected 14 Dec and publishing. **Hold 3/day**; re-check 3 Jan, ceiling 4/day (14 non-gift
+  guides can't fill 5/day under the spacing rule). Gift work ends 24 Dec. Content order: hat standards Tue 22 Dec, long-boot
+  fit Fri 25 Dec, then topics from real Google queries. Week 3: 26 visits, 4 Amazon clicks, Google 6, Facebook 7.
+
 ## Phase 2 – New Year riders (27 Dec – end Feb)
 - Switch the seasonal focus on 27 Dec: returning riders, first lessons, January sales on kit, winter riding kit,
   rugs in cold snaps.
-- Instagram live (if approved): Mon/Fri carousel, Wed Reel, Story with link sticker.
+- No Instagram (Dylan, 10 Dec). Channels: Facebook, Pinterest RSS, Google.
+- Lean new guides to genuine bigger purchases that need explaining: rugs, hats, body protectors, boots.
 - SEO: cluster pages around sizing and safety questions (hats, body protectors, jodhpurs vs breeches, boots).
 
 ## Phase 3 – Spring (Mar)
 - Spring kit: lighter rugs, fly rugs and masks, hi-vis for lighter evenings, show-season basics for leisure riders.
-- 8-week review (register S-17): decide by end of March whether the site earns its place.
+- **Decision gate 31 Mar 2027** (S-17): Google clicks growing over 4 weeks AND EPV rising, or the site is recommended for parking.
 
 ## Metrics the CEO report tracks weekly
 Visits (GoatCounter), affiliate click events (amazon-*/awin-*), Pinterest impressions/saves/outbound clicks,
-Instagram reach, Search Console impressions/clicks, guides published, spend vs the ~£250 ceiling.
+EPV by page and partner, Search Console impressions/clicks (once readable), guides published, spend (stays £0).

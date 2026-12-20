@@ -12,6 +12,10 @@ Riders who have a hat and want to know if it's still OK, or which label to look 
 – our angle: a calm, dated, everyday-rider explainer that says clearly what the safety bodies say and what's just
 rule of thumb. Our hat-measuring guide deliberately left standards out – this page fills that gap.
 
+## Rider wording (20 Dec, community-2026-12-20.md)
+"Riding hat expiration?", "will it be safe to use or do I need to buy a new one?" (bought 2018, stored unused). Replies
+disagree on three, four or five years – that confusion is the gap. Never quote forum figures; open the makers' own pages.
+
 ## Outline
 1. Short answer: replace after a fall/impact (BHS), never second-hand (BETA), check the label and your discipline's current rules.
 2. The standards on the label – ONLY the list on BETA's hat page / hat rules table opened that day, with its date.

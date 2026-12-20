@@ -14,7 +14,8 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   currency £, UK English. Never use Dylan's name publicly on the business.
 - Money: affiliate commission (Awin equestrian retailers + Amazon UK). Revenue goal: steady growth over years to a
   reliable monthly income with minimal input from Dylan.
-- **Monthly spend ceiling: about £250** (confirmed by Dylan 30 Nov 2026, B9; was £100 in the 29 Nov draft).
+- **Spend stays £0 and no paid ads for this site** (Dylan, 14 Dec 2026: break-even is under ~1p per visit). This replaces the
+  earlier ceiling of about £250 (30 Nov 2026, B9).
   Current spend: £0 a month (domain bought by Dylan, yearly; Tailwind only after Dylan's yes). Every spend still needs his yes.
 - Launch: pulled forward by Dylan on 29 Nov 2026 from 11 Jan 2027 to **this week**, to catch Christmas gift traffic.
 
@@ -110,7 +111,8 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   account (already running for The Rented Nest).
 - Analytics: GoatCounter site **saddleandsundry** (saddleandsundry.goatcounter.com, added 30 Nov 2026 on the shared
   account; build.py GOATCOUNTER set). Read-only API token: Dylan creates it; it goes only in task prompts, never in the repo.
-  Google Search Console + Bing Webmaster (A8/B7 – DNS TXT record; agents give the record); IndexNow key in
+  Google Search Console: verified by Dylan (Domain property, sitemap read, 23 pages); Bing has the site and sitemap –
+  both 16 Dec 2026 (S-09). Cloud runs can't read them until the reporting link is ready (S-58); IndexNow key in
   tools/indexnow_key.txt (file served at /<key>.txt).
 - Ask only for: spending money; accepting terms or creating accounts in his name; passwords, 2FA codes or payment
   details (he always does these himself); messages, emails, comments or DMs to real people; anything irreversible
@@ -141,6 +143,17 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   "usage limit reached"). Keep runs focused; if a run hits the limit, log it and let the daily operator catch up.
 
 ## Approvals log
+- 16 Dec 2026 – Dylan: **money plan** (portfolio goal £4,000/month by Dec 2030). Every Sunday review reports earnings per visit
+  (EPV) by page and partner, one improvement for each top-5 page, and pages with 0 clicks in 8 weeks (merge/noindex
+  candidates). Content is led by real Google/Bing queries and leans to genuine £100+ purchases riders need. One
+  higher-paying partner (5%+) proposed a month where it fits – joining is Dylan's yes. One own digital product drafted by
+  31 Jan 2027 for his approval. **Decision gate 31 Mar 2027:** Google clicks growing over 4 weeks AND EPV rising, or the
+  portfolio brief recommends parking the site. EPV estimate: clicks × 5% × £40 × 3% (Awin: published rate), always labelled
+  "estimate"; unapproved Awin programmes count as £0.
+- 14 Dec 2026 – Dylan (to cut Claude usage): spend stays £0, no paid ads. Channels are Facebook + Pinterest RSS + Google. Links
+  that can't earn are swapped to Amazon or approved retailers (S-45 done). Team: the Wednesday SEO run is off and merged
+  into the Sunday growth review; automation engineer runs on the 1st and 15th; daily operator moves to Mon/Wed/Fri once
+  the GitHub Action rebuild is proven (S-53). All 6 Pinterest RSS feeds connected by Dylan (S-33).
 - 15 Dec 2026 – Dylan (chat): when we re-apply to Naylors on Awin (S-36), it must be as **Saddle & Sundry**, not The Rented Nest. Naylors' 3 Dec rejection reason (Awin email): not enough UK performance statistics yet – come back with more. This changes the 3 Dec "no separate Awin account for now" decision for Naylors: a separate S&S publisher account may be needed – Dylan, 15 Dec: ask Awin support first whether the shared account can apply as Saddle & Sundry or a second account is allowed (joining is free per awin.com, checked 15 Dec); Dylan sends the question and creates any account himself – CEO drafts it on the next list.
 - 10 Dec 2026 – Dylan (chat): no Instagram for Saddle & Sundry and no replacement account (S-13/S-24/S-29/S-34 closed);
   Facebook Page posting moved to the cloud via the Graph API (S-41). 14 Dec CEO list: B13, B7, B12 still open (B4, B5/B6, B11 closed).
