@@ -13,8 +13,8 @@ Update this file whenever a guide is published or a brief is written.
 | Query | Status | Page / brief | Notes |
 |---|---|---|---|
 | how to measure your head for a riding hat | COVERED | /guides/how-to-measure-your-head-for-a-riding-hat-uk.html | FAQ block added 2 Dec |
-| riding hat safety standards explained uk (PAS015, VG1, Snell, ASTM) | BRIEF | briefs/riding-hat-standards-and-when-to-replace.md | Standards only from BETA/BHS pages opened on the day |
-| how often should you replace a riding hat | BRIEF | briefs/riding-hat-standards-and-when-to-replace.md | Same page as above; an H&H forum thread asks exactly this |
+| riding hat safety standards explained uk (PAS015, VG1, Snell, ASTM) | COVERED | /guides/riding-hat-standards-when-to-replace-uk.html | Standards only from BETA/BHS pages opened on the day |
+| how often should you replace a riding hat | COVERED | /guides/riding-hat-standards-when-to-replace-uk.html | Same page as above; an H&H forum thread asks exactly this |
 | body protector levels explained uk | COVERED | /guides/body-protector-vs-air-vest-uk.html (7 Dec) | Real rider questions in community-2026-11-29.md |
 | riding air vest – how they work and who needs one | COVERED | /guides/body-protector-vs-air-vest-uk.html (7 Dec) | Same page |
 | jodhpurs vs breeches | COVERED | /guides/jodhpurs-vs-breeches-uk.html | |

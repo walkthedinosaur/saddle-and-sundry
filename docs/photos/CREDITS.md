@@ -99,3 +99,8 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - q_vD4hoBY-8.jpg – Mr.Sulaiman (@llomii) – unsplash.com/photos/q_vD4hoBY-8 – photo-1604364069564-a4510f94f9f6 – free licence (portrait, cropped to 1200×900)
 - -pP8Yy3ARaU.jpg, KNu3FSepC0c.jpg, ilox07iZ5iE.jpg – already in the library; each reused once in this guide
 - Checked but not used: SZLzXxbCTD0 (free, but a motorbike hay load in Vietnam); qckP9ZUUNPU (Unsplash+)
+
+## Downloads 21 Dec 2026 (content run – riding hat standards guide; licence checked on each photo page via WebFetch: "Free to use under the Unsplash License", not Unsplash+ – rCVxejd-Uq0 came back as the fetch tool's stored copy (retrieved 20 Nov 2026), X1Nq4A8uNz8 fresh; downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- rCVxejd-Uq0.jpg – Boris Dunand (@borisdunand) – unsplash.com/photos/rCVxejd-Uq0 – photo-1602016992941-311664c0306c – free licence (portrait, cropped to 1200×900)
+- X1Nq4A8uNz8.jpg – Sheila Swayze (@frozenmoments) – unsplash.com/photos/X1Nq4A8uNz8 – photo-1636909032868-e385ef406f73 – free licence (portrait, cropped to 1200×900)
+- vxN1RQyoxyQ.jpg, xq7akh6vSys.jpg, YwjY-8Ivag4.jpg – already in the library; each reused once in this guide

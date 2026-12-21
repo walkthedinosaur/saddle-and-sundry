@@ -1,5 +1,5 @@
 # Brief: Riding hat safety standards explained – and when to replace your hat (UK)
-Status: UNWRITTEN · written by SEO run 2 Dec 2026 · register S-12 (riding hats explained)
+Status: WRITTEN 21 Dec 2026 (/guides/riding-hat-standards-when-to-replace-uk.html) · was UNWRITTEN · written by SEO run 2 Dec 2026 · register S-12 (riding hats explained)
 Suggested slug: riding-hat-standards-when-to-replace-uk · label: Rider kit
 
 ## Target queries (volumes NOT verified)
