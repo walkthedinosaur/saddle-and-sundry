@@ -1,5 +1,5 @@
 # Brief: How should long riding boots fit? Measuring calf and height (UK)
-Status: UNWRITTEN · written 20 Dec 2026 (Sunday growth + SEO run) · for Fri 25 Dec
+Status: WRITTEN 22 Dec 2026 (/guides/how-should-long-riding-boots-fit-uk.html) · brief written 20 Dec 2026 (Sunday growth + SEO run) · was for Fri 25 Dec
 Suggested slug: how-should-long-riding-boots-fit-uk · label: Rider kit · board: Riding Clothes & Boots (…536)
 
 ## Target queries (volumes NOT verified)

@@ -104,3 +104,8 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - rCVxejd-Uq0.jpg – Boris Dunand (@borisdunand) – unsplash.com/photos/rCVxejd-Uq0 – photo-1602016992941-311664c0306c – free licence (portrait, cropped to 1200×900)
 - X1Nq4A8uNz8.jpg – Sheila Swayze (@frozenmoments) – unsplash.com/photos/X1Nq4A8uNz8 – photo-1636909032868-e385ef406f73 – free licence (portrait, cropped to 1200×900)
 - vxN1RQyoxyQ.jpg, xq7akh6vSys.jpg, YwjY-8Ivag4.jpg – already in the library; each reused once in this guide
+
+## Downloads 22 Dec 2026 (content run – how long riding boots should fit; licence checked on the photo page via WebFetch: "Free to use under the Unsplash License", not Unsplash+; downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200)
+- vucrsrKYFd4.jpg – Valerie Semenova (@ufolera) – unsplash.com/photos/vucrsrKYFd4 – photo-1567454931110-f321b2795990 – free licence (portrait, cropped to 1200×900)
+- juRjEaL7NEU.jpg, PiuuSeBmtio.jpg, fEkD64282T4.jpg, xFQPGOVCk5c.jpg, jbBzZ4q9MbM.jpg – already in the library; each reused once in this guide
+- Checked but not used: EVnm1sEwsT4 (free, but street boots, not riding); R7Zq6K6Y4gY and UvtgTksTHBQ (Unsplash+)

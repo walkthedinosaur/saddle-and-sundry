@@ -22,7 +22,7 @@ Update this file whenever a guide is published or a brief is written.
 | what to wear horse riding in winter uk | COVERED | /guides/what-to-wear-horse-riding-in-winter-uk.html | FAQ added 9 Dec (cold feet, warmest gloves, wearing a hat under a riding hat, hi-vis in daylight – H&H forum wording) |
 | best riding gloves for winter | PARTIAL | winter guide (gloves section) | Own page only if Search Console shows glove queries |
 | hi-vis for horse riders uk | BRIEF | briefs/hi-vis-for-horse-riders-uk.md | 9 Dec; BHS + Your Horse rank – our angle is the buying checklist. PARTIAL meanwhile in the winter guide |
-| how should long riding boots fit / how to measure for long boots | BRIEF | briefs/how-should-long-riding-boots-fit-uk.md | 20 Dec; brand guides rank, nobody compares them |
+| how should long riding boots fit / how to measure for long boots | COVERED | /guides/how-should-long-riding-boots-fit-uk.html | 20 Dec brief; written 22 Dec |
 
 ## Horse kit
 | Query | Status | Page / brief | Notes |
