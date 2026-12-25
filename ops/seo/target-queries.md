@@ -1,6 +1,6 @@
 # Saddle & Sundry – target queries (covered / not covered)
 
-Rebuilt 2 Dec 2026 by the SEO run (S-15); refreshed 9 Dec 2026 (statuses, 3 new briefs, winter FAQ) from the 28 Oct starting list (Rented Nest repo, sites/equestrian/target-queries.md).
+Rebuilt 2 Dec 2026 by the SEO run (S-15); refreshed 9 Dec 2026 (statuses, 3 new briefs, winter FAQ) and 25 Dec 2026 (winter yard brief) from the 28 Oct starting list (Rented Nest repo, sites/equestrian/target-queries.md).
 **Search volumes: NOT verified** – no keyword tool and Search Console verified 16 Dec but not readable from the cloud yet (S-58). Priority is judgement only.
 Before drafting, check the UK results: skip a query if Horse & Hound, Your Horse, the BHS or retailers already answer it
 well and we can't do better – note why here.
@@ -42,7 +42,7 @@ Update this file whenever a guide is published or a brief is written.
 | Query | Status | Page / brief | Notes |
 |---|---|---|---|
 | tack room organisation ideas on a budget | NOT COVERED | – | |
-| winter yard essentials checklist | NOT COVERED | – | In S-12 list |
+| winter yard essentials checklist | BRIEF | briefs/winter-yard-kit-checklist-uk.md | 25 Dec; results are care advice (H&H, BHS, Your Horse, RSPCA, vets) – our angle is a priced buying list; write by ~20 Jan or hold to Oct 2027 |
 | how to clean leather tack | NOT COVERED | – | |
 | what to keep in a horse first aid kit | NOT COVERED | – | Vet/BHS sources only; "speak to your vet" |
 | stable bedding types compared | NOT COVERED | – | |
@@ -58,7 +58,7 @@ Update this file whenever a guide is published or a brief is written.
 | loaning vs buying a horse uk | NOT COVERED | – | |
 | first pony kit list / new horse checklist | COVERED | briefs/first-pony-kit-list-uk.md | 9 Dec; ~15 H&H threads ask it (community 6 Dec); results forum/US-heavy. Written 15 Dec: /guides/first-pony-kit-list-uk.html |
 
-## Gifts (seasonal – until 24 Dec)
+## Gifts (seasonal – season over 24 Dec; review in Oct 2027)
 | Query | Status | Page / brief | Notes |
 |---|---|---|---|
 | gifts for horse riders (practical) | COVERED | /guides/practical-gifts-for-horse-riders-uk.html | |
