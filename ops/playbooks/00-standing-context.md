@@ -116,7 +116,7 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   prints Google (28 days v the 28 before, totals + top queries + top pages) and Bing tables as markdown – read-only,
   standard library, writes nothing to disk; works for any site (Loop & Fader, The Rented Nest copy the file). It needs
   the env values GSC_SA_KEY (service account JSON) and BING_API_KEY, which live ONLY in task prompts; until Dylan's
-  one-time steps (ops/seo/search-api-setup.md, CEO list) are done it prints "not set up". `--dry-run` = mocked check;
+  one-time steps (ops/plan/search-data-setup.md, CEO list) are done it prints "not set up". `--dry-run` = mocked check;
   `python3 tools/test_search_report.py` = full self-test. IndexNow key in
   tools/indexnow_key.txt (file served at /<key>.txt).
 - Ask only for: spending money; accepting terms or creating accounts in his name; passwords, 2FA codes or payment

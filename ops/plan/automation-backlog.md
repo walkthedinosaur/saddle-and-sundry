@@ -3,8 +3,8 @@
 Ranked by how much of Dylan's time or how many missed runs each item removes. The automation engineer (1st and 15th of each month since 14 Dec 2026) does the
 top item each run, proves it works and documents it. Re-ranked 15 Dec 2026: mechanical, script-only jobs move to free GitHub Actions first (no Claude usage).
 
-## Open (top = next run, Fri 1 Jan 2027; re-ranked 27 Dec 2026)
-0. **Rebuild timing proof (S-60/S-67):** slots moved overnight 27 Dec; if any morning 28 Dec–3 Jan still needs a hand
+## Open (re-ranked 27 Dec 2026; S-58 done early at Dylan's request, so **Fri 1 Jan 2027 does item 1, S-46 photo pipeline**)
+0. **Rebuild timing proof (S-60/S-67) – Fri 15 Jan, after the 28 Dec–3 Jan mornings are in:** slots moved overnight 27 Dec; if any morning 28 Dec–3 Jan still needs a hand
    rebuild, widen the feed window to 3 days (tools/feed_window.py, keep the S-47 ≤6 first-publish cap). Removes the
    operator's daily hand rebuild (every day 21–27 Dec) and unblocks S-53.
 1. Photo pipeline (S-46): tools/fetch_photos.py – takes Unsplash slugs, resolves them via search-found pages, checks
@@ -26,7 +26,7 @@ top item each run, proves it works and documents it. Re-ranked 15 Dec 2026: mech
 - 27 Dec 2026 – S-58 search data link: tools/search_report.py (Google Search Console + Bing, read-only, any site,
   pure standard library, keys only from env) + tools/test_search_report.py (JWT verified against real key formats,
   mocked dry run for all 3 sites). Live endpoints answer from cloud runs. Waits only on Dylan's 10-minute steps
-  (S-66, ops/seo/search-api-setup.md). Next: the Sunday review pastes its tables (playbook 04 step 2-API).
+  (S-66, ops/plan/search-data-setup.md). Next: the Sunday review pastes its tables (playbook 04 step 2-API).
 - 27 Dec 2026 – S-60 (part): daily-rebuild.yml cron 08:05 → 01:23 + 04:47 UTC fallback, off the hour.
 - 15 Dec 2026 – S-52 free daily rebuild: .github/workflows/daily-rebuild.yml (08:05 UTC + Run workflow) builds,
   pushes docs/ only if changed, requests a Pages build and waits for the live feeds to match. Proven by a manual run
