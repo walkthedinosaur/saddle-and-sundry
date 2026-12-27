@@ -46,7 +46,7 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   pin if it has none) – tools/feed_window.py, shared by build.py and check_feeds.py – so a feed (re-)connection never
   publishes a backlog (the 14 Dec connection posted 14 pins at once). Older pins stay in pins.json.
   **Daily rebuild = free GitHub Action (S-52, 15 Dec 2026):** .github/workflows/daily-rebuild.yml runs every day at
-  08:05 UTC (and on demand: Actions tab → Daily rebuild → Run workflow): build.py, commit + push docs/ only if it
+  01:23 UTC with a 04:47 UTC fallback (moved from 08:05 on 27 Dec, S-60 – it ran 6–11 h late) (and on demand: Actions tab → Daily rebuild → Run workflow): build.py, commit + push docs/ only if it
   changed (as "Saddle & Sundry agents"), request a Pages build, then `check_feeds.py --live --build` until the live
   feeds match (up to 15 min). No Claude, no secrets. **No agent needs to rebuild daily any more** – the daily operator
   only checks the latest "Daily rebuild" run is green (`gh api "repos/walkthedinosaur/saddle-and-sundry/actions/runs?per_page=5"`)
@@ -112,7 +112,12 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
 - Analytics: GoatCounter site **saddleandsundry** (saddleandsundry.goatcounter.com, added 30 Nov 2026 on the shared
   account; build.py GOATCOUNTER set). Read-only API token: Dylan creates it; it goes only in task prompts, never in the repo.
   Google Search Console: verified by Dylan (Domain property, sitemap read, 23 pages); Bing has the site and sitemap –
-  both 16 Dec 2026 (S-09). Cloud runs can't read them until the reporting link is ready (S-58); IndexNow key in
+  both 16 Dec 2026 (S-09). **Search data link (S-58, 27 Dec 2026):** `python3 tools/search_report.py saddleandsundry.co.uk`
+  prints Google (28 days v the 28 before, totals + top queries + top pages) and Bing tables as markdown – read-only,
+  standard library, writes nothing to disk; works for any site (Loop & Fader, The Rented Nest copy the file). It needs
+  the env values GSC_SA_KEY (service account JSON) and BING_API_KEY, which live ONLY in task prompts; until Dylan's
+  one-time steps (ops/seo/search-api-setup.md, CEO list) are done it prints "not set up". `--dry-run` = mocked check;
+  `python3 tools/test_search_report.py` = full self-test. IndexNow key in
   tools/indexnow_key.txt (file served at /<key>.txt).
 - Ask only for: spending money; accepting terms or creating accounts in his name; passwords, 2FA codes or payment
   details (he always does these himself); messages, emails, comments or DMs to real people; anything irreversible

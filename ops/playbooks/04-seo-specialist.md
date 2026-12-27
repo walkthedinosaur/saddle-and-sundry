@@ -12,6 +12,14 @@ Steps
 1. Read 00-standing-context.md, ops/seo/target-queries.md and last week's ops/reports/seo-*.md.
 1b. Read 05-plan-register.md and do every OPEN item owned by SEO that is due by next Wednesday (tick each in the
    same commit). Also read the latest community-*.md – real rider questions are good brief candidates.
+2-API. Search data first (S-58, 27 Dec 2026 – cloud runs have no browser): if this task's prompt holds GSC_SA_KEY and
+   BING_API_KEY, export them in the same shell command without echoing them, e.g.
+   `GSC_SA_KEY="$(cat <<'KEY'` / the JSON from the prompt / `KEY` / `)" BING_API_KEY='…' python3 tools/search_report.py saddleandsundry.co.uk`
+   and paste its output into the seo report as the "Search data" section. Never write the values to a file, commit,
+   log or report. "not set up" = Dylan's steps (ops/seo/search-api-setup.md) not done yet – say so in one line and use
+   the browser steps below if a browser exists. "FAILED – …" = log the reason for the CEO list. Steps 3 and 4 then work
+   from these tables (CTR < 2% / position 8–20 quick wins; real queries for briefs). Steps 2a (URL Inspection) and the
+   Pages/Sitemaps checks still need the browser.
 2. Search Console (last 28 days): queries and pages with impressions, clicks, CTR, average position; Pages report for
    indexing problems; Sitemaps status. If not signed in or unreachable, note it and continue with steps 4–6.
 2a. URL Inspection (added 21 Oct: the Pages report lagged 9 days and hid unindexed pages): inspect every page published
