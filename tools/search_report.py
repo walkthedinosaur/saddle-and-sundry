@@ -44,7 +44,7 @@ def http_json(method, url, body=None, headers=None, form=False):
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.loads(r.read().decode() or "null")
     except urllib.error.HTTPError as e:
-        detail = e.read().decode(errors="replace")[:300]
+        detail = " ".join(e.read().decode(errors="replace").split())[:300]
         raise ApiError(f"HTTP {e.code}: {detail}") from None
     except urllib.error.URLError as e:
         raise ApiError(f"network error: {e.reason}") from None
@@ -190,7 +190,15 @@ def google_report(site, args, http, key=None):
     prop = args.gsc_property or f"sc-domain:{site}"
     cur, prev = windows(args.end, args.days)
     zero = {"clicks": 0, "impressions": 0, "position": 0.0}
-    t_cur = gsc_period(http, token, prop, *cur, []).get("_total", zero)
+    try:
+        t_cur = gsc_period(http, token, prop, *cur, []).get("_total", zero)
+    except ApiError as e:
+        if "sufficient permission" in str(e):
+            return True, [f"**Google Search Console:** FAILED – the service account {sa['client_email']} has no access "
+                          f"to {prop} yet. Fix: Search Console → that property → Settings → Users and permissions → "
+                          "Add user → that email → Restricted (Google's 'Failed to add user' bug for new service "
+                          "accounts can delay this – retry later). List it for Dylan.", ""]
+        raise
     t_prev = gsc_period(http, token, prop, *prev, []).get("_total", zero)
     lines = [f"### Google Search Console – {prop}, {cur[0]} to {cur[1]} (v {prev[0]} to {prev[1]})", ""]
     lines += totals_table(t_cur, t_prev) + [""]
