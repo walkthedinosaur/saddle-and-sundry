@@ -54,7 +54,7 @@ def test_signature_matches_google_key_format():
 
 
 def test_dry_run_all_sites():
-    for site in ("saddleandsundry.co.uk", "loopandfader.co.uk", "therentednest.co.uk"):
+    for site in ("saddleandsundry.co.uk", "loopandfader.co.uk", "sister-site.example.co.uk"):
         code, out = run([site, "--dry-run", "--end", "2026-12-24"], {})
         assert code == 0, out
         assert f"sc-domain:{site}" in out and f"https://{site}/" in out
