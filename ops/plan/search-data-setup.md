@@ -1,5 +1,10 @@
 # Search data link – Dylan's one-time steps (S-58, prepared 27 Dec 2026)
 
+**Status 27 Dec 2026 (done with Dylan live):** steps 1–4 and 6 are DONE (project search-reports-261227-19227, service
+account search-reports@search-reports-261227-19227.iam.gserviceaccount.com, key + Bing key tested, both in the Saddle &
+Sundry Growth + SEO review prompt). Left: **step 5** (Search Console said "Failed to add user" – a known Google bug with
+new service accounts; retry later) and the Loop & Fader / Rented Nest review prompts (step 7, from claude.ai).
+
 About 10 minutes, £0, done by Dylan himself (agents never create projects, accounts or keys). One service account and
 one Bing key cover all three sites (Saddle & Sundry, Loop & Fader, The Rented Nest). Checked 27 Dec 2026 against
 Google's and Microsoft's own pages (links at the end). Keys go ONLY into task prompts – never into any repo.
