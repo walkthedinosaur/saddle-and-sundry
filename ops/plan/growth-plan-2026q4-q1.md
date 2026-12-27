@@ -37,6 +37,9 @@ Reels move the needle faster than SEO (6–18 months).
 - **Revised 20 Dec (S-48):** RSS feeds connected 14 Dec and publishing. **Hold 3/day**; re-check 3 Jan, ceiling 4/day (14 non-gift
   guides can't fill 5/day under the spacing rule). Gift work ends 24 Dec. Content order: hat standards Tue 22 Dec, long-boot
   fit Fri 25 Dec, then topics from real Google queries. Week 3: 26 visits, 4 Amazon clicks, Google 6, Facebook 7.
+- **Revised 27 Dec (week 4):** 16 visits, 0 clicks, Google 1, Facebook 13 – Christmas week. RSS pins publish (3/day) but average
+  ~1 impression each; **hold 3/day**, S-57 re-check 3 Jan, and if reach stays ~1/pin recommend 2/day from 10 Jan to save
+  content-run time for search-led pages. Guide 20 = turnout rugs for cobs (Sat 2 Jan). Content days are Tue/Sat (S-63).
 
 ## Phase 2 – New Year riders (27 Dec – end Feb)
 - Switch the seasonal focus on 27 Dec: returning riders, first lessons, January sales on kit, winter riding kit,
