@@ -148,6 +148,8 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   "usage limit reached"). Keep runs focused; if a run hits the limit, log it and let the daily operator catch up.
 
 ## Approvals log
+- 27 Dec 2026 – Dylan (live, with the automation run): search data keys (Google service account JSON + Bing API key) added to the "Saddle & Sundry – Growth + SEO review" task prompt only (S-58/S-66). Still his: add the service account as a Restricted user in Search Console (CEO list B16).
+- 22 Dec 2026 – Dylan: B15 yes – Content producer moved from Tue/Fri to **Tue/Sat** 13:16 London (S-63). B12 (Pinterest password) and B14 (Awin support question) not answered yet.
 - 16 Dec 2026 – Dylan: **money plan** (portfolio goal £4,000/month by Dec 2030). Every Sunday review reports earnings per visit
   (EPV) by page and partner, one improvement for each top-5 page, and pages with 0 clicks in 8 weeks (merge/noindex
   candidates). Content is led by real Google/Bing queries and leans to genuine £100+ purchases riders need. One

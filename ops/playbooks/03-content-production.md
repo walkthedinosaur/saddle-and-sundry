@@ -1,7 +1,7 @@
 # Playbook: Content production run
 
 > Copied from The Rented Nest on 29 Nov 2026 and adapted. Where a step names a Rented Nest-specific source, board, account or number, use the Saddle & Sundry value in 00-standing-context.md instead; if 00 has no value yet (pre-launch), skip that step and note it.
-Trigger: Tuesday and Friday ~10:30 UK.
+Trigger: Tuesday and Saturday 13:16 UK (moved from Friday by Dylan, 22 Dec 2026 – S-63).
 Inputs: latest ops/reports/growth-*.md plan, ops/playbooks/05-plan-register.md, unwritten briefs in ops/seo/briefs/,
 tools/pins.json, Tailwind schedule and usage.
 Output: new pins queued to ~6 days ahead, up to 2 new pages live, owned register items done and ticked, one log entry.
