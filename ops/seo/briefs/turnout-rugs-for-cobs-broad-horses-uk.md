@@ -1,5 +1,5 @@
 # Brief: Turnout rugs for cobs and broad horses – how to get the fit right (UK)
-Status: UNWRITTEN · written by the Sunday growth + SEO review, 27 Dec 2026 · for the Sat 2 Jan 2027 content run (S-12, guide 20)
+Status: WRITTEN 29 Dec 2026 (content run, pulled forward from Sat 2 Jan) – /guides/turnout-rugs-for-cobs-uk.html · · written by the Sunday growth + SEO review, 27 Dec 2026 · for the Sat 2 Jan 2027 content run (S-12, guide 20)
 Suggested slug: turnout-rugs-for-cobs-uk · label: Horse kit · board: Horse Rugs Guide UK (…535)
 
 ## Why this one

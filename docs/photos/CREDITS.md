@@ -109,3 +109,9 @@ Only free-licence photos – never Unsplash+ or sponsored. Log each download: id
 - vucrsrKYFd4.jpg – Valerie Semenova (@ufolera) – unsplash.com/photos/vucrsrKYFd4 – photo-1567454931110-f321b2795990 – free licence (portrait, cropped to 1200×900)
 - juRjEaL7NEU.jpg, PiuuSeBmtio.jpg, fEkD64282T4.jpg, xFQPGOVCk5c.jpg, jbBzZ4q9MbM.jpg – already in the library; each reused once in this guide
 - Checked but not used: EVnm1sEwsT4 (free, but street boots, not riding); R7Zq6K6Y4gY and UvtgTksTHBQ (Unsplash+)
+
+## Downloads 29 Dec 2026 (content run – turnout rugs for cobs; licence checked on the photo page via WebFetch (stored copies of the pages): "Free to use under the Unsplash License", not Unsplash+; downloaded from images.unsplash.com ?fm=jpg&q=75&w=1200, cropped to 1200×675)
+- NFtrHXNpCbs.jpg – Greta Falk (@gretafalk) – unsplash.com/photos/NFtrHXNpCbs – photo-1767869445617-140babded4e6 – free licence
+- bzBtfbI4TvA.jpg – Gábor Kárpáti (@gaborfromhungary) – unsplash.com/photos/bzBtfbI4TvA – photo-1756835712820-f47e07b3e511 – free licence
+- gzwT8MDc6Rc.jpg, CTr3oFHzg88.jpg, jTq3l8oSOjQ.jpg, PWLHpr3S2YM.jpg – already in the library; each reused once in this guide
+- Checked but not used: KzN7fnWivZ4 (Unsplash+)

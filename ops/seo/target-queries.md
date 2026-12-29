@@ -74,7 +74,7 @@ Update this file whenever a guide is published or a brief is written.
 | Query | Status | Page / brief | Notes |
 |---|---|---|---|
 | boxing day / january sales riding kit | COVERED | /guides/january-sales-riding-kit-uk.html | written 14 Dec 2026 (brief 9 Dec) |
-| turnout rugs for cobs / broad shoulders ("rug for a cob with big shoulders") | BRIEF | ops/seo/briefs/turnout-rugs-for-cobs-broad-horses-uk.md | 27 Dec: H&H threads + retailer blogs only; volume not verified; Sat 2 Jan |
+| turnout rugs for cobs / broad shoulders ("rug for a cob with big shoulders") | COVERED | /guides/turnout-rugs-for-cobs-uk.html | 27 Dec: H&H threads + retailer blogs only; volume not verified. Written 29 Dec 2026 (pulled forward from Sat 2 Jan) |
 | spring rug changeover | NOT COVERED | – | Brief by Feb 2027 |
 | pony club camp kit list | NOT COVERED | – | Brief by Apr 2027 |
 | what to wear to a horse show as a spectator uk | NOT COVERED | – | |
