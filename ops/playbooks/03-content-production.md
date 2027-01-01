@@ -28,10 +28,12 @@ Output: new pins queued to ~6 days ahead, up to 2 new pages live, owned register
    Skip anything the Thursday run already published (check content/guides/ and the [x] marks).
 6. Research: gather the facts and sources for each page. Price bands only from a source checked today, written as
    "typically around £X–£Y at the time of writing – check current price".
-7. Photos: one unique Unsplash photo per h2 section, downloaded into static/photos/, IDs added to CREDITS.md.
+7. Photos: one unique Unsplash photo per h2 section. Licence check by WebFetch, then download + CREDITS.md line with
+   `python3 tools/fetch_photos.py add … ` (00 Photos; `--batch` for the whole guide). For pins, `python3
+   tools/fetch_photos.py check --unused` lists library photos no page, pin or post uses yet.
    If unsplash.com can't be fetched (cloud runs, 20 Nov 2026: WebFetch permission prompt with nobody to answer), don't
-   fetch it another way: for pins use photos already in static/photos that no pin or Instagram post has used (check
-   tools/pins.json + ops/instagram/posts.json by script); a new page waits for a run that can fetch Unsplash.
+   fetch it another way: for pins use photos already in static/photos that nothing uses yet
+   (`fetch_photos.py check --unused`); a new page waits for a run that can fetch Unsplash.
    24 Nov 2026: in the cloud run EVERY WebFetch failed the same way (retailer pages too), so live-price checks (#13)
    and photo-card upgrades (#97) can't be done there: keep existing date stamps as they are (never re-stamp unchecked
    prices), do the text-only parts, log it, and tell Dylan once if a dated deal page can't be re-checked.

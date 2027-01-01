@@ -449,6 +449,9 @@ def main():
     # daily operator).
     if subprocess.run([sys.executable, str(ROOT / "tools" / "check_links.py"), "--offline"]).returncode:
         sys.exit("Link check failed – fix the FAIL lines above before pushing (tools/check_links.py)")
+    # Photo guard (S-46): every /photos/ image a page, pin or post uses exists and is a real JPEG (stdlib only).
+    if subprocess.run([sys.executable, str(ROOT / "tools" / "fetch_photos.py"), "check"]).returncode:
+        sys.exit("Photo check failed – fix the FAIL lines above before pushing (tools/fetch_photos.py)")
 
 
 if __name__ == "__main__":

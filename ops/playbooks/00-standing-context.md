@@ -76,10 +76,16 @@ Set up 29 Nov 2026 from Dylan's blueprint (ops/blueprint-agent-run-business.md),
   related guides, sitemap lastmod, OG tags and GoatCounter click events.
 - Photos: Unsplash free licence only (never Unsplash+ / plus.unsplash.com / sponsored). Draft photo IDs are Unsplash
   page slugs (e.g. Xi7Ytj2cMGE). To download: find the photo page via WebSearch, WebFetch the result link, confirm it
-  says free to use under the Unsplash License, take its images.unsplash.com/photo-… URL, download
-  `?fm=jpg&q=75&w=1200&auto=format&fit=crop` to static/photos/<slug-id>.jpg, and log photographer + licence check in
-  static/photos/CREDITS.md. If the licence can't be confirmed, pick a different free photo. (unsplash.com itself is
-  behind a bot check from the shell; images.unsplash.com downloads work.)
+  says free to use under the Unsplash License, note the photographer and its images.unsplash.com/photo-… id, then
+  let **tools/fetch_photos.py (S-46)** do the rest: `python3 tools/fetch_photos.py add <slug> --photo photo-… --by
+  "Name (@handle)" --licence "<the page's own licence words>" [--shape section|hero|square|full]` (or `--batch
+  photos.json` for a guide's 5–6 photos; `--dry-run` first if unsure). It refuses Unsplash+/plus.unsplash.com, repeats
+  and missing licence words, downloads at q=75 w=1200 with the crop done by images.unsplash.com (section 1200×675,
+  hero 1200×800), checks it is a real JPEG of that size and appends the CREDITS.md line under today's heading. If the
+  licence can't be confirmed, pick a different free photo. build.py runs `fetch_photos.py check`: a page, pin or post
+  pointing at a missing or broken photo fails the build (and the daily Action); `check --unused` lists library photos
+  nothing uses yet. Self-test: `python3 tools/test_fetch_photos.py`. (unsplash.com itself is behind a bot check from
+  the shell – never work around it; images.unsplash.com downloads work.)
 
 ## Accounts and IDs (fill in as they go live – never guess)
 - Pinterest: business account **@saddleandsundry** (uk.pinterest.com/saddleandsundry, created 30 Nov 2026 as a separate

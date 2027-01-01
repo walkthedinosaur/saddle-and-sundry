@@ -3,26 +3,31 @@
 Ranked by how much of Dylan's time or how many missed runs each item removes. The automation engineer (1st and 15th of each month since 14 Dec 2026) does the
 top item each run, proves it works and documents it. Re-ranked 15 Dec 2026: mechanical, script-only jobs move to free GitHub Actions first (no Claude usage).
 
-## Open (re-ranked 27 Dec 2026; S-58 done early at Dylan's request, so **Fri 1 Jan 2027 does item 1, S-46 photo pipeline**)
+## Open (re-ranked 1 Jan 2027 after S-46; **Fri 15 Jan 2027 does item 0, then item 1**)
 0. **Rebuild timing proof (S-60/S-67) – Fri 15 Jan, after the 28 Dec–3 Jan mornings are in:** slots moved overnight 27 Dec; if any morning 28 Dec–3 Jan still needs a hand
    rebuild, widen the feed window to 3 days (tools/feed_window.py, keep the S-47 ≤6 first-publish cap). Removes the
    operator's daily hand rebuild (every day 21–27 Dec) and unblocks S-53.
-1. Photo pipeline (S-46): tools/fetch_photos.py – takes Unsplash slugs, resolves them via search-found pages, checks
-   the licence text, downloads at the 00 settings and appends CREDITS.md; build.py fails on a missing /photos/ image.
-   Photo hunts took most of 5 operator runs (2–6 Dec, S-21) and every new guide needs 5–6 photos – the biggest
-   remaining Claude-time sink per content run.
-2. Site health as a GitHub Action: fold the operator's "home, /links + 3 random guides return 200" check, every
+1. Site health as a GitHub Action: fold the operator's "home, /links + 3 random guides return 200" check, every
    image, `check_feeds --live` and `check_links.py` (live) into one tool + a daily Action step that fails red with
    one summary line. Then the daily operator only reads Action results – supports S-53 (operator to Mon/Wed/Fri).
+   Biggest remaining Claude-usage saving (a daily Claude run becomes a free Action). Missing photos are already
+   caught offline (S-46 check in build.py).
+2. IndexNow ping from the Action: when the daily rebuild pushes a changed guide, ping tools/indexnow.py from the
+   workflow (key file is already public) – removes a manual SEO step; script-only, ~20 lines of YAML.
 3. Pin release planner for RSS (S-26): `check_feeds.py --next N` hands the content run the next free (date, board)
-   slots under the cap, spacing and S-47 window rules, so it picks dates instead of trial-and-error.
-4. IndexNow ping from the Action: when the daily rebuild pushes a changed guide, ping tools/indexnow.py from the
-   workflow (key file is already public) – removes a manual SEO step; script-only.
-5. Cross-site health (report only – agents never create/change scheduled tasks): the daily operator lists this team's
+   slots under the cap, spacing and S-47 window rules, so it picks dates instead of trial-and-error (build on 1 Jan
+   warns 5–7 Jan have no rss pin – exactly this job).
+4. Cross-site health (report only – agents never create/change scheduled tasks): the daily operator lists this team's
    tasks that didn't run and puts any fix on the CEO approval list.
 (Instagram reuse removed – S-13 closed 10 Dec, no Instagram.)
 
 ## Done
+- 1 Jan 2027 – S-46 photo pipeline: tools/fetch_photos.py – `add` (after the agent's WebFetch licence check: refuses
+  Unsplash+/plus.unsplash.com/repeats/missing licence words, downloads from images.unsplash.com with the crop done
+  server-side – section 1200×675, hero 1200×800 – verifies a real JPEG of that size, appends the CREDITS.md line;
+  `--batch`, `--dry-run`) and `check` (stdlib; missing or broken photo in any page/pin/post fails build.py and so the
+  daily Action; `--unused` for pins). Proven: tools/test_fetch_photos.py passes incl. a real download at 1200×675;
+  `check` on the live library: 64 photos, 64 referenced, 0 missing/broken/uncredited. Documented in 00 Photos + 03 step 7.
 - 27 Dec 2026 – S-58 search data link: tools/search_report.py (Google Search Console + Bing, read-only, any site,
   pure standard library, keys only from env) + tools/test_search_report.py (JWT verified against real key formats,
   mocked dry run for all 3 sites). Live endpoints answer from cloud runs. Waits only on Dylan's 10-minute steps
